@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-11-27T17:35:00-06:00",
+ "updated": "2026-11-28T11:05:00-06:00",
  "nfl": {
   "week": 12,
   "standings": [
@@ -5603,7 +5603,7 @@ window.FEED={
     "venue": "Daikin Park",
     "city": "Houston, TX",
     "watch": "ESPN (US, Unlimited plan) · Netflix (international)",
-    "note": "40th Survivor Series · 6 PM ET / 5 PM CT",
+    "note": "Starts 5 PM CT on the ESPN app (ESPN Unlimited). Daikin Park, Houston.",
     "matches": [
      {
       "title": "Men's WarGames",
@@ -5613,7 +5613,7 @@ window.FEED={
      {
       "title": "Women's WarGames",
       "a": "Charlotte Flair, Stephanie Vaquer, Alexa Bliss, Tatum Paxley, Bayley",
-      "b": "Fatal Influence, Jade Cargill, Michin"
+      "b": "Fatal Influence (Jacy Jayne, Fallon Henley, Lainey Reid), Jade Cargill, Michin"
      },
      {
       "title": "Women's World Championship",
@@ -5622,8 +5622,8 @@ window.FEED={
      },
      {
       "title": "5-on-5 Elimination",
-      "a": "Team USA: Cody Rhodes, CM Punk, Je'Von Evans, Seth Rollins + 1",
-      "b": "Team Mexico: Rey Mysterio, Penta, Rey Fenix, El Grande Americano + 1"
+      "a": "Team USA: Cody Rhodes, CM Punk, Je'Von Evans, LA Knight, Seth Rollins",
+      "b": "Team Mexico: Rey Mysterio, Penta, Rey Fenix, Dragon Lee, El Grande Americano"
      }
     ],
     "source": "WWE.com",
@@ -6183,23 +6183,16 @@ window.FEED={
   "city": "Chatham, IL",
   "lat": 39.6762,
   "lon": -89.704,
-  "asOf": "2026-11-27T12:55:00-06:00",
+  "asOf": "2026-11-28T11:05:00-06:00",
   "now": {
-   "temp": 40,
+   "temp": 49,
    "cond": "Cloudy"
   },
   "days": [
    [
-    "2026-11-27",
-    "cloudy",
-    42,
-    35,
-    20
-   ],
-   [
     "2026-11-28",
     "cloudy",
-    53,
+    56,
     35,
     10
    ],
@@ -6208,42 +6201,49 @@ window.FEED={
     "rain",
     44,
     32,
-    70
+    75
    ],
    [
     "2026-11-30",
     "clear",
-    47,
-    31,
-    0
+    44,
+    30,
+    5
    ],
    [
     "2026-12-01",
-    "clear",
-    52,
-    35,
+    "partly_cloudy",
+    49,
+    32,
     10
    ],
    [
     "2026-12-02",
     "cloudy",
-    57,
-    37,
+    55,
+    36,
     10
    ],
    [
     "2026-12-03",
     "cloudy",
-    60,
+    58,
     48,
-    15
+    10
    ],
    [
     "2026-12-04",
     "rain",
-    63,
+    56,
     50,
     75
+   ],
+   [
+    "2026-12-05",
+    "clear",
+    53,
+    47,
+    0
    ]
   ],
   "gas": {
