@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-11-28T11:05:00-06:00",
+ "updated": "2026-11-28T22:35:00-06:00",
  "nfl": {
   "week": 12,
   "standings": [
@@ -5546,6 +5546,13 @@ window.FEED={
  "wwe": {
   "news": [
    {
+    "date": "2026-11-28",
+    "title": "Survivor Series results: Bloodline and Team Flair win WarGames, Team Mexico beats Team USA",
+    "summary": "The Bloodline beat 946 in the main event when Reigns speared Lucien Price, but 946 handcuffed Reigns to the cage and beat down his family afterward. Vaquer pinned Jade Cargill to win women's WarGames, Liv Morgan kept the Women's World title over Becky Lynch, and Penta was the sole survivor as Team Mexico beat Team USA.",
+    "source": "ESPN / F4W / Bleacher Report",
+    "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis"
+   },
+   {
     "date": "2026-11-23",
     "title": "Raw: Seth Rollins returns for Team USA, Bloodline and 946 brawl",
     "summary": "Rollins completed Team USA (CM Punk walked out), El Grande Americano joined Team Mexico, and Ethan Page retained the Intercontinental title over Rey Fenix on the final Raw before Survivor Series.",
@@ -5603,31 +5610,51 @@ window.FEED={
     "venue": "Daikin Park",
     "city": "Houston, TX",
     "watch": "ESPN (US, Unlimited plan) · Netflix (international)",
-    "note": "Starts 5 PM CT on the ESPN app (ESPN Unlimited). Daikin Park, Houston.",
+    "note": "Final: Bloodline, Team Flair, Liv Morgan and Team Mexico won.",
     "matches": [
      {
       "title": "Men's WarGames",
       "a": "The Bloodline: Roman Reigns, Jacob Fatu, Jimmy Uso, Jey Uso, Solo Sikoa",
-      "b": "946: Royce Keys, Carmelo Hayes, Cruz Montana, Bronco Nima, Lucien Price"
+      "b": "946: Royce Keys, Carmelo Hayes, Cruz Montana, Bronco Nima, Lucien Price",
+      "winner": "a",
+      "result": "Reigns speared Lucien Price for the win; 946 attacked The Bloodline afterward"
      },
      {
       "title": "Women's WarGames",
       "a": "Charlotte Flair, Stephanie Vaquer, Alexa Bliss, Tatum Paxley, Bayley",
-      "b": "Fatal Influence (Jacy Jayne, Fallon Henley, Lainey Reid), Jade Cargill, Michin"
+      "b": "Fatal Influence (Jacy Jayne, Fallon Henley, Lainey Reid), Jade Cargill, Michin",
+      "winner": "a",
+      "result": "Vaquer pinned Jade Cargill (34:45)"
      },
      {
       "title": "Women's World Championship",
       "a": "Liv Morgan (c)",
-      "b": "Becky Lynch"
+      "b": "Becky Lynch",
+      "winner": "a",
+      "result": "Morgan retained with Oblivion"
      },
      {
       "title": "5-on-5 Elimination",
       "a": "Team USA: Cody Rhodes, CM Punk, Je'Von Evans, LA Knight, Seth Rollins",
-      "b": "Team Mexico: Rey Mysterio, Penta, Rey Fenix, Dragon Lee, El Grande Americano"
+      "b": "Team Mexico: Rey Mysterio, Penta, Rey Fenix, Dragon Lee, El Grande Americano",
+      "winner": "b",
+      "result": "Penta pinned Seth Rollins; Penta sole survivor (40:08)"
      }
     ],
     "source": "WWE.com",
     "url": "https://www.wwe.com/shows/survivor-series-wargames/2026"
+   },
+   {
+    "name": "Wrestlepalooza: Perth",
+    "type": "PLE",
+    "date": "2026-12-12T04:30:00-06:00",
+    "venue": "RAC Arena",
+    "city": "Perth, Australia",
+    "watch": "ESPN (US, Unlimited plan) · Netflix (international)",
+    "note": "6:30 PM in Perth = about 4:30 AM CT Saturday. Card not announced yet.",
+    "matches": [],
+    "source": "WWE.com",
+    "url": "https://www.wwe.com/shows/wrestlepalooza/2026"
    }
   ],
   "shows": [
@@ -6183,9 +6210,9 @@ window.FEED={
   "city": "Chatham, IL",
   "lat": 39.6762,
   "lon": -89.704,
-  "asOf": "2026-11-28T11:05:00-06:00",
+  "asOf": "2026-11-28T22:35:00-06:00",
   "now": {
-   "temp": 49,
+   "temp": 46,
    "cond": "Cloudy"
   },
   "days": [
@@ -6199,22 +6226,22 @@ window.FEED={
    [
     "2026-11-29",
     "rain",
-    44,
-    32,
-    75
+    45,
+    31,
+    77
    ],
    [
     "2026-11-30",
     "clear",
     44,
     30,
-    5
+    0
    ],
    [
     "2026-12-01",
     "partly_cloudy",
-    49,
-    32,
+    50,
+    33,
     10
    ],
    [
@@ -6228,22 +6255,22 @@ window.FEED={
     "2026-12-03",
     "cloudy",
     58,
-    48,
-    10
+    49,
+    15
    ],
    [
     "2026-12-04",
     "rain",
     56,
-    50,
+    49,
     75
    ],
    [
     "2026-12-05",
-    "clear",
+    "cloudy",
     53,
     47,
-    0
+    10
    ]
   ],
   "gas": {
