@@ -1,177 +1,29 @@
 window.FEED={
- "updated": "2026-11-28T22:35:00-06:00",
+ "updated": "2026-12-02T16:10:00-06:00",
  "nfl": {
-  "week": 12,
+  "week": 13,
   "standings": [
-   {
-    "abbr": "BUF",
-    "name": "Buffalo Bills",
-    "conf": "AFC",
-    "div": "AFC East",
-    "w": 10,
-    "l": 1,
-    "confRank": 1,
-    "divRank": 1
-   },
-   {
-    "abbr": "NE",
-    "name": "New England Patriots",
-    "conf": "AFC",
-    "div": "AFC East",
-    "w": 5,
-    "l": 5,
-    "confRank": 8,
-    "divRank": 2
-   },
-   {
-    "abbr": "NYJ",
-    "name": "New York Jets",
-    "conf": "AFC",
-    "div": "AFC East",
-    "w": 3,
-    "l": 8,
-    "confRank": 12,
-    "divRank": 3
-   },
-   {
-    "abbr": "MIA",
-    "name": "Miami Dolphins",
-    "conf": "AFC",
-    "div": "AFC East",
-    "w": 1,
-    "l": 9,
-    "confRank": 15,
-    "divRank": 4
-   },
-   {
-    "abbr": "CIN",
-    "name": "Cincinnati Bengals",
-    "conf": "AFC",
-    "div": "AFC North",
-    "w": 7,
-    "l": 3,
-    "confRank": 4,
-    "divRank": 1
-   },
-   {
-    "abbr": "PIT",
-    "name": "Pittsburgh Steelers",
-    "conf": "AFC",
-    "div": "AFC North",
-    "w": 7,
-    "l": 4,
-    "confRank": 7,
-    "divRank": 3
-   },
-   {
-    "abbr": "CLE",
-    "name": "Cleveland Browns",
-    "conf": "AFC",
-    "div": "AFC North",
-    "w": 6,
-    "l": 4,
-    "confRank": 6,
-    "divRank": 2
-   },
-   {
-    "abbr": "BAL",
-    "name": "Baltimore Ravens",
-    "conf": "AFC",
-    "div": "AFC North",
-    "w": 4,
-    "l": 7,
-    "confRank": 11,
-    "divRank": 4
-   },
-   {
-    "abbr": "JAC",
-    "name": "Jacksonville Jaguars",
-    "conf": "AFC",
-    "div": "AFC South",
-    "w": 7,
-    "l": 3,
-    "confRank": 3,
-    "divRank": 1
-   },
-   {
-    "abbr": "HOU",
-    "name": "Houston Texans",
-    "conf": "AFC",
-    "div": "AFC South",
-    "w": 4,
-    "l": 6,
-    "confRank": 9,
-    "divRank": 2
-   },
-   {
-    "abbr": "IND",
-    "name": "Indianapolis Colts",
-    "conf": "AFC",
-    "div": "AFC South",
-    "w": 3,
-    "l": 8,
-    "confRank": 13,
-    "divRank": 3
-   },
-   {
-    "abbr": "TEN",
-    "name": "Tennessee Titans",
-    "conf": "AFC",
-    "div": "AFC South",
-    "w": 1,
-    "l": 9,
-    "confRank": 16,
-    "divRank": 4
-   },
-   {
-    "abbr": "KC",
-    "name": "Kansas City Chiefs",
-    "conf": "AFC",
-    "div": "AFC West",
-    "w": 8,
-    "l": 3,
-    "confRank": 5,
-    "divRank": 2
-   },
-   {
-    "abbr": "DEN",
-    "name": "Denver Broncos",
-    "conf": "AFC",
-    "div": "AFC West",
-    "w": 8,
-    "l": 3,
-    "confRank": 2,
-    "divRank": 1
-   },
-   {
-    "abbr": "LV",
-    "name": "Las Vegas Raiders",
-    "conf": "AFC",
-    "div": "AFC West",
-    "w": 4,
-    "l": 7,
-    "confRank": 10,
-    "divRank": 3
-   },
-   {
-    "abbr": "LAC",
-    "name": "Los Angeles Chargers",
-    "conf": "AFC",
-    "div": "AFC West",
-    "w": 1,
-    "l": 9,
-    "confRank": 14,
-    "divRank": 4
-   },
    {
     "abbr": "NYG",
     "name": "New York Giants",
     "conf": "NFC",
     "div": "NFC East",
-    "w": 6,
+    "w": 7,
     "l": 3,
     "confRank": 3,
-    "divRank": 1
+    "divRank": 1,
+    "t": 1
+   },
+   {
+    "abbr": "WAS",
+    "name": "Washington Commanders",
+    "conf": "NFC",
+    "div": "NFC East",
+    "w": 5,
+    "l": 5,
+    "confRank": 10,
+    "divRank": 2,
+    "t": 1
    },
    {
     "abbr": "DAL",
@@ -184,16 +36,6 @@ window.FEED={
     "divRank": 3
    },
    {
-    "abbr": "WAS",
-    "name": "Washington Commanders",
-    "conf": "NFC",
-    "div": "NFC East",
-    "w": 4,
-    "l": 5,
-    "confRank": 10,
-    "divRank": 2
-   },
-   {
     "abbr": "PHI",
     "name": "Philadelphia Eagles",
     "conf": "NFC",
@@ -202,6 +44,96 @@ window.FEED={
     "l": 7,
     "confRank": 12,
     "divRank": 4
+   },
+   {
+    "abbr": "CAR",
+    "name": "Carolina Panthers",
+    "conf": "NFC",
+    "div": "NFC South",
+    "w": 6,
+    "l": 5,
+    "confRank": 4,
+    "divRank": 1
+   },
+   {
+    "abbr": "TB",
+    "name": "Tampa Bay Buccaneers",
+    "conf": "NFC",
+    "div": "NFC South",
+    "w": 3,
+    "l": 8,
+    "confRank": 13,
+    "divRank": 2
+   },
+   {
+    "abbr": "ATL",
+    "name": "Atlanta Falcons",
+    "conf": "NFC",
+    "div": "NFC South",
+    "w": 3,
+    "l": 8,
+    "confRank": 14,
+    "divRank": 3
+   },
+   {
+    "abbr": "NO",
+    "name": "New Orleans Saints",
+    "conf": "NFC",
+    "div": "NFC South",
+    "w": 3,
+    "l": 8,
+    "confRank": 15,
+    "divRank": 4
+   },
+   {
+    "abbr": "SF",
+    "name": "San Francisco 49ers",
+    "conf": "NFC",
+    "div": "NFC West",
+    "w": 10,
+    "l": 1,
+    "confRank": 1,
+    "divRank": 1
+   },
+   {
+    "abbr": "LA",
+    "name": "Los Angeles Rams",
+    "conf": "NFC",
+    "div": "NFC West",
+    "w": 7,
+    "l": 4,
+    "confRank": 7,
+    "divRank": 2
+   },
+   {
+    "abbr": "SEA",
+    "name": "Seattle Seahawks",
+    "conf": "NFC",
+    "div": "NFC West",
+    "w": 6,
+    "l": 5,
+    "confRank": 9,
+    "divRank": 3
+   },
+   {
+    "abbr": "ARI",
+    "name": "Arizona Cardinals",
+    "conf": "NFC",
+    "div": "NFC West",
+    "w": 3,
+    "l": 9,
+    "confRank": 16,
+    "divRank": 4
+   },
+   {
+    "abbr": "CHI",
+    "name": "Chicago Bears",
+    "conf": "NFC",
+    "div": "NFC North",
+    "w": 9,
+    "l": 2,
+    "confRank": 2,
+    "divRank": 1
    },
    {
     "abbr": "DET",
@@ -218,20 +150,10 @@ window.FEED={
     "name": "Minnesota Vikings",
     "conf": "NFC",
     "div": "NFC North",
-    "w": 7,
+    "w": 8,
     "l": 3,
     "confRank": 6,
     "divRank": 3
-   },
-   {
-    "abbr": "CHI",
-    "name": "Chicago Bears",
-    "conf": "NFC",
-    "div": "NFC North",
-    "w": 9,
-    "l": 2,
-    "confRank": 2,
-    "divRank": 1
    },
    {
     "abbr": "GB",
@@ -240,222 +162,283 @@ window.FEED={
     "div": "NFC North",
     "w": 6,
     "l": 5,
-    "confRank": 9,
+    "confRank": 8,
     "divRank": 4
    },
    {
-    "abbr": "CAR",
-    "name": "Carolina Panthers",
-    "conf": "NFC",
-    "div": "NFC South",
-    "w": 5,
-    "l": 5,
+    "abbr": "DEN",
+    "name": "Denver Broncos",
+    "conf": "AFC",
+    "div": "AFC West",
+    "w": 8,
+    "l": 3,
     "confRank": 4,
     "divRank": 1
    },
    {
-    "abbr": "TB",
-    "name": "Tampa Bay Buccaneers",
-    "conf": "NFC",
-    "div": "NFC South",
-    "w": 3,
-    "l": 7,
-    "confRank": 13,
+    "abbr": "KC",
+    "name": "Kansas City Chiefs",
+    "conf": "AFC",
+    "div": "AFC West",
+    "w": 8,
+    "l": 3,
+    "confRank": 5,
     "divRank": 2
    },
    {
-    "abbr": "NO",
-    "name": "New Orleans Saints",
-    "conf": "NFC",
-    "div": "NFC South",
-    "w": 3,
+    "abbr": "LV",
+    "name": "Las Vegas Raiders",
+    "conf": "AFC",
+    "div": "AFC West",
+    "w": 5,
     "l": 7,
+    "confRank": 10,
+    "divRank": 3
+   },
+   {
+    "abbr": "LAC",
+    "name": "Los Angeles Chargers",
+    "conf": "AFC",
+    "div": "AFC West",
+    "w": 1,
+    "l": 10,
     "confRank": 15,
     "divRank": 4
    },
    {
-    "abbr": "ATL",
-    "name": "Atlanta Falcons",
-    "conf": "NFC",
-    "div": "NFC South",
-    "w": 3,
-    "l": 7,
-    "confRank": 14,
-    "divRank": 3
-   },
-   {
-    "abbr": "SF",
-    "name": "San Francisco 49ers",
-    "conf": "NFC",
-    "div": "NFC West",
-    "w": 9,
+    "abbr": "BUF",
+    "name": "Buffalo Bills",
+    "conf": "AFC",
+    "div": "AFC East",
+    "w": 10,
     "l": 1,
     "confRank": 1,
     "divRank": 1
    },
    {
-    "abbr": "SEA",
-    "name": "Seattle Seahawks",
-    "conf": "NFC",
-    "div": "NFC West",
+    "abbr": "NE",
+    "name": "New England Patriots",
+    "conf": "AFC",
+    "div": "AFC East",
     "w": 6,
-    "l": 4,
-    "confRank": 8,
-    "divRank": 3
-   },
-   {
-    "abbr": "LA",
-    "name": "Los Angeles Rams",
-    "conf": "NFC",
-    "div": "NFC West",
-    "w": 7,
-    "l": 4,
+    "l": 5,
     "confRank": 7,
     "divRank": 2
    },
    {
-    "abbr": "ARI",
-    "name": "Arizona Cardinals",
-    "conf": "NFC",
-    "div": "NFC West",
-    "w": 3,
+    "abbr": "NYJ",
+    "name": "New York Jets",
+    "conf": "AFC",
+    "div": "AFC East",
+    "w": 4,
     "l": 8,
+    "confRank": 11,
+    "divRank": 3
+   },
+   {
+    "abbr": "MIA",
+    "name": "Miami Dolphins",
+    "conf": "AFC",
+    "div": "AFC East",
+    "w": 1,
+    "l": 10,
+    "confRank": 14,
+    "divRank": 4
+   },
+   {
+    "abbr": "JAC",
+    "name": "Jacksonville Jaguars",
+    "conf": "AFC",
+    "div": "AFC South",
+    "w": 8,
+    "l": 3,
+    "confRank": 2,
+    "divRank": 1
+   },
+   {
+    "abbr": "HOU",
+    "name": "Houston Texans",
+    "conf": "AFC",
+    "div": "AFC South",
+    "w": 5,
+    "l": 6,
+    "confRank": 9,
+    "divRank": 2
+   },
+   {
+    "abbr": "IND",
+    "name": "Indianapolis Colts",
+    "conf": "AFC",
+    "div": "AFC South",
+    "w": 3,
+    "l": 9,
+    "confRank": 13,
+    "divRank": 3
+   },
+   {
+    "abbr": "TEN",
+    "name": "Tennessee Titans",
+    "conf": "AFC",
+    "div": "AFC South",
+    "w": 1,
+    "l": 10,
     "confRank": 16,
+    "divRank": 4
+   },
+   {
+    "abbr": "CIN",
+    "name": "Cincinnati Bengals",
+    "conf": "AFC",
+    "div": "AFC North",
+    "w": 8,
+    "l": 3,
+    "confRank": 3,
+    "divRank": 1
+   },
+   {
+    "abbr": "PIT",
+    "name": "Pittsburgh Steelers",
+    "conf": "AFC",
+    "div": "AFC North",
+    "w": 7,
+    "l": 4,
+    "confRank": 6,
+    "divRank": 2
+   },
+   {
+    "abbr": "CLE",
+    "name": "Cleveland Browns",
+    "conf": "AFC",
+    "div": "AFC North",
+    "w": 6,
+    "l": 5,
+    "confRank": 8,
+    "divRank": 3
+   },
+   {
+    "abbr": "BAL",
+    "name": "Baltimore Ravens",
+    "conf": "AFC",
+    "div": "AFC North",
+    "w": 4,
+    "l": 8,
+    "confRank": 12,
     "divRank": 4
    }
   ],
   "picks": {
-   "week": 12,
-   "label": "Week 12 · Nov 25–30",
-   "madeAt": "2026-11-23",
-   "note": "Week 11 finished 9-4 after Washington upset Cincinnati 22-20 on Monday night. Week 12 kicks off Wednesday with GB@LA.",
+   "week": 13,
+   "label": "Week 13 · Dec 3–7",
+   "madeAt": "2026-12-02",
+   "note": "Week 12 finished 13-3; the only miss on Sunday/Monday was Las Vegas beating Cleveland 16-13 on Sunday night. Byes: BAL, IND, LV, NYJ.",
    "games": [
     {
-     "away": "GB",
-     "home": "LA",
-     "pick": "LA",
-     "prob": 56,
-     "why": "Rams at home, but Puka Nacua is out for the season (Schefter) and Micah Parsons is on track to make his Packers debut (Rapoport). Models have slid toward Green Bay (LA 56%). Closer than it looks."
-    },
-    {
-     "away": "CHI",
-     "home": "DET",
-     "pick": "CHI",
-     "prob": 53,
-     "why": "Thanksgiving opener. Both 8-2; models lean to Chicago even on the road. A true toss-up."
-    },
-    {
-     "away": "PHI",
-     "home": "DAL",
-     "pick": "DAL",
-     "prob": 79,
-     "why": "Dallas just put up 51 on Tennessee; Philadelphia (3-7) snapped a 7-game skid but is still near the bottom of the NFC."
-    },
-    {
      "away": "KC",
-     "home": "BUF",
-     "pick": "BUF",
-     "prob": 58,
-     "why": "Thanksgiving night. Buffalo (9-1) at home vs Kansas City (8-2), who hammered Arizona 34-7. Slight home edge."
-    },
-    {
-     "away": "DEN",
-     "home": "PIT",
-     "pick": "DEN",
-     "prob": 69,
-     "why": "Black Friday. Denver (8-2) has won convincingly; Pittsburgh (6-4) just lost in Philadelphia."
-    },
-    {
-     "away": "NYG",
-     "home": "IND",
-     "pick": "NYG",
-     "prob": 70,
-     "why": "Indianapolis released Daniel Jones and turns to Anthony Richardson; the Giants (6-3) are surging."
-    },
-    {
-     "away": "ATL",
-     "home": "MIN",
-     "pick": "MIN",
-     "prob": 74,
-     "why": "Minnesota (7-3) bounces home after the Mexico City loss; Atlanta is 3-7."
-    },
-    {
-     "away": "TEN",
-     "home": "JAC",
-     "pick": "JAC",
-     "prob": 90,
-     "why": "Biggest gap on the board: Tennessee is 1-9 and allowed 51 in Dallas."
-    },
-    {
-     "away": "BAL",
-     "home": "HOU",
-     "pick": "HOU",
-     "prob": 73,
-     "why": "Houston's defense smothered the Colts 26-3; Baltimore (4-7) lost a shootout in Carolina."
-    },
-    {
-     "away": "NO",
-     "home": "CIN",
-     "pick": "CIN",
-     "prob": 81,
-     "why": "Cincinnati (7-3) comes off a 22-20 MNF loss in Washington; New Orleans (3-7) has struggled to score. Models give CIN about 82%."
-    },
-    {
-     "away": "NYJ",
-     "home": "MIA",
-     "pick": "NYJ",
-     "prob": 69,
-     "why": "The Jets won at LAC; Miami (1-9) has the league's worst record. Low confidence."
-    },
-    {
-     "away": "NE",
-     "home": "LAC",
-     "pick": "NE",
+     "home": "LA",
+     "pick": "KC",
      "prob": 55,
-     "why": "Patriots (5-5) off the bye but without Drake Maye; Chargers are 1-9. Flexed to 3:05 PM CT on CBS."
-    },
-    {
-     "away": "SEA",
-     "home": "SF",
-     "pick": "SF",
-     "prob": 58,
-     "why": "San Francisco (9-1) rolled Minnesota 35-10 on Sunday night; Seattle is 6-4."
+     "why": "Thursday night at SoFi. Both teams are hot (Rams have won five straight), and models barely lean Kansas City."
     },
     {
      "away": "WAS",
-     "home": "ARI",
+     "home": "TEN",
      "pick": "WAS",
-     "prob": 73,
-     "why": "Coin flip between two struggling teams; Arizona was held to 7 in Kansas City."
+     "prob": 68,
+     "why": "Washington (5-5-1) just beat Arizona on the road; Tennessee is 1-10."
     },
     {
-     "away": "LV",
-     "home": "CLE",
-     "pick": "CLE",
+     "away": "GB",
+     "home": "NO",
+     "pick": "GB",
+     "prob": 70,
+     "why": "Green Bay needs it to stay in the NFC wild-card race; New Orleans is 3-8."
+    },
+    {
+     "away": "SF",
+     "home": "NYG",
+     "pick": "SF",
+     "prob": 72,
+     "why": "The 10-1 49ers own the NFC's top seed; the Giants (7-3-1) are better than their reputation but outgunned."
+    },
+    {
+     "away": "JAC",
+     "home": "CHI",
+     "pick": "CHI",
+     "prob": 59,
+     "why": "Two 8-3 and 9-2 contenders; Chicago at home off the Thanksgiving win in Detroit."
+    },
+    {
+     "away": "LAC",
+     "home": "TB",
+     "pick": "TB",
+     "prob": 74,
+     "why": "The Chargers (1-10) were routed 35-10 by New England with a backup QB; Tampa Bay is 3-8 but at home."
+    },
+    {
+     "away": "DET",
+     "home": "ATL",
+     "pick": "DET",
      "prob": 68,
-     "why": "Flexed into SNF. Cleveland (6-4) at home; Las Vegas may be without Brock Bowers again."
+     "why": "Detroit (8-3) rebounds from the Thanksgiving loss against 3-8 Atlanta."
+    },
+    {
+     "away": "CIN",
+     "home": "CLE",
+     "pick": "CIN",
+     "prob": 75,
+     "why": "Cincinnati (8-3) leads the AFC North; Cleveland lost on Sunday night to Las Vegas."
+    },
+    {
+     "away": "PHI",
+     "home": "ARI",
+     "pick": "PHI",
+     "prob": 67,
+     "why": "Philadelphia won a 39-38 shootout in Dallas; Arizona is 3-9."
+    },
+    {
+     "away": "MIA",
+     "home": "DEN",
+     "pick": "DEN",
+     "prob": 92,
+     "why": "Biggest favorite of the week: Denver at home against 1-10 Miami."
+    },
+    {
+     "away": "BUF",
+     "home": "NE",
+     "pick": "BUF",
+     "prob": 82,
+     "why": "Rematch of New England's Week 4 upset in Buffalo, but now it's Tommy DeVito instead of Drake Maye against the AFC's best team."
     },
     {
      "away": "CAR",
-     "home": "TB",
-     "pick": "CAR",
-     "prob": 55,
-     "why": "Week 12 MNF. Carolina (5-5) just beat Baltimore; Baker Mayfield is playing through plantar fasciitis (Schefter).",
-     "est": true
+     "home": "MIN",
+     "pick": "MIN",
+     "prob": 75,
+     "why": "Carolina (6-5) just dropped 38 on Tampa Bay, but Minnesota is 8-3 at home."
+    },
+    {
+     "away": "HOU",
+     "home": "PIT",
+     "pick": "HOU",
+     "prob": 56,
+     "why": "Big AFC wild-card game: Houston has won five of seven; Pittsburgh is 7-4 off the Black Friday rout of Denver."
+    },
+    {
+     "away": "DAL",
+     "home": "SEA",
+     "pick": "SEA",
+     "prob": 72,
+     "why": "Seattle at home on Monday night; Dallas (5-7) is fading after the loss to Philadelphia."
     }
    ],
    "sources": [
     {
-     "name": "Sports data model win probabilities (Nov 23)",
-     "url": "https://www.nfl.com/schedules/"
+     "name": "Sportradar win probabilities",
+     "url": "https://www.espn.com/nfl/schedule"
     },
     {
-     "name": "NFL.com: Week 12 flex scheduling",
-     "url": "https://www.nfl.com/news/week-12-schedule-change"
-    },
-    {
-     "name": "ESPN injury & transaction reports",
-     "url": "https://www.espn.com/nfl/"
+     "name": "NFL.com playoff model",
+     "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season"
     }
    ]
   },
@@ -591,8 +574,8 @@ window.FEED={
    {
     "week": 12,
     "label": "Week 12",
-    "w": 3,
-    "l": 2,
+    "w": 13,
+    "l": 3,
     "games": [
      {
       "away": "GB",
@@ -633,6 +616,94 @@ window.FEED={
       "prob": 69,
       "result": "DEN 5, PIT 27",
       "correct": false
+     },
+     {
+      "away": "NYG",
+      "home": "IND",
+      "pick": "NYG",
+      "prob": 70,
+      "result": "NYG 34, IND 30",
+      "correct": true
+     },
+     {
+      "away": "ATL",
+      "home": "MIN",
+      "pick": "MIN",
+      "prob": 74,
+      "result": "ATL 14, MIN 28",
+      "correct": true
+     },
+     {
+      "away": "TEN",
+      "home": "JAC",
+      "pick": "JAC",
+      "prob": 90,
+      "result": "TEN 20, JAC 37",
+      "correct": true
+     },
+     {
+      "away": "BAL",
+      "home": "HOU",
+      "pick": "HOU",
+      "prob": 73,
+      "result": "BAL 23, HOU 26",
+      "correct": true
+     },
+     {
+      "away": "NO",
+      "home": "CIN",
+      "pick": "CIN",
+      "prob": 81,
+      "result": "NO 9, CIN 19",
+      "correct": true
+     },
+     {
+      "away": "NYJ",
+      "home": "MIA",
+      "pick": "NYJ",
+      "prob": 69,
+      "result": "NYJ 23, MIA 12",
+      "correct": true
+     },
+     {
+      "away": "NE",
+      "home": "LAC",
+      "pick": "NE",
+      "prob": 55,
+      "result": "NE 35, LAC 10",
+      "correct": true
+     },
+     {
+      "away": "SEA",
+      "home": "SF",
+      "pick": "SF",
+      "prob": 58,
+      "result": "SEA 17, SF 20",
+      "correct": true
+     },
+     {
+      "away": "WAS",
+      "home": "ARI",
+      "pick": "WAS",
+      "prob": 73,
+      "result": "WAS 27, ARI 17",
+      "correct": true
+     },
+     {
+      "away": "LV",
+      "home": "CLE",
+      "pick": "CLE",
+      "prob": 68,
+      "result": "LV 16, CLE 13",
+      "correct": false
+     },
+     {
+      "away": "CAR",
+      "home": "TB",
+      "pick": "CAR",
+      "prob": 55,
+      "result": "CAR 38, TB 20",
+      "correct": true
      }
     ]
    }
@@ -3842,132 +3913,16 @@ window.FEED={
   },
   "nextGames": {
    "NE": {
-    "week": 12,
-    "opp": "LAC",
-    "home": false,
-    "time": "2026-11-29T21:05:00Z",
-    "tv": "CBS · 3:05 PM CT (flexed out of SNF)",
-    "venue": "SoFi Stadium",
+    "week": 13,
+    "opp": "BUF",
+    "home": true,
+    "time": "2026-12-06T21:25:00Z",
+    "tv": "CBS · 3:25 PM CT",
+    "venue": "Gillette Stadium",
     "byeWeek": 11
    }
   },
   "games": [
-   {
-    "away": "GB",
-    "home": "NE",
-    "as": 45,
-    "hs": 27,
-    "status": "final",
-    "time": "2026-11-08T21:25:00Z"
-   },
-   {
-    "away": "NYG",
-    "home": "PHI",
-    "as": 19,
-    "hs": 11,
-    "status": "final",
-    "time": "2026-11-08T18:00:00Z"
-   },
-   {
-    "away": "HOU",
-    "home": "LAC",
-    "as": 44,
-    "hs": 22,
-    "status": "final",
-    "time": "2026-11-08T21:05:00Z"
-   },
-   {
-    "away": "LV",
-    "home": "SF",
-    "as": 17,
-    "hs": 38,
-    "status": "final",
-    "time": "2026-11-08T21:25:00Z"
-   },
-   {
-    "away": "ARI",
-    "home": "SEA",
-    "as": 3,
-    "hs": 17,
-    "status": "final",
-    "time": "2026-11-08T21:25:00Z"
-   },
-   {
-    "away": "TB",
-    "home": "CHI",
-    "as": 24,
-    "hs": 27,
-    "status": "final",
-    "time": "2026-11-09T01:20:00Z",
-    "tag": "SNF"
-   },
-   {
-    "away": "BUF",
-    "home": "MIN",
-    "as": 23,
-    "hs": 6,
-    "status": "final",
-    "time": "2026-11-10T01:15:00Z",
-    "tag": "MNF"
-   },
-   {
-    "away": "WAS",
-    "home": "NYG",
-    "as": 24,
-    "hs": 21,
-    "status": "final",
-    "time": "2026-11-13T01:15:00Z",
-    "tag": "TNF"
-   },
-   {
-    "away": "NE",
-    "home": "DET",
-    "as": 10,
-    "hs": 35,
-    "status": "final",
-    "time": "2026-11-15T14:30:00Z",
-    "tag": "Munich"
-   },
-   {
-    "away": "KC",
-    "home": "ATL",
-    "as": 35,
-    "hs": 13,
-    "status": "final",
-    "time": "2026-11-15T18:00:00Z"
-   },
-   {
-    "away": "BUF",
-    "home": "NYJ",
-    "as": 31,
-    "hs": 12,
-    "status": "final",
-    "time": "2026-11-15T18:00:00Z"
-   },
-   {
-    "away": "MIA",
-    "home": "IND",
-    "as": 22,
-    "hs": 24,
-    "status": "final",
-    "time": "2026-11-15T18:00:00Z"
-   },
-   {
-    "away": "MIN",
-    "home": "GB",
-    "as": 30,
-    "hs": 10,
-    "status": "final",
-    "time": "2026-11-15T18:00:00Z"
-   },
-   {
-    "away": "CAR",
-    "home": "NO",
-    "as": 20,
-    "hs": 17,
-    "status": "final",
-    "time": "2026-11-15T18:00:00Z"
-   },
    {
     "away": "JAC",
     "home": "TEN",
@@ -4179,93 +4134,244 @@ window.FEED={
    {
     "away": "NYG",
     "home": "IND",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-29T18:00:00Z",
-    "fav": "NYG",
-    "favPct": 70
+    "as": 34,
+    "hs": 30
    },
    {
     "away": "ATL",
     "home": "MIN",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-29T18:00:00Z",
-    "fav": "MIN",
-    "favPct": 74
+    "as": 14,
+    "hs": 28
    },
    {
     "away": "TEN",
     "home": "JAC",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-29T18:00:00Z",
-    "fav": "JAC",
-    "favPct": 90
+    "as": 20,
+    "hs": 37
    },
    {
     "away": "BAL",
     "home": "HOU",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-29T18:00:00Z",
-    "fav": "HOU",
-    "favPct": 73
+    "as": 23,
+    "hs": 26
    },
    {
     "away": "NO",
     "home": "CIN",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-29T18:00:00Z",
-    "fav": "CIN",
-    "favPct": 81
+    "as": 9,
+    "hs": 19
    },
    {
     "away": "NYJ",
     "home": "MIA",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-29T18:00:00Z",
-    "fav": "NYJ",
-    "favPct": 69
-   },
-   {
-    "away": "SEA",
-    "home": "SF",
-    "status": "upcoming",
-    "time": "2026-11-29T21:25:00Z",
-    "fav": "SF",
-    "favPct": 58
-   },
-   {
-    "away": "WAS",
-    "home": "ARI",
-    "status": "upcoming",
-    "time": "2026-11-29T21:25:00Z",
-    "fav": "WAS",
-    "favPct": 73
+    "as": 23,
+    "hs": 12
    },
    {
     "away": "NE",
     "home": "LAC",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-29T21:05:00Z",
-    "fav": "NE",
-    "favPct": 55
+    "as": 35,
+    "hs": 10
+   },
+   {
+    "away": "SEA",
+    "home": "SF",
+    "status": "final",
+    "time": "2026-11-29T21:25:00Z",
+    "as": 17,
+    "hs": 20
+   },
+   {
+    "away": "WAS",
+    "home": "ARI",
+    "status": "final",
+    "time": "2026-11-29T21:25:00Z",
+    "as": 27,
+    "hs": 17
    },
    {
     "away": "LV",
     "home": "CLE",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-11-30T01:20:00Z",
     "tag": "SNF",
-    "fav": "CLE",
-    "favPct": 68
+    "as": 16,
+    "hs": 13
    },
    {
     "away": "CAR",
     "home": "TB",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-12-01T01:15:00Z",
+    "tag": "MNF",
+    "as": 38,
+    "hs": 20
+   },
+   {
+    "away": "KC",
+    "home": "LA",
+    "status": "upcoming",
+    "time": "2026-12-04T01:15:00Z",
+    "fav": "KC",
+    "favPct": 55,
+    "tag": "TNF"
+   },
+   {
+    "away": "WAS",
+    "home": "TEN",
+    "status": "upcoming",
+    "time": "2026-12-06T18:00:00Z",
+    "fav": "WAS",
+    "favPct": 68
+   },
+   {
+    "away": "GB",
+    "home": "NO",
+    "status": "upcoming",
+    "time": "2026-12-06T18:00:00Z",
+    "fav": "GB",
+    "favPct": 70
+   },
+   {
+    "away": "SF",
+    "home": "NYG",
+    "status": "upcoming",
+    "time": "2026-12-06T18:00:00Z",
+    "fav": "SF",
+    "favPct": 72
+   },
+   {
+    "away": "JAC",
+    "home": "CHI",
+    "status": "upcoming",
+    "time": "2026-12-06T18:00:00Z",
+    "fav": "CHI",
+    "favPct": 59
+   },
+   {
+    "away": "LAC",
+    "home": "TB",
+    "status": "upcoming",
+    "time": "2026-12-06T18:00:00Z",
+    "fav": "TB",
+    "favPct": 74
+   },
+   {
+    "away": "DET",
+    "home": "ATL",
+    "status": "upcoming",
+    "time": "2026-12-06T18:00:00Z",
+    "fav": "DET",
+    "favPct": 68
+   },
+   {
+    "away": "CIN",
+    "home": "CLE",
+    "status": "upcoming",
+    "time": "2026-12-06T18:00:00Z",
+    "fav": "CIN",
+    "favPct": 75
+   },
+   {
+    "away": "PHI",
+    "home": "ARI",
+    "status": "upcoming",
+    "time": "2026-12-06T21:05:00Z",
+    "fav": "PHI",
+    "favPct": 67
+   },
+   {
+    "away": "MIA",
+    "home": "DEN",
+    "status": "upcoming",
+    "time": "2026-12-06T21:05:00Z",
+    "fav": "DEN",
+    "favPct": 92
+   },
+   {
+    "away": "BUF",
+    "home": "NE",
+    "status": "upcoming",
+    "time": "2026-12-06T21:25:00Z",
+    "fav": "BUF",
+    "favPct": 82
+   },
+   {
+    "away": "CAR",
+    "home": "MIN",
+    "status": "upcoming",
+    "time": "2026-12-06T21:25:00Z",
+    "fav": "MIN",
+    "favPct": 75
+   },
+   {
+    "away": "HOU",
+    "home": "PIT",
+    "status": "upcoming",
+    "time": "2026-12-07T01:20:00Z",
+    "fav": "HOU",
+    "favPct": 56,
+    "tag": "SNF"
+   },
+   {
+    "away": "DAL",
+    "home": "SEA",
+    "status": "upcoming",
+    "time": "2026-12-08T01:15:00Z",
+    "fav": "SEA",
+    "favPct": 72,
     "tag": "MNF"
    }
   ],
   "news": [
+   {
+    "date": "2026-11-29",
+    "title": "Patriots rout Chargers 35-10 behind Stevenson's four touchdowns",
+    "summary": "Tommy DeVito won his first start in the battle of backups, Rhamondre Stevenson scored a career-high four touchdowns, and New England snapped a two-game skid to move to 6-5.",
+    "source": "ESPN / AP",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+    "teams": [
+     "NE",
+     "LAC"
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "title": "NFL.com model: Patriots' playoff odds jump to 58%",
+    "summary": "The Next Gen Stats model gives New England a 58% playoff chance entering Week 13 — 79% with a win over Buffalo, 52% with a loss.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season",
+    "teams": [
+     "NE"
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "title": "Raiders edge Browns 16-13; Panthers rout Bucs on Monday night",
+    "summary": "Las Vegas won on Sunday night in Cleveland, and Carolina beat Tampa Bay 38-20 to move to 6-5 and lead the NFC South.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/scoreboard",
+    "teams": [
+     "LV",
+     "CLE",
+     "CAR",
+     "TB"
+    ]
+   },
    {
     "title": "Steelers rout Broncos 27-5 on Black Friday",
     "summary": "Pittsburgh scored on a T.J. Watt fumble recovery and a Jalen Ramsey pick-six to improve to 7-4, putting more distance between itself and the 5-5 Patriots in the AFC wild-card race.",
@@ -4717,21 +4823,21 @@ window.FEED={
    }
   ],
   "injuries": {
-   "asOf": "2026-11-27",
+   "asOf": "2026-12-02",
    "NE": [
     [
      "Drake Maye",
      "QB",
      "Fractured right fibula (no surgery)",
      "Out",
-     "Out at least six weeks (Rapoport); outside chance to return late in the season"
+     "Inactive for the Chargers win; DeVito starting vs. Buffalo"
     ],
     [
      "A.J. Brown",
      "WR",
      "Hamstring",
-     "Out",
-     "Ruled out for Sunday (DNP all week)"
+     "TBD",
+     "Missed Week 12; Week 13 status comes with Wednesday's practice report"
     ],
     [
      "Romeo Doubs",
@@ -5050,24 +5156,28 @@ window.FEED={
    ]
   },
   "gameday": {
-   "game": "NE@LAC",
-   "venue": "SoFi Stadium, Inglewood, CA",
-   "weather": "Indoors (covered stadium)",
-   "line": "Patriots are road underdogs",
+   "game": "BUF@NE",
+   "venue": "Gillette Stadium, Foxborough, MA",
+   "weather": "Outdoors — check the forecast closer to kickoff",
+   "line": "Patriots are double-digit home underdogs",
    "keys": [
-    "Backup vs. backup: Justin Herbert (concussion) is out, so DJ Uiagalelei makes his first NFL start against Tommy DeVito.",
-    "Protect Tommy DeVito: he struggled in relief at Munich, so quick throws and the run game with Rhamondre Stevenson matter.",
-    "Find targets without A.J. Brown: expect more of DeMario Douglas, Mack Hollins and Hunter Henry.",
-    "Win the turnover battle: New England has lost three of its last four and can't afford giveaways."
+    "Tommy DeVito makes his second straight start with Drake Maye out (fractured right fibula).",
+    "Lean on the run again: Rhamondre Stevenson scored four touchdowns at the Chargers.",
+    "Slow down James Cook — Buffalo's offense runs through him.",
+    "New England already beat Buffalo 29-26 in Week 4, the Bills' only loss."
    ],
    "sources": [
     {
-     "name": "SI",
-     "url": "https://www.si.com/betting/patriots-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-12-01m85jrse2m3"
+     "name": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/betting/articles/bills-open-double-digit-favorites-171540249.html"
     },
     {
-     "name": "Patch",
-     "url": "https://patch.com/massachusetts/foxborough/here-are-patriots-odds-beat-chargers-week-12"
+     "name": "Athlon Sports",
+     "url": "https://athlonsports.com/nfl/bills-truths-lie-week-13-patriots"
+    },
+    {
+     "name": "Patriots.com",
+     "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-blowout-win-over-the-chargers-in-week-12"
     }
    ]
   },
@@ -5078,29 +5188,22 @@ window.FEED={
   },
   "playoff": {
    "team": "NE",
-   "asOf": "2026-11-25",
+   "asOf": "2026-12-02",
    "odds": {
-    "pct": 39,
-    "ifWin": 54,
-    "ifLoss": 28,
-    "game": "at Chargers (Week 12)",
+    "pct": 58,
+    "ifWin": 79,
+    "ifLoss": 52,
+    "game": "vs Bills (Week 13)",
     "src": {
      "name": "NFL.com · Next Gen Stats playoff model",
-     "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-week-12-2026-season"
+     "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season"
     }
    },
    "notes": [
-    "New England owns the head-to-head tiebreaker over Pittsburgh, the current No. 7 seed.",
+    "New England is the AFC's No. 7 seed at 6-5, one game ahead of Houston (5-6) and tied with Cleveland.",
     "Seeds 1–4 go to division winners; 5–7 are the three best non-division winners."
    ],
    "remaining": [
-    [
-     12,
-     "2026-11-29T21:05:00Z",
-     "LAC",
-     false,
-     "CBS"
-    ],
     [
      13,
      "2026-12-06T21:25:00Z",
@@ -5131,31 +5234,27 @@ window.FEED={
     ],
     [
      17,
-     "Jan 2–3",
+     "2027-01-03T18:00:00Z",
      "DEN",
      true,
-     "TBD"
+     "Flex · TBD"
     ],
     [
      18,
-     "Jan 9–10",
+     "2027-01-10T18:00:00Z",
      "MIA",
      true,
-     "TBD"
+     "Flex · TBD"
     ]
    ],
    "sources": [
     {
      "name": "NFL.com playoff probabilities",
-     "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-week-12-2026-season"
+     "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season"
     },
     {
-     "name": "98.5 The Sports Hub",
-     "url": "https://985thesportshub.com/2026/11/23/patriots-playoff-odds-week-12-steelers-browns/"
-    },
-    {
-     "name": "ESPN schedule",
-     "url": "https://www.espn.com/nfl/story/_/page/nflschedulerelease-48738217/new-england-patriots-nfl-schedule-2026-takeaways-predictions"
+     "name": "Pro Football Network",
+     "url": "https://www.profootballnetwork.com/nfl-playoff-picture-week-13-2026/"
     }
    ]
   }
@@ -5546,6 +5645,20 @@ window.FEED={
  "wwe": {
   "news": [
    {
+    "date": "2026-11-30",
+    "title": "Raw: The 946 attack Roman Reigns again; Penta & Evans and IYO SKY retain",
+    "summary": "Rey Mysterio announced his retirement tour starts on the first Raw of 2027, Penta and Je'Von Evans kept the tag titles, IYO SKY beat Sol Ruca, and The 946 put Reigns through the announce table to close the show.",
+    "source": "Bleacher Report / SI",
+    "url": "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "Bronson Reed dies at 38",
+    "summary": "WWE announced that Jermaine Haley, known as Bronson Reed, died of medical complications. Survivor Series opened with a 10-bell salute in his honor.",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/sports/wrestling/wwe-wrestler-bronson-reed-dies-rcna611656"
+   },
+   {
     "date": "2026-11-28",
     "title": "Survivor Series results: Bloodline and Team Flair win WarGames, Team Mexico beats Team USA",
     "summary": "The Bloodline beat 946 in the main event when Reigns speared Lucien Price, but 946 handcuffed Reigns to the cage and beat down his family afterward. Vaquer pinned Jade Cargill to win women's WarGames, Liv Morgan kept the Women's World title over Becky Lynch, and Penta was the sole survivor as Team Mexico beat Team USA.",
@@ -5647,12 +5760,18 @@ window.FEED={
    {
     "name": "Wrestlepalooza: Perth",
     "type": "PLE",
-    "date": "2026-12-12T04:30:00-06:00",
+    "date": "2026-12-12T05:00:00-06:00",
     "venue": "RAC Arena",
     "city": "Perth, Australia",
     "watch": "ESPN (US, Unlimited plan) · Netflix (international)",
-    "note": "6:30 PM in Perth = about 4:30 AM CT Saturday. Card not announced yet.",
-    "matches": [],
+    "note": "Starts 6 AM ET / 5 AM CT Saturday on the ESPN app. More matches to be announced.",
+    "matches": [
+     {
+      "title": "Intercontinental Championship",
+      "a": "Ethan Page (c)",
+      "b": "Chad Gable"
+     }
+    ],
     "source": "WWE.com",
     "url": "https://www.wwe.com/shows/wrestlepalooza/2026"
    }
@@ -6159,32 +6278,32 @@ window.FEED={
   ]
  },
  "stocks": {
-  "asOf": "2026-11-27T13:00:00-05:00",
-  "session": "Close · Fri Nov 27 (early close)",
-  "headline": "Wall Street's best week in more than a year: the S&P 500 rose 1.6% Friday and 5.6% for the week, its biggest weekly gain since April 2025.",
+  "asOf": "2026-12-01T16:00:00-05:00",
+  "session": "Close · Tue Dec 1",
+  "headline": "The S&P 500 rose 0.8% Tuesday for its first three-day winning streak since before Halloween, led by Nvidia.",
   "items": [
    {
     "sym": "S&P 500",
     "name": "S&P 500",
-    "price": 7297.49,
-    "chg": 114.71,
-    "pct": 1.6,
+    "price": 7404.2,
+    "chg": 59.47,
+    "pct": 0.81,
     "idx": true
    },
    {
     "sym": "DOW",
     "name": "Dow Jones Industrial Average",
-    "price": 50774.94,
-    "chg": 591.99,
-    "pct": 1.18,
+    "price": 50935.33,
+    "chg": 111.6,
+    "pct": 0.22,
     "idx": true
    },
    {
     "sym": "NASDAQ",
     "name": "Nasdaq Composite",
-    "price": 24129.5,
-    "chg": 543.7,
-    "pct": 2.31,
+    "price": 24800.05,
+    "chg": 320.84,
+    "pct": 1.31,
     "idx": true
    },
    {
@@ -6210,66 +6329,66 @@ window.FEED={
   "city": "Chatham, IL",
   "lat": 39.6762,
   "lon": -89.704,
-  "asOf": "2026-11-28T22:35:00-06:00",
+  "asOf": "2026-12-02T16:10:00-06:00",
   "now": {
-   "temp": 46,
+   "temp": 58,
    "cond": "Cloudy"
   },
   "days": [
    [
-    "2026-11-28",
-    "cloudy",
-    56,
-    35,
-    10
-   ],
-   [
-    "2026-11-29",
-    "rain",
-    45,
-    31,
-    77
-   ],
-   [
-    "2026-11-30",
-    "clear",
-    44,
-    30,
-    0
-   ],
-   [
-    "2026-12-01",
-    "partly_cloudy",
-    50,
-    33,
-    10
-   ],
-   [
     "2026-12-02",
     "cloudy",
-    55,
-    36,
+    60,
+    37,
     10
    ],
    [
     "2026-12-03",
-    "cloudy",
-    58,
-    49,
-    15
+    "rain",
+    59,
+    47,
+    30
    ],
    [
     "2026-12-04",
-    "rain",
-    56,
-    49,
-    75
+    "cloudy",
+    60,
+    50,
+    15
    ],
    [
     "2026-12-05",
     "cloudy",
-    53,
+    57,
+    51,
+    10
+   ],
+   [
+    "2026-12-06",
+    "rain",
+    56,
+    39,
+    85
+   ],
+   [
+    "2026-12-07",
+    "cloudy",
+    43,
+    28,
+    15
+   ],
+   [
+    "2026-12-08",
+    "clear",
+    46,
+    28,
+    0
+   ],
+   [
+    "2026-12-09",
+    "clear",
     47,
+    32,
     10
    ]
   ],
@@ -6296,6 +6415,14 @@ window.FEED={
    [
     "2026-11-27",
     7297.49
+   ],
+   [
+    "2026-11-30",
+    7344.73
+   ],
+   [
+    "2026-12-01",
+    7404.2
    ]
   ],
   "DOW": [
@@ -6310,6 +6437,14 @@ window.FEED={
    [
     "2026-11-27",
     50774.94
+   ],
+   [
+    "2026-11-30",
+    50823.73
+   ],
+   [
+    "2026-12-01",
+    50935.33
    ]
   ],
   "NASDAQ": [
@@ -6324,7 +6459,81 @@ window.FEED={
    [
     "2026-11-27",
     24129.5
+   ],
+   [
+    "2026-11-30",
+    24479.21
+   ],
+   [
+    "2026-12-01",
+    24800.05
    ]
   ]
+ },
+ "onThisDay": {
+  "sources": [
+   {
+    "name": "Britannica",
+    "url": "https://www.britannica.com/on-this-day"
+   },
+   {
+    "name": "History.com",
+    "url": "https://www.history.com/this-day-in-history"
+   }
+  ],
+  "days": {
+   "12-03": {
+    "events": [
+     [
+      1818,
+      "Illinois becomes the 21st U.S. state."
+     ],
+     [
+      1967,
+      "Surgeon Christiaan Barnard performs the first human heart transplant, in Cape Town, South Africa."
+     ],
+     [
+      1984,
+      "A gas leak at a Union Carbide pesticide plant in Bhopal, India, kills thousands in one of the worst industrial disasters ever."
+     ]
+    ],
+    "births": [
+     [
+      1960,
+      "Julianne Moore, Oscar-winning actress"
+     ],
+     [
+      1948,
+      "Ozzy Osbourne, Black Sabbath singer"
+     ]
+    ]
+   },
+   "12-04": {
+    "events": [
+     [
+      1783,
+      "George Washington bids farewell to his officers at Fraunces Tavern in New York City."
+     ],
+     [
+      1991,
+      "Pan American World Airways ceases operations after 64 years."
+     ],
+     [
+      1942,
+      "U.S. bombers strike mainland Italy for the first time in World War II."
+     ]
+    ],
+    "births": [
+     [
+      1969,
+      "Jay-Z, rapper and entrepreneur"
+     ],
+     [
+      1949,
+      "Jeff Bridges, Oscar-winning actor"
+     ]
+    ]
+   }
+  }
  }
 };
