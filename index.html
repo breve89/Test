@@ -2026,7 +2026,7 @@ function seeded(seed){let x=0;for(const c of String(seed))x=(x*31+c.charCodeAt(0
 const CH_POOLS=[["nfl","NFL"],["sw","Star Wars"],["mv_all","Marvel"],["world","World"],["hist_all","History"],["wwe","WWE"],["vg","Video games"]];
 function chQuestions(day){const r=seeded("chal"+day);const pools=CH_POOLS.filter(([k])=>TRIVIA[k]&&TRIVIA[k].length);const pick=pools.slice().sort(()=>r()-.5).slice(0,5);
   return pick.map(([k,l])=>{const q=TRIVIA[k][Math.floor(r()*TRIVIA[k].length)];const order=[0,1,2,3].sort(()=>r()-.5);return {src:l,q:q[0],opts:order.map(i=>q[1][i]),ans:order.indexOf(q[2]),exp:q[3]};});}
-function chState(){return Store.me("challenge",{days:{},best:0});}
+function chState(){const c=Store.me("challenge",{days:{},best:0});if(!c.days||typeof c.days!=="object")c.days={};return c;}
 function chStreak(st){let n=0;const d=ctNow();for(let i=0;i<400;i++){const k=ymdL(d);if(st.days[k]&&st.days[k].done)n++;else if(i>0)break;d.setDate(d.getDate()-1);}return n;}
 let chIdx=0;
 function renderChallenge(){const el=$("#chalCard");if(!el)return;const day=ymdL(ctNow());const st=chState();const qs=chQuestions(day);if(qs.length<3){el.innerHTML="";return;}
@@ -2035,7 +2035,7 @@ function renderChallenge(){const el=$("#chalCard");if(!el)return;const day=ymdL(
     el.innerHTML=`<div class="card chal"><h3>Daily challenge <span class="tag">${chStreak(st)} day streak</span></h3><div class="chdone"><div class="n">${sc}/${qs.length}</div><div><b>${sc===qs.length?"Perfect score!":sc>=3?"Nice work.":"Tomorrow's another shot."}</b><small>${qs.map((q,i)=>`<span class="${rec.a[i]===q.ans?"ok":"no"}" title="${esc(q.src)}">${rec.a[i]===q.ans?"✓":"✗"} ${esc(q.src)}</span>`).join("")}</small><small class="muted">New questions at midnight. Best streak: ${Math.max(st.best||0,chStreak(st))} day${Math.max(st.best||0,chStreak(st))===1?"":"s"}.</small></div></div></div>`;return;}
   chIdx=Math.min(rec.a.length,qs.length-1);const q=qs[chIdx];const answered=rec.a.length>chIdx;
   el.innerHTML=`<div class="card chal"><h3>Daily challenge <span class="tag">${esc(q.src)} · ${chIdx+1} of ${qs.length}</span></h3><p class="chq">${esc(q.q)}</p><div class="chopts">${q.opts.map((o,i)=>`<button data-cha="${i}" ${answered?"disabled":""} class="${answered&&i===q.ans?"right":answered&&i===rec.a[chIdx]?"wrong":""}">${esc(o)}</button>`).join("")}</div><div class="chprog">${qs.map((x,i)=>`<i class="${i<rec.a.length?(rec.a[i]===x.ans?"ok":"no"):i===chIdx?"cur":""}"></i>`).join("")}<span class="small muted">${chStreak(st)} day streak</span></div></div>`;
-  el.onclick=e=>{const b=e.target.closest("[data-cha]");if(!b||b.disabled)return;const st2=chState();const r2=st2.days[day];r2.a.push(+b.dataset.cha);const right=+b.dataset.cha===q.ans;
+  el.onclick=e=>{const b=e.target.closest("[data-cha]");if(!b||b.disabled)return;const st2=chState();if(!st2.days)st2.days={};const r2=st2.days[day]||(st2.days[day]={a:[],done:false});if(!Array.isArray(r2.a))r2.a=[];if(r2.a.length!==chIdx){renderChallenge();return;}r2.a.push(+b.dataset.cha);const right=+b.dataset.cha===q.ans;
     $$("#chalCard [data-cha]").forEach((x,i)=>{x.disabled=true;if(i===q.ans)x.classList.add("right");else if(x===b)x.classList.add("wrong");});
     const nx=document.createElement("div");nx.className="chexp";nx.innerHTML=`<b>${right?"Correct!":"Not quite."}</b> ${esc(q.exp||"")} <button class="btn sm pri" id="chNext">${r2.a.length>=qs.length?"See score":"Next"}</button>`;$("#chalCard .chal").appendChild(nx);
     if(r2.a.length>=qs.length){r2.done=true;st2.best=Math.max(st2.best||0,chStreak(st2));}
@@ -2146,7 +2146,7 @@ function wirePrayers(){const f=$("#prForm");if(!f)return;f.onsubmit=e=>{e.preven
   $("#prList").onclick=async e=>{const L=Store.me("prayers",[]);const a=e.target.closest("[data-pra]"),u=e.target.closest("[data-pru]"),d=e.target.closest("[data-prd]");const id=(a||u||d||{}).dataset;if(!id)return;const x=L.find(p=>p.id===(id.pra||id.pru||id.prd));if(!x)return;
     if(a){x.ans=Date.now();toast("Praise God! Moved to answered.");}if(u){delete x.ans;}
     if(d){if(!(await confirmBox("Delete this prayer request?")))return;L.splice(L.indexOf(x),1);}Store.saveMe();renderPrayers();};renderPrayers();}
-function initFeat2(){[renderPlayoffs,renderChallenge,renderRecap,renderWeekCal,wireCalendar,wireRest,renderPRBoard,wireRumble,wireVerseMem,wireSermons,wirePrayers].forEach(fn=>{try{fn();}catch(e){console.error(e)}});
+function initFeat2(){Store.onChange(()=>{try{renderChallenge();}catch(e){}});[renderPlayoffs,renderChallenge,renderRecap,renderWeekCal,wireCalendar,wireRest,renderPRBoard,wireRumble,wireVerseMem,wireSermons,wirePrayers].forEach(fn=>{try{fn();}catch(e){console.error(e)}});
   window.addEventListener("hashchange",()=>{const h=location.hash;if(h==="#home"||h===""){try{renderRecap();renderWeekCal();}catch(e){}}if(h.startsWith("#me-calendar"))try{renderCalendar();}catch(e){}if(h.startsWith("#workouts"))try{renderPRBoard();}catch(e){}});}
 /* =====================================================
    PLAYOFF TRACKER
