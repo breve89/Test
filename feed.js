@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-03T07:15:00-06:00",
+ "updated": "2026-12-03T09:20:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -4340,6 +4340,108 @@ window.FEED={
   "news": [
    {
     "date": "2026-12-02",
+    "title": "Giants claim Von Miller off waivers from the Cowboys",
+    "summary": "Dallas released Miller on Tuesday after one sack in 12 games; the 7-3-1 Giants grabbed the future Hall of Famer a day later.",
+    "source": "NBC Sports / AP",
+    "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-release-von-miller-who-is-subject-to-waivers",
+    "teams": [
+     "NYG",
+     "DAL"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Bobby Wagner signing with the Lions",
+    "summary": "The 10-time Pro Bowl linebacker, most recently with Washington, is joining Detroit after a visit, Ian Rapoport reported.",
+    "source": "NFL Network (Rapoport)",
+    "url": "https://sports.yahoo.com/nfl/articles/former-rams-65-million-pro-060713947.html",
+    "teams": [
+     "DET"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Falcons sign Daniel Jones to their practice squad",
+    "summary": "The former Giants and Colts quarterback lands in Atlanta after clearing waivers last week.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-12-125952417.html",
+    "teams": [
+     "ATL"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Chiefs will be without Pro Bowl guard Trey Smith at the Rams",
+    "summary": "Kansas City ruled out Smith, OL Jaylon Moore and WR Jalen Royals (all ankle) for Thursday night.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+    "teams": [
+     "KC",
+     "LA"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Purdy and Mac Jones limited at 49ers practice",
+    "summary": "Brock Purdy, who missed the Seattle game with an ankle injury, practiced on a limited basis along with Jones ahead of the trip to New York.",
+    "source": "NFL.com",
+    "url": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2",
+    "teams": [
+     "SF"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Eagles TE Dallas Goedert out for Week 13",
+    "summary": "Goedert hurt his shoulder in the Thanksgiving win at Dallas and is considered week to week, per Ian Rapoport.",
+    "source": "NFL.com",
+    "url": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2",
+    "teams": [
+     "PHI"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Cowboys G T.J. Bass likely done for the regular season",
+    "summary": "Bass will have arthroscopic knee surgery Thursday, leaving Dallas scrambling on the offensive line before Monday night in Seattle.",
+    "source": "ESPN (Todd Archer)",
+    "url": "https://sports.yahoo.com/nfl/articles/cowboys-worrisome-news-key-part-224016662.html",
+    "teams": [
+     "DAL"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Bengals' Tee Higgins misses practice before Browns game",
+    "summary": "Higgins (hamstring) sat out Wednesday, and Joe Burrow is also managing an injury from Week 12.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-injury-impact-tee-201917717.html",
+    "teams": [
+     "CIN"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Broncos waive RB J.K. Dobbins after his one-game suspension",
+    "summary": "Denver moved on from Dobbins as it prepares to host Miami.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+    "teams": [
+     "DEN"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Vrabel: TreVeyon Henderson could return this season",
+    "summary": "The rookie running back hasn't played since Week 7 because of an illness.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-12-125952417.html",
+    "teams": [
+     "NE"
+    ]
+   },
+   {
+    "date": "2026-12-02",
     "title": "Patriots' first Week 13 injury report: Maye and LT Will Campbell sit out",
     "summary": "Five Patriots missed Wednesday's practice — Drake Maye, Will Campbell, Christian Barmore, Christian Elliss and Carlton Davis III — while right tackle Morgan Moses was limited. Every Buffalo player practiced.",
     "source": "Patriots.com / NESN",
@@ -4350,14 +4452,13 @@ window.FEED={
     ]
    },
    {
-    "date": "2026-11-29",
-    "title": "Patriots rout Chargers 35-10 behind Stevenson's four touchdowns",
-    "summary": "Tommy DeVito won his first start in the battle of backups, Rhamondre Stevenson scored a career-high four touchdowns, and New England snapped a two-game skid to move to 6-5.",
-    "source": "ESPN / AP",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+    "date": "2026-12-01",
+    "title": "Seahawks put Drew Lock on IR, add Nick Mullens",
+    "summary": "Seattle's backup quarterback has an elbow injury that lingered since Week 6; Mullens comes over from Jacksonville's practice squad.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-12-125952417.html",
     "teams": [
-     "NE",
-     "LAC"
+     "SEA"
     ]
    },
    {
@@ -4384,26 +4485,81 @@ window.FEED={
     ]
    },
    {
+    "date": "2026-11-30",
+    "title": "Deshaun Watson out for the season; Shedeur Sanders takes over in Cleveland",
+    "summary": "Watson fractured his left tibial plateau late in the Sunday night loss to Las Vegas. Todd Monken named Shedeur Sanders the starter for Week 13 against Cincinnati.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-week-12-recap-deshaun-165200139.html",
+    "teams": [
+     "CLE"
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "title": "49ers sack Darnold nine times, rally past Seahawks 20-17",
+    "summary": "Backup Mac Jones led a comeback from 17-3 down — San Francisco's first 14-point comeback since 2021 — as the 49ers moved to 10-1.",
+    "source": "ESPN / NFL.com",
+    "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+    "teams": [
+     "SF",
+     "SEA"
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "title": "Texans stay alive with overtime win over the Ravens",
+    "summary": "Houston erased a 10-point fourth-quarter deficit after a blocked Baltimore field goal and won 26-23 in overtime.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
+    "teams": [
+     "HOU",
+     "BAL"
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "title": "Giants rally past the Colts; Jaguars roll Titans",
+    "summary": "New York overcame a 10-point fourth-quarter hole to win 34-30 in Indianapolis, and Chris Rodriguez Jr. scored three times in Jacksonville's 37-20 win.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
+    "teams": [
+     "NYG",
+     "IND",
+     "JAC",
+     "TEN"
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "title": "Commanders force six turnovers in Arizona",
+    "summary": "Washington picked off four passes and returned a fumbled kickoff for a touchdown in a 27-17 win, the most takeaway value by any team this season per Next Gen Stats.",
+    "source": "NFL.com",
+    "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+    "teams": [
+     "WAS",
+     "ARI"
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "title": "Patriots rout Chargers 35-10 behind Stevenson's four touchdowns",
+    "summary": "Tommy DeVito won his first start in the battle of backups, Rhamondre Stevenson scored a career-high four touchdowns, and New England snapped a two-game skid to move to 6-5.",
+    "source": "ESPN / AP",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+    "teams": [
+     "NE",
+     "LAC"
+    ]
+   },
+   {
     "title": "Steelers rout Broncos 27-5 on Black Friday",
     "summary": "Pittsburgh scored on a T.J. Watt fumble recovery and a Jalen Ramsey pick-six to improve to 7-4, putting more distance between itself and the 5-5 Patriots in the AFC wild-card race.",
     "source": "ESPN",
     "url": "https://www.espn.com/nfl/scoreboard",
     "date": "2026-11-27",
     "teams": [
-     "NE",
      "PIT",
      "DEN"
-    ]
-   },
-   {
-    "title": "Herbert out; DJ Uiagalelei to make first NFL start vs. Patriots",
-    "summary": "The Chargers ruled out Justin Herbert (concussion) Friday, so it's a backup-vs-backup matchup Sunday: Tommy DeVito for New England, DJ Uiagalelei for Los Angeles.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-qb-justin-herbert-concussion-to-miss-week-12-dj-uiagalelei-will-make-first-nfl-start-vs-patriots-223704177.html",
-    "date": "2026-11-27",
-    "teams": [
-     "NE",
-     "LAC"
     ]
    },
    {
@@ -4413,34 +4569,12 @@ window.FEED={
     "url": "https://www.espn.com/nfl/scoreboard",
     "date": "2026-11-27",
     "teams": [
-     "NE",
-     "BUF",
      "CHI",
      "DET",
      "PHI",
      "DAL",
+     "BUF",
      "KC"
-    ]
-   },
-   {
-    "title": "Chargers QB Justin Herbert sits Thursday with a concussion",
-    "summary": "Herbert was among nine Chargers who didn't practice Thursday ahead of Sunday's game against New England.",
-    "source": "Chargers.com",
-    "url": "https://www.chargers.com/news/justin-herbert-akheem-mesidor-patriots-injury-report-2026",
-    "date": "2026-11-26",
-    "teams": [
-     "NE",
-     "LAC"
-    ]
-   },
-   {
-    "title": "A.J. Brown ruled out vs. Chargers; Doubs unlikely to return",
-    "summary": "Brown (hamstring) missed every practice this week and is out Sunday. Vrabel said Romeo Doubs (shoulder) likely won't be activated, leaving Mack Hollins, DeMario Douglas, Efton Chism and Kyle Williams as the receivers.",
-    "source": "Patriots.com / RotoWire",
-    "url": "https://www.rotowire.com/football/headlines/romeo-doubs-injury-unlikely-to-return-sunday-650098",
-    "date": "2026-11-27",
-    "teams": [
-     "NE"
     ]
    },
    {
@@ -4474,129 +4608,6 @@ window.FEED={
     ]
    },
    {
-    "title": "Vrabel: Tommy DeVito starts Sunday at the Chargers",
-    "summary": "Coming off the bye, Mike Vrabel named DeVito the Week 12 starter and sidestepped questions about free agent Daniel Jones; rookie Behren Morton moves up to QB2.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/teams/new-england/",
-    "date": "2026-11-24",
-    "teams": [
-     "NE"
-    ]
-   },
-   {
-    "teams": [
-     "NE",
-     "IND"
-    ],
-    "date": "2026-11-23",
-    "title": "Daniel Jones clears waivers, now a free agent",
-    "summary": "Schefter reports Jones wants a contender; Ravens and Vikings are named as fits. Rapoport has floated the Patriots with Maye sidelined.",
-    "source": "ESPN",
-    "url": "https://africa.espn.com/nfl/story/_/id/42608966/sources-qb-daniel-jones-clears-waivers-becoming-free-agent"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-17",
-    "title": "Patriots-Chargers flexed out of Sunday night",
-    "summary": "The Week 12 game at SoFi moves to 3:05 PM CT on CBS; Raiders-Browns takes the SNF slot.",
-    "source": "Patriots.com",
-    "url": "https://www.patriots.com/news/nfl-week-12-flex-scheduling-update-patriots-at-chargers-game-moved-to-4-05-pm-start"
-   },
-   {
-    "teams": [
-     "NE",
-     "IND"
-    ],
-    "date": "2026-11-23",
-    "title": "Patriots mentioned as a possible landing spot for Daniel Jones",
-    "summary": "With Drake Maye out, reports list New England among teams that could consider the ex-Colts QB once he clears waivers.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/articles/report-insiders-reveal-3-teams-121634876.html"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-17",
-    "title": "DeVito expected to start; Patriots weigh QB options like Garoppolo",
-    "summary": "With Maye possibly out for the season, Tommy DeVito is expected to start at the Chargers. The Patriots are exploring the QB market during the bye, and Jimmy Garoppolo is a name linked to the team because of his history with Josh McDaniels' offense.",
-    "source": "NBC Sports Boston",
-    "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/garoppolo-levis-5-qb-options-for-patriots-to-consider-amid-drake-mayes-injury/814143/"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-16",
-    "title": "Maye out indefinitely with fractured ankle; Vrabel doesn't expect him back after the bye",
-    "summary": "Reports say Drake Maye fractured his right ankle and could miss the rest of the season. Vrabel said he wouldn't imagine Maye being available coming out of the bye. Tommy DeVito is in line to start at the Chargers, and the Patriots are expected to look at free-agent quarterbacks this week.",
-    "source": "NBC Sports Boston",
-    "url": "https://www.nbcsportsboston.com/nfl/drake-maye-could-miss-the-rest-of-season-with-ankle-injury-report/814113/"
-   },
-   {
-    "teams": [
-     "NE",
-     "DET"
-    ],
-    "date": "2026-11-15",
-    "title": "Lions roll the Patriots 35-10 in Munich",
-    "summary": "Jahmyr Gibbs piled up 153 rushing and 99 receiving yards as Detroit gained 494 total yards. New England managed just 151 yards of offense, about 100 fewer than Gibbs had by himself.",
-    "source": "Boston Globe",
-    "url": "https://www.bostonglobe.com/2026/11/15/sports/patriots-lions-unconventional-review/"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-16",
-    "title": "Drake Maye exits early with an ankle injury; A.J. Brown hurts hamstring",
-    "summary": "Maye was knocked out before the first quarter ended and Tommy DeVito played the rest of the way. Brown left in the third quarter, adding to an injury list that already includes Romeo Doubs.",
-    "source": "Boston Globe",
-    "url": "https://www.bostonglobe.com/2026/11/16/sports/patriots-lions-munich-injuries-drake-maye/"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-15",
-    "title": "Pass rush and defense under the microscope during the bye",
-    "summary": "After allowing 45 points to Green Bay a week earlier, the defense got pressure on Jared Goff on just 5 of 33 dropbacks. The bye week arrives at a good time for adjustments.",
-    "source": "98.5 The Sports Hub",
-    "url": "https://985thesportshub.com/2026/11/15/7-takeaways-after-the-patriots-disastrous-loss-in-germany-to-the-lions/"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-16",
-    "title": "10 takeaways: DeVito struggles, offensive line leaks",
-    "summary": "DeVito's first-half drives netted negative yardage plus an interception, and Will Campbell had his roughest game of the season. Much now depends on Maye's ankle.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/articles/10-key-takeaways-england-patriots-121519807.html"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-16",
-    "title": "Back-to-back blowouts drop New England to 5-5",
-    "summary": "After giving up 45 to Green Bay the week before, the defense was overrun again. The Patriots sit eighth in the AFC heading into the bye.",
-    "source": "Boston.com",
-    "url": "https://www.boston.com/sports/new-england-patriots/2026/11/15/6-takeaways-from-the-patriots-blowout-loss-against-the-lions-in-munich/"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-16",
-    "title": "Up next after the bye: at the Chargers on Sunday Night Football",
-    "summary": "New England is off in Week 11, then visits SoFi Stadium on Nov 29 (7:20 PM CT, NBC). Next come Buffalo, Kansas City and Denver: four straight AFC contenders after the bye.",
-    "source": "Patriots.com",
-    "url": "https://www.patriots.com/news/analysis-patriots-2026-schedule-ready-for-prime-time-littered-with-tough-road-tests"
-   },
-   {
     "teams": [
      "DET"
     ],
@@ -4605,60 +4616,6 @@ window.FEED={
     "summary": "The Lions' star pass rusher got hurt on the same play that knocked out Drake Maye. A second opinion is pending and he may miss the rest of the season.",
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-131219200.html"
-   },
-   {
-    "teams": [
-     "NE"
-    ],
-    "date": "2026-11-16",
-    "title": "Maye may have an ankle fracture and is staying in Germany for tests",
-    "summary": "Early reports point to an extended absence, possibly the rest of the season. Surgery depends on test results.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-131219200.html"
-   },
-   {
-    "teams": [
-     "LV",
-     "SEA"
-    ],
-    "date": "2026-11-15",
-    "title": "Mendoza debuts, Bowers hurt, Lock stays perfect",
-    "summary": "No. 1 pick Fernando Mendoza led early scores in his first start, but Seattle rallied behind Drew Lock (3-0 as a starter). Brock Bowers left with an ankle injury.",
-    "source": "Yahoo Sports",
-    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-131219200.html"
-   },
-   {
-    "teams": [
-     "SF",
-     "DAL"
-    ],
-    "date": "2026-11-15",
-    "title": "49ers survive a 46-40 shootout in Dallas",
-    "summary": "San Francisco improved to 8-1 and holds the NFC's top seed after outlasting the Cowboys.",
-    "source": "Week 10 scores",
-    "url": "https://www.nfl.com/scores/"
-   },
-   {
-    "teams": [
-     "BUF",
-     "NYJ"
-    ],
-    "date": "2026-11-15",
-    "title": "Bills cruise past the Jets and own the AFC's best record",
-    "summary": "Buffalo's 31-12 win moved it to 8-1, three games clear of New England in the AFC East.",
-    "source": "Week 10 scores",
-    "url": "https://www.nfl.com/scores/"
-   },
-   {
-    "teams": [
-     "CIN",
-     "PIT"
-    ],
-    "date": "2026-11-15",
-    "title": "Bengals handle Steelers on Sunday Night Football",
-    "summary": "Cincinnati won 38-18 to reach 7-2 and take control of the AFC North.",
-    "source": "Week 10 scores",
-    "url": "https://www.nfl.com/scores/"
    }
   ],
   "insiders": [
@@ -5263,6 +5220,34 @@ window.FEED={
  "starwars": {
   "news": [
    {
+    "date": "2026-12-02",
+    "title": "Starfighter teaser becomes Lucasfilm's most-watched trailer ever",
+    "summary": "The first look at Ryan Gosling's movie drew 126 million views in 24 hours, topping The Last Jedi.",
+    "source": "The Walt Disney Company",
+    "url": "https://thewaltdisneycompany.com/news/star-wars-starfighter-teaser-trailer-views/"
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Ahsoka Season 2 releases new images",
+    "summary": "New stills show Anakin alongside new Jedi.",
+    "source": "Star Wars News Net",
+    "url": "https://www.starwarsnewsnet.com/"
+   },
+   {
+    "date": "2026-12-03",
+    "title": "Star Wars 50th anniversary exhibition coming to London's Science Museum",
+    "summary": "Part of Lucasfilm's year-long 2027 celebration.",
+    "source": "Star Wars News Net",
+    "url": "https://www.starwarsnewsnet.com/"
+   },
+   {
+    "date": "2026-12-02",
+    "title": "Star Wars at The Game Awards?",
+    "summary": "Rumors point to Star Wars Jedi 3 and a Knights of the Old Republic remake ahead of the Dec. 10 show — nothing confirmed.",
+    "source": "Bespin Bulletin",
+    "url": "https://bespinbulletin.com/the-game-awards-2026-star-wars-preview-jedi-3-kotor-remake-and-more-rumors/"
+   },
+   {
     "date": "2026-11-12",
     "title": "Lucasfilm plans a year-long 50th anniversary for 2027",
     "summary": "Disney and Lucasfilm announced a global celebration starting in January 2027, with concerts, exhibitions, brand collaborations and a new anniversary logo backed by fresh John Williams music.",
@@ -5285,13 +5270,6 @@ window.FEED={
    },
    {
     "date": "2026-11-12",
-    "title": "New 50th anniversary posters and merch revealed",
-    "summary": "Lucasfilm showed off limited-edition anniversary products, including A New Hope posters you can build with LEGO.",
-    "source": "Gizmodo",
-    "url": "https://gizmodo.com/star-wars-50-anniversary-lego-movie-poster-set-2000838886"
-   },
-   {
-    "date": "2026-11-12",
     "title": "Star Wars Celebration returns to Los Angeles for the 50th",
     "summary": "The fan convention heads back to LA for the first time since 2007, as part of the anniversary year.",
     "source": "TheWrap",
@@ -5304,32 +5282,46 @@ window.FEED={
   "pc": {
    "news": [
     {
+     "date": "2026-12-03",
+     "title": "Dawn of War IV and Thief Remastered launch today",
+     "summary": "December 3 is the month's big PC day, with Warhammer 40,000: Dawn of War IV, Thief: The Dark Project Remastered and Rayman Legends Retold.",
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/new-pc-games-2026/"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Path of Exile 2 leaves early access Dec. 11",
+     "summary": "Version 1.0 headlines a month full of updates and expansions, including Frostpunk 2's The Surge DLC on Dec. 14.",
+     "source": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/pc-game-release-dates-december-2026/"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Steam Winter Sale runs Dec. 17 to Jan. 4",
+     "summary": "Good time to wait on anything already on your wishlist.",
+     "source": "PCQuest",
+     "url": "https://www.pcquest.com/gaming/december-is-looking-good-for-pc-gamers-12858477"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Steam adds four free-to-play games to start December",
+     "summary": "NAQOO: Boltfire, Elementys, Crownfront and Smashboom are free to try.",
+     "source": "Ubergizmo",
+     "url": "https://www.ubergizmo.com/2026/12/steam-december-free-pc-games/"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "PC Game Pass: Hela and The Outlast Trials arrive",
+     "summary": "Hela: of Mice & Magic launched day one on Dec. 1; Schedule I follows Dec. 10.",
+     "source": "Xbox Wire via Insider Gaming",
+     "url": "https://insider-gaming.com/xbox-game-pass-december-2026-wave-1-games/"
+    },
+    {
      "date": "2026-11-12",
      "title": "GTA 6 skips PC at launch",
      "summary": "Rockstar says the console-first launch is about focusing on its core audience, not a PlayStation deal. No PC date has been announced.",
      "source": "GamesRadar+",
      "url": "https://www.gamesradar.com/platforms/pc-gaming/news/page/7/"
-    },
-    {
-     "date": "2026-11-09",
-     "title": "World of Warcraft: Forever posts record launch",
-     "summary": "The relaunch hit PC and Mac on Nov 4 and is being called the biggest launch in WoW history.",
-     "source": "Pure Xbox",
-     "url": "https://www.purexbox.com/news/2014/09/locked_in_microsoft_purchases_minecraft_developer_mojang"
-    },
-    {
-     "date": "2026-11-05",
-     "title": "GeForce NOW adds 24 games in November",
-     "summary": "Eight games land in the first week, and Hogwarts Legacy gets DLSS 5 on the cloud service.",
-     "source": "Gaming Trend",
-     "url": "https://gamingtrend.com/page/2/?blackhole=afbe6f21c0"
-    },
-    {
-     "date": "2026-11-05",
-     "title": "EA brings back Road Rash and six Wing Commander games on PC",
-     "summary": "Classic titles thought lost have been restored and re-released for PC.",
-     "source": "Gaming Trend",
-     "url": "https://gamingtrend.com/page/2/?blackhole=afbe6f21c0"
     },
     {
      "date": "2026-11-03",
@@ -5369,18 +5361,39 @@ window.FEED={
   "ps": {
    "news": [
     {
-     "date": "2026-11-05",
-     "title": "GTA 6 pre-load is open, so clear 212 GB",
-     "summary": "On PS5, pre-loading began at midnight local time on Nov 10, and the game unlocks at midnight on Nov 19. You need at least 212 GB free.",
-     "source": "PCWorld",
-     "url": "https://www.pcworld.com/article/3276995/gta-6-pre-load-starts-next-week-heres-what-to-do-before-then.html"
+     "date": "2026-12-01",
+     "title": "PS Plus December games are live",
+     "summary": "Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker are free to claim through Jan. 4.",
+     "source": "Game Rant",
+     "url": "https://gamerant.com/ps-plus-december-2026-free-games-dragon-ball-amnesia-tony-hawk-pro-skater/"
     },
     {
-     "date": "2026-11-05",
-     "title": "PS5 passes 97.9 million shipped; PS6 on schedule",
-     "summary": "Sony's latest earnings put PS5 at 97.9M units, and its CFO says PS6 development is progressing as planned.",
-     "source": "PlayStation Universe",
-     "url": "https://www.psu.com/tag/news/"
+     "date": "2026-12-03",
+     "title": "Rayman Legends Retold is out on PS5",
+     "summary": "Ubisoft's remake of the 2013 platformer adds a new story after an October delay.",
+     "source": "GamesRadar",
+     "url": "https://store.steampowered.com/news/group/38509069/view/668383205706958520"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Professor Layton and the New World of Steam lands Dec. 10",
+     "summary": "Level-5's long-delayed adventure releases on PS5, Switch, Switch 2 and PC.",
+     "source": "GamesRadar",
+     "url": "https://store.steampowered.com/news/group/38509069/view/668383205706958520"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Stage Tour, RedOctane's Guitar Hero successor, out Dec. 10",
+     "summary": "The rhythm game comes to PS5, Xbox Series X|S, Switch 2 and PC.",
+     "source": "GamesRadar",
+     "url": "https://store.steampowered.com/news/group/38509069/view/668383205706958520"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "The Game Awards are Dec. 10",
+     "summary": "Expect big reveals; Star Wars Jedi 3 and a KOTOR remake are among the rumors.",
+     "source": "Bespin Bulletin",
+     "url": "https://bespinbulletin.com/the-game-awards-2026-star-wars-preview-jedi-3-kotor-remake-and-more-rumors/"
     },
     {
      "date": "2026-11-04",
@@ -5427,11 +5440,32 @@ window.FEED={
   "xbox": {
    "news": [
     {
-     "date": "2026-11-13",
-     "title": "GTA 6 streams on Xbox Cloud Gaming at launch",
-     "summary": "Starting Nov 19 at 1 AM ET you can stream it on Xbox One and Series X|S, or play it natively on Series X|S.",
-     "source": "Xbox Wire",
-     "url": "https://news.xbox.com/en-us/2026/11/13/next-week-on-xbox-new-games-for-november-16-to-20/"
+     "date": "2026-12-02",
+     "title": "The Outer Worlds 2 joins Game Pass Premium",
+     "summary": "Obsidian's sequel, already on Ultimate and PC Game Pass, headlines December wave 1.",
+     "source": "Xbox Wire via Insider Gaming",
+     "url": "https://insider-gaming.com/xbox-game-pass-december-2026-wave-1-games/"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Game Pass December wave 1: The Outlast Trials, Schedule I and more",
+     "summary": "14 games arrive between Dec. 1 and 17, with Schedule I on Dec. 10; titles leave on Dec. 15 and 31.",
+     "source": "Xbox Wire via ShiftDelete",
+     "url": "https://shiftdelete.net/en/xbox-game-pass-december-2026-wave-1-games"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Bethesda adds expansions to Game Pass for its 40th anniversary",
+     "summary": "DLC including Doom Eternal: The Ancient Gods Parts 1 and 2 joins the service.",
+     "source": "Windows Report",
+     "url": "https://windowsreport.com/xbox-game-pass-december-2026-wave-1-brings-12-games-and-six-bethesda-dlc-packs/"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Rayman Legends Retold and FreeStyle Football 2 out this week",
+     "summary": "FreeStyle Football 2 is a day-one Game Pass release on Dec. 3.",
+     "source": "The Click",
+     "url": "https://www.theclick.gg/xbox-game-pass-december-2026-wave-1/"
     },
     {
      "date": "2026-11-11",
@@ -5439,13 +5473,6 @@ window.FEED={
      "summary": "Xbox Cloud Gaming now limits monthly play time by Game Pass tier, which applies to GTA 6 streams too.",
      "source": "Pure Xbox",
      "url": "https://www.purexbox.com/news/2026/11/gta-6-will-be-playable-on-xbox-one-through-xbox-cloud-gaming"
-    },
-    {
-     "date": "2026-11-10",
-     "title": "GTA 6 is the most pre-ordered Microsoft Store game ever",
-     "summary": "Xbox's CEO also announced a new 10-year partnership with the game's publisher.",
-     "source": "Pure Xbox",
-     "url": "https://www.purexbox.com/news/2016/05/project_spark_set_to_close"
     },
     {
      "date": "2026-11-15",
@@ -5485,18 +5512,39 @@ window.FEED={
   "nintendo": {
    "news": [
     {
-     "date": "2026-11-05",
-     "title": "Zelda: Ocarina of Time remake is out on Switch 2",
-     "summary": "The 40th-anniversary remake arrived Nov 5 and is the month's big Nintendo release.",
-     "source": "Nintendo Everything",
-     "url": "https://nintendoeverything.com/?p=928537"
+     "date": "2026-12-01",
+     "title": "Nine Switch 2 games arrive Dec. 1–10",
+     "summary": "Five land on Dec. 3, including Xenoblade Chronicles 3 Switch 2 Edition and Dragon Quest Monsters: The Withered World.",
+     "source": "Notebookcheck",
+     "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
     },
     {
-     "date": "2026-11-05",
-     "title": "Mario Kart World tops 16.48 million",
-     "summary": "Nintendo's latest million-sellers list also has Donkey Kong Bananza at 5.05M.",
-     "source": "Nintendo Everything",
-     "url": "https://nintendoeverything.com/?p=928541"
+     "date": "2026-12-01",
+     "title": "Monster Hunter Wilds hits Switch 2 on Dec. 4",
+     "summary": "Capcom's hunter arrives nearly two years after its first launch.",
+     "source": "Notebookcheck",
+     "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Professor Layton and the New World of Steam out Dec. 10",
+     "summary": "The long-delayed Level-5 adventure comes to Switch and Switch 2.",
+     "source": "Game Rant",
+     "url": "https://gamerant.com/nintendo-switch-2-games-coming-out-soon-december-2026/"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Switch 2 exclusive Mouse Work launches Dec. 7",
+     "summary": "Nitrome's co-op puzzler is being compared to Snipperclips.",
+     "source": "Game Rant",
+     "url": "https://gamerant.com/nintendo-switch-2-games-coming-out-soon-december-2026/"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Demon Turf gets a Switch 2 Edition on Dec. 22",
+     "summary": "Adds 60fps performance and 2K quality modes ahead of the sequel, Demon Tides.",
+     "source": "Nintendo Life",
+     "url": "https://nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition"
     },
     {
      "date": "2026-11-08",
@@ -5511,13 +5559,6 @@ window.FEED={
      "summary": "A new Switch 2 and Switch software update reveals the return of game gifting.",
      "source": "Nintendo World Report",
      "url": "https://www.nintendoworldreport.com/?system=Switch"
-    },
-    {
-     "date": "2026-11-12",
-     "title": "Coming up: Dreamlight Valley expansion, Isaac, Xenoblade 3",
-     "summary": "Disney Dreamlight Valley: The Keepsake Sea (Nov 18), Binding of Isaac: Repentance+ (Nov 19), and Xenoblade Chronicles 3 Switch 2 Edition (Dec 3).",
-     "source": "Nintendo Everything",
-     "url": "https://nintendoeverything.com/?p=928641"
     }
    ],
    "deals": [
@@ -5646,6 +5687,41 @@ window.FEED={
  "wwe": {
   "news": [
    {
+    "date": "2026-12-03",
+    "title": "SmackDown Friday: first show after Survivor Series",
+    "summary": "Live from Grand Rapids, Michigan, with Cody Rhodes, CM Punk and Tiffany Stratton advertised.",
+    "source": "WWE.com",
+    "url": "https://www.wwe.com/shows/smackdown"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "NXT: Zilla Fatu earns a North American title shot at TLC",
+    "summary": "Fatu won a Fatal 4-Way to face champion Jackson Drake, and Izzi Dame will defend in a five-woman Elimination Tables match.",
+    "source": "WWE.com",
+    "url": "https://www.wwe.com/shows/wwenxt/2026-12-01"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "NXT TLC set for Dec. 12",
+    "summary": "Grayson Waller defends the NXT title against Mason Rook, and Kelani Jordan defends the Women's title against Kendal Grey.",
+    "source": "Wrestling News Source / WWE.com",
+    "url": "https://www.wrestlingnewssource.com/news/101089/WWE-NXT-Results-December-1-2026/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "Rey Mysterio's retirement match set for June 12, 2027",
+    "summary": "His retirement tour starts on the first Raw of 2027, Jan. 4 in San Antonio.",
+    "source": "Fightful / Wrestleview",
+    "url": "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "WWE signs Illinois State linebacker Reese Edwards to NXT",
+    "summary": "Edwards, who has an amateur wrestling background, took part in the SummerSlam-week tryouts.",
+    "source": "Fightful (PWInsider)",
+    "url": "https://www.fightful.com/wrestling-news/report-wwe-signs-reese-edwards-to-nxt-deal"
+   },
+   {
     "date": "2026-11-30",
     "title": "Raw: The 946 attack Roman Reigns again; Penta & Evans and IYO SKY retain",
     "summary": "Rey Mysterio announced his retirement tour starts on the first Raw of 2027, Penta and Je'Von Evans kept the tag titles, IYO SKY beat Sol Ruca, and The 946 put Reigns through the announce table to close the show.",
@@ -5653,11 +5729,11 @@ window.FEED={
     "url": "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026"
    },
    {
-    "date": "2026-11-27",
-    "title": "Bronson Reed dies at 38",
-    "summary": "WWE announced that Jermaine Haley, known as Bronson Reed, died of medical complications. Survivor Series opened with a 10-bell salute in his honor.",
-    "source": "NBC News",
-    "url": "https://www.nbcnews.com/sports/wrestling/wwe-wrestler-bronson-reed-dies-rcna611656"
+    "date": "2026-11-30",
+    "title": "Wrestlepalooza: Ethan Page vs. Chad Gable for the Intercontinental title",
+    "summary": "The first match for the Dec. 12 show in Perth was set up on Raw.",
+    "source": "WWE.com",
+    "url": "https://www.wwe.com/shows/raw/2026-11-30"
    },
    {
     "date": "2026-11-28",
@@ -5667,53 +5743,32 @@ window.FEED={
     "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis"
    },
    {
+    "date": "2026-11-28",
+    "title": "The Rock appears at Survivor Series",
+    "summary": "He returned in Houston and teased his retirement.",
+    "source": "F4W / CBS Sports",
+    "url": "https://www.f4wonline.com/news/wwe/results/wwe-survivor-series-wargames-live-results-november-28-2026/"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "Bronson Reed dies at 38",
+    "summary": "WWE announced that Jermaine Haley, known as Bronson Reed, died of medical complications. Survivor Series opened with a 10-bell salute in his honor.",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/sports/wrestling/wwe-wrestler-bronson-reed-dies-rcna611656"
+   },
+   {
+    "date": "2026-11-27",
+    "title": "SmackDown: Bliss & Paxley regain the Women's Tag titles; Zayn & Gunther win",
+    "summary": "Alexa Bliss pinned Michin to take back the titles before Team Jade Cargill attacked, and Sami Zayn and Gunther beat Kevin Owens and Finn Bálor in the main event.",
+    "source": "WWE.com",
+    "url": "https://www.wwe.com/shows/smackdown/2026-11-27"
+   },
+   {
     "date": "2026-11-23",
     "title": "Raw: Seth Rollins returns for Team USA, Bloodline and 946 brawl",
     "summary": "Rollins completed Team USA (CM Punk walked out), El Grande Americano joined Team Mexico, and Ethan Page retained the Intercontinental title over Rey Fenix on the final Raw before Survivor Series.",
     "source": "WWE.com / SI",
     "url": "https://www.wwe.com/shows/raw/2026-11-23"
-   },
-   {
-    "date": "2026-11-14",
-    "title": "Rey Fenix joins Team Mexico for Survivor Series",
-    "summary": "Rey Mysterio added Fenix to Team Mexico, which faces Cody Rhodes' Team USA in a traditional 5-on-5 elimination match.",
-    "source": "F4W / Wrestling Observer",
-    "url": "https://www.f4wonline.com/news/wwe/rey-mysterio-announces-new-team-mexico-member-for-wwe-survivor-series/"
-   },
-   {
-    "date": "2026-11-10",
-    "title": "Liv Morgan vs. Becky Lynch made official",
-    "summary": "After Lynch laid down the challenge on the Nov 9 Raw, GM Adam Pearce booked the Women's World Championship match, to The Judgment Day's frustration.",
-    "source": "WWE.com",
-    "url": "https://www.wwe.com/shows/survivor-series-wargames/2026/morgan-lynch-world-title"
-   },
-   {
-    "date": "2026-11-10",
-    "title": "The Bloodline vs. 946 in Men's WarGames",
-    "summary": "Roman Reigns, Jacob Fatu, The Usos and Solo Sikoa face Royce Keys' 946 inside the cage.",
-    "source": "WWE.com",
-    "url": "https://www.wwe.com/shows/survivor-series-wargames/2026"
-   },
-   {
-    "date": "2026-11-06",
-    "title": "Team USA vs. Team Mexico announced",
-    "summary": "AAA GM Rey Mysterio revealed a 5-on-5 match, so this year's show has both WarGames and a classic Survivor Series match.",
-    "source": "Fightful",
-    "url": "https://www.fightful.com/wrestling/rey-mysterio-announces-team-usa-vs-team-mexico-bout-for-wwe-survivor-series/"
-   },
-   {
-    "date": "2026-11-09",
-    "title": "Could Kevin Owens get a WWE title shot?",
-    "summary": "After Owens beat CM Punk in a No Holds Barred match, Bleacher Report expects him to challenge Sami Zayn for the WWE Championship. Not official yet.",
-    "source": "Bleacher Report",
-    "url": "https://bleacherreport.com/articles/25530856-updated-wwe-survivor-series-2026-match-card-predictions-including-bloodline-vs-946"
-   },
-   {
-    "date": "2026-11-16",
-    "title": "Raw tonight from Raleigh",
-    "summary": "Seth Rollins, Oba Femi, Liv Morgan, Dominik Mysterio, Sol Ruca and Penta are advertised for the Lenovo Center.",
-    "source": "WWE.com",
-    "url": "https://www.wwe.com/event/monday-night-raw-88"
    }
   ],
   "events": [

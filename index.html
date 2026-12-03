@@ -1191,6 +1191,57 @@ html.todayv #t-home>.hb-wrap[data-hb=dashCard],html.todayv #t-home>.hb-wrap[data
 .pl .mfreq{margin:10px 0 4px}
 .mday{margin:-2px 0 6px 28px}
 .plc span b{font-weight:700}
+
+/* ---------- Work tab ---------- */
+.work{display:grid;gap:16px}
+.work .mtile b{font-size:24px}
+.work .x{border:0;background:none;box-shadow:none;width:auto;height:auto;color:var(--muted);font-size:18px;padding:0 4px;line-height:1;cursor:pointer}
+.wklist{grid-template-columns:minmax(0,1fr)}
+.work .plg{margin:0}
+.wklist{display:grid;gap:6px;margin-top:10px}
+.wkrow{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);font-size:14px}
+.wkrow>span{flex:1;min-width:0;overflow-wrap:anywhere}
+.wkrow>span small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.wkrow>small{color:var(--muted);font-size:12px;white-space:nowrap}
+.wst{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;font:600 12px/1 Inter,sans-serif;padding:6px 10px;cursor:pointer;white-space:nowrap}
+.wst.review{color:#b7791f;border-color:color-mix(in srgb,#b7791f 45%,transparent)}
+.wst.done{color:var(--good,#2f9e6a);border-color:color-mix(in srgb,var(--good,#2f9e6a) 45%,transparent)}
+.wf2{flex-wrap:wrap}
+.wf2 input{flex:1 1 140px}
+.wf2 input[type=date]{flex:0 1 150px}
+.wf2 input[type=number]{flex:0 1 90px}
+.plw div .x{margin-left:4px}
+.plw div span{flex:1;min-width:0}
+.wknown{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-items:center;font-size:12.5px}
+.wknown b{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:4px}
+.wknown span{padding:4px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--line)}
+.wtg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.wt{padding:12px 14px;border-radius:14px;background:var(--panel2);border:1px solid var(--line);display:grid;gap:4px;align-content:start}
+.wt.mine{border-color:color-mix(in srgb,var(--coral) 55%,transparent)}
+.wt>small{color:var(--muted);font-size:12px}
+.wt div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.wt div span{font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+.wt div span.pc{color:var(--coral);font-weight:600}
+.wsched{padding:14px 18px}
+.wsched summary{cursor:pointer;font-weight:600;font-size:14px}
+.wdays{display:flex;flex-wrap:wrap;gap:6px;flex-basis:100%}
+.wdays label{display:flex;align-items:center;gap:4px;font-size:13px;padding:5px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);cursor:pointer}
+.wdays input{width:auto !important;flex:none !important;margin:0}
+@media (max-width:860px){.wtg{grid-template-columns:1fr}}
+/* folded news */
+.nmore{margin:-4px 0 8px;font-size:13px}
+.nmore summary{cursor:pointer;color:var(--muted);font-weight:600;font-size:12.5px;padding:2px 0;list-style:none}
+.nmore summary::-webkit-details-marker{display:none}
+.nmore summary::before{content:"▸ ";}
+.nmore[open] summary::before{content:"▾ ";}
+.nmore .nm{display:block;padding:7px 0 7px 12px;border-left:2px solid var(--line);margin-left:4px;text-decoration:none;color:inherit}
+.nmore .nm span{display:block;font-weight:500;line-height:1.35}
+.nmore .nm small{color:var(--dim,var(--muted));font-size:12px}
+.nmore .nm:hover span{text-decoration:underline}
+.wofc{justify-self:start;margin-top:6px;border:1px solid color-mix(in srgb,currentColor 35%,transparent);background:transparent;color:inherit;border-radius:999px;font:600 12px/1 Inter,sans-serif;padding:7px 11px;cursor:pointer}
+.wofc.on{background:color-mix(in srgb,currentColor 14%,transparent)}
+.wkrow .wamt{font-size:14px;white-space:nowrap}
+.wf2 select{flex:1 1 100%;min-width:0;border-radius:12px;padding:9px 12px;font-size:14px}
 </style>
 <script>(function(){try{var p=JSON.parse(localStorage.getItem("hq_prefs")||"{}");if(!localStorage.getItem("hq_glass_v1")){p.theme="glass";localStorage.setItem("hq_prefs",JSON.stringify(p));localStorage.setItem("hq_glass_v1","1");}var t=p.theme||"glass";if(t==="auto")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t;document.documentElement.dataset.density=p.density||"comfy";}catch(e){}})();</script>
 </head>
@@ -1205,6 +1256,7 @@ html.todayv #t-home>.hb-wrap[data-hb=dashCard],html.todayv #t-home>.hb-wrap[data
   <div class="seastrip" id="seaStrip" hidden></div>
   <nav id="nav">
     <a href="#home" data-t="home">Home</a>
+    <a href="#work" data-t="work">Work</a>
     <a href="#nfl" data-t="nfl">NFL</a>
     <a href="#wwe" data-t="wwe">WWE</a>
     <div class="ngrp" data-g="fan"><button class="ngb" aria-haspopup="true" aria-expanded="false">Fandoms<i>▾</i></button><div class="ngm" role="menu"><a href="#starwars" data-t="starwars">Star Wars</a><a href="#marvel" data-t="marvel">Marvel</a><a href="#games" data-t="games">Video Games</a></div></div>
@@ -1255,6 +1307,12 @@ html.todayv #t-home>.hb-wrap[data-hb=dashCard],html.todayv #t-home>.hb-wrap[data
   <div class="cols" style="margin-bottom:16px"><div class="card"><h3>Podcasts <span class="tag" id="podTag"></span></h3><div id="podsHome"></div></div><div class="grid g3" id="homeCards" style="grid-template-columns:1fr 1fr"></div></div>
 </section>
 
+<!-- WORK -->
+<section class="tab" id="t-work">
+  <div class="tabhead"><h2>Work</h2><span class="sub">Controls tech · Daintree · wiring simulator, raise file, calls, OT and team</span></div>
+  <div id="workFull"></div>
+</section>
+
 <!-- NFL -->
 <section class="tab" id="t-nfl">
   <div class="tabhead"><h2 style="color:var(--nfl)">NFL</h2><span class="sub" id="nflWeek"></span>
@@ -1266,6 +1324,7 @@ html.todayv #t-home>.hb-wrap[data-hb=dashCard],html.todayv #t-home>.hb-wrap[data
     <div class="grid">
       <div class="card" id="teamCard"></div>
       <div class="card"><h3>Team news <span class="tag" id="teamNewsTag"></span></h3><div class="news" id="teamNews"></div></div>
+      <div class="card" id="leagueCard"><h3>Around the NFL <span class="tag">League-wide</span></h3><div class="news" id="leagueNews"></div></div>
       <div class="card"><h3>NFL podcasts</h3><div id="podsNfl"></div></div>
     </div>
     <div class="grid" style="align-content:start">
@@ -1566,11 +1625,11 @@ function newsList(items,el,emptyMsg){
   if(!items||!items.length){el.innerHTML=`<div class="empty-state"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><b>${esc(emptyMsg||"No stories right now.")}</b><span>New stories arrive with each refresh.</span></div>`;return;}
   const sorted=items.filter(n=>!isMuted(n)).sort((a,b)=>b.date.localeCompare(a.date));const sv=savedMap();
   if(!sorted.length){el.innerHTML=`<div class="empty-state"><b>All stories here match your muted topics</b><span>Manage them in Me → Saved & muted news.</span></div>`;return;}
-  el.innerHTML=sorted.map(n=>`<div class="niw"><a class="ni" href="${esc(n.url)}" target="_blank" rel="noopener"><div class="t">${esc(n.title)}</div><div class="s">${esc(n.summary)}</div><div class="m"><span>${esc(n.source)}</span><span>·</span><span>${newsDate(n.date)}</span></div></a><button class="sv${sv[n.url]?" on":""}" data-save="${esc(n.url)}" data-st="${esc(n.title)}" data-ss="${esc(n.source||"")}" aria-label="${sv[n.url]?"Remove from":"Save to"} read later" title="Read later">${sv[n.url]?"★":"☆"}</button></div>`).join("");
+  el.innerHTML=newsCluster(sorted).map(({n,more})=>`<div class="niw"><a class="ni" href="${esc(n.url)}" target="_blank" rel="noopener"><div class="t">${esc(n.title)}</div><div class="s">${esc(n.summary)}</div><div class="m"><span>${esc(n.source)}</span><span>·</span><span>${newsDate(n.date)}</span></div></a><button class="sv${sv[n.url]?" on":""}" data-save="${esc(n.url)}" data-st="${esc(n.title)}" data-ss="${esc(n.source||"")}" aria-label="${sv[n.url]?"Remove from":"Save to"} read later" title="Read later">${sv[n.url]?"★":"☆"}</button></div>${newsMoreHTML(more)}`).join("");
 }
 
 /* ---------- tabs ---------- */
-const TABS=["home","nfl","starwars","games","workouts","wwe","marvel","world","history","me","outages"];
+const TABS=["home","work","nfl","starwars","games","workouts","wwe","marvel","world","history","me","outages"];
 const SUBS={nfl:["overview","gameday","scores","picks","playoffs","insiders","injuries","draft","fantasy","stats","trivia"],starwars:["news","saber","archive","characters","watch","battle","trivia"],games:["news","backlog","releases","bl","gta","ac","trivia"],wwe:["news","champions","reigns","predict","rumble","trivia"],marvel:["movies","watch","trivia"],world:["explore","game","timeline","trivia"],history:["today","us","greece","quiz"],me:["calendar","bible","faith","journal","countdowns","habits","study","notes","saved","money","about"]};
 const subState=lsGet("hq_subs",{});
 function showSub(tab,sub){if(!SUBS[tab])return;if(!SUBS[tab].includes(sub))sub=subState[tab]||SUBS[tab][0];subState[tab]=sub;lsSet("hq_subs",subState);
@@ -1882,7 +1941,7 @@ function renderTrophies(){const el=$("#trophyCard");if(!el)return;const best=(St
       (played.length?`<div class="tgrid">${played.map(t=>`<button class="tr" data-go="${t.go}"><span class="m ${t.m}">${esc(String(t.txt))}</span><span><b>${esc(t.b)}</b><span>${esc(t.s)}</span></span></button>`).join("")}</div>`:"")+
       (todo.length?`<div class="ttodo"><span class="small muted">Try next:</span> ${todo.map(t=>`<button data-go="${t.go}">${esc(t.b)}</button>`).join("")}</div>`:"");}).join("");}
 function initPhone(){const sheet=$("#bSheet"),more=$("#bMore");if(!sheet)return;
-  const tabs=[["home","Home","var(--accent)"],["nfl","NFL","var(--nfl)"],["starwars","Star Wars","var(--sw)"],["games","Video Games","var(--vg)"],["workouts","Workouts","var(--fit)"],["wwe","WWE","var(--wwe)"],["marvel","Marvel","var(--mv)"],["world","World","var(--wo)"],["history","History","var(--hi)"],["me","Me","var(--me)"],["me-money","Money","var(--coral)"],["me-about","About me","var(--coral)"],["outages","Outages","var(--out)"]];
+  const tabs=[["home","Home","var(--accent)"],["work","Work","var(--coral)"],["nfl","NFL","var(--nfl)"],["starwars","Star Wars","var(--sw)"],["games","Video Games","var(--vg)"],["workouts","Workouts","var(--fit)"],["wwe","WWE","var(--wwe)"],["marvel","Marvel","var(--mv)"],["world","World","var(--wo)"],["history","History","var(--hi)"],["me","Me","var(--me)"],["me-money","Money","var(--coral)"],["me-about","About me","var(--coral)"],["outages","Outages","var(--out)"]];
   $("#bGrid").innerHTML=tabs.map(([k,l,c])=>`<a href="#${k}" style="--c:${c}">${esc(l)}</a>`).join("");
   const open=v=>{sheet.hidden=!v;more.setAttribute("aria-expanded",v);};more.onclick=()=>open(true);$("#bClose").onclick=()=>open(false);sheet.onclick=e=>{if(e.target===sheet||e.target.closest("a"))open(false);};
   const sync=()=>{const t=(location.hash||"#home").slice(1).split("-")[0];$$("#bnav a").forEach(a=>a.classList.toggle("on",a.dataset.t===t));};window.addEventListener("hashchange",sync);sync();
@@ -2586,7 +2645,7 @@ function countUp(root){if(matchMedia("(prefers-reduced-motion: reduce)").matches
   const f=now=>{const k=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=m[1]+Math.round(to*e).toLocaleString()+m[3];if(k<1)requestAnimationFrame(f);else el.textContent=m[1]+m[2]+m[3];};requestAnimationFrame(f);});}
 function animTab(){const t=(location.hash||"#home").slice(1).split("-")[0]||"home";const s=$("#t-"+t);if(!s)return;s.classList.remove("anim");void s.offsetWidth;s.classList.add("anim");setTimeout(()=>countUp(s),60);}
 /* swipe between tabs + pull to refresh (phone) */
-const SWIPE_ORDER=["home","nfl","wwe","starwars","marvel","games","world","history","workouts","me","outages"];
+const SWIPE_ORDER=["home","work","nfl","wwe","starwars","marvel","games","world","history","workouts","me","outages"];
 function initGestures(){let sx=0,sy=0,st=0,ok=false,pull=0,ptrOn=false;const ptr=document.createElement("div");ptr.id="ptr";ptr.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>`;document.body.appendChild(ptr);
   const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
   const blocked=el=>!!el.closest("input,textarea,select,canvas,svg,.wkgrid,.tk,.bpgrid,.calgrid,.pchart,.lfc,.ngm,.bsheet,#setSheet,.gsbox,.gs-box,[data-noswipe],.rrf4,.chopts")||(()=>{for(let n=el;n&&n!==document.body;n=n.parentElement){if(n.scrollWidth>n.clientWidth+4&&/(auto|scroll)/.test(getComputedStyle(n).overflowX))return true;}return false;})();
@@ -2705,9 +2764,10 @@ function renderNFL(){
   $("#divName").textContent=t.div;
   $("#divTable").innerHTML=standTable(div);
   // team news
-  const tn=F.nfl.news.filter(n=>(n.teams||[]).includes(nflTeam));
+  const tn=F.nfl.news.filter(n=>newsIsTeam(n,nflTeam)),ln=F.nfl.news.filter(n=>!newsIsTeam(n,nflTeam));
   $("#teamNewsTag").textContent=tn.length?"":"League headlines";
   newsList(tn.length?tn:F.nfl.news,$("#teamNews"));
+  {const lc=$("#leagueCard");if(lc){lc.hidden=!tn.length;if(tn.length)newsList(ln,$("#leagueNews"),"No league-wide stories in this refresh.");}}
   renderGames();renderConf();if(F.nfl.leaders)renderStats();
 }
 function ordinal(n){if(!n)return"—";const s=["th","st","nd","rd"],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0]);}
@@ -3191,7 +3251,7 @@ function renderHome(){
   ];
 
   $("#countdowns").innerHTML=cds.map(x=>`<div class="cd" style="--c:${x.c}" data-go="${x.t}"><div class="k">${esc(x.k)}</div><div class="v">${esc(x.v)}</div><div class="d">${esc(x.d)}</div></div>`).join("");
-  const top=(arr,n)=>arr.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,n);
+  const top=(arr,n)=>newsLeads(arr).slice(0,n);
   const card=(t,c,title,items)=>`<div class="card hcard" data-go="${t}" style="--c:${c}"><h3><span class="bar"></span>${title}<span class="tag">Open →</span></h3><div class="news">${items.map(n=>`<a class="ni" href="${esc(n.url)}" target="_blank" rel="noopener"><div class="t">${esc(n.title)}</div><div class="m"><span>${esc(n.source)}</span><span>·</span><span>${newsDate(n.date)}</span></div></a>`).join("")}</div></div>`;
   const teamNews=F.nfl.news.filter(n=>(n.teams||[]).includes(favTeam));
   const allGames=[].concat(...PLAT.map(x=>F.games[x.k].news));
@@ -3315,7 +3375,7 @@ BANNERS.history=`<svg viewBox="0 0 1200 150" preserveAspectRatio="xMidYMid slice
 <g opacity=".7" fill="#d9a441"><path d="M700 40 L900 18 L1100 40 Z"/><rect x="700" y="40" width="400" height="10"/>${[0,1,2,3,4,5].map(i=>`<rect x="${722+i*68}" y="54" width="20" height="78" opacity=".85"/><rect x="${718+i*68}" y="50" width="28" height="6"/>`).join("")}<rect x="690" y="132" width="420" height="8"/><rect x="680" y="140" width="440" height="10"/></g>
 </svg>`;
 BANNERS.outages=`<svg viewBox="0 0 1200 150" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="obg" x1="0" x2="1"><stop offset="0" stop-color="#04131c"/><stop offset="1" stop-color="#0a2533"/></linearGradient></defs><rect width="1200" height="150" fill="url(#obg)"/><g stroke="#1e4a5e" stroke-width="2" fill="none"><path d="M560 150 L600 20 L640 150 M575 100 L625 100 M585 65 L615 65"/><path d="M820 150 L850 40 L880 150 M832 105 L868 105"/><path d="M600 32 Q725 70 850 48" stroke="#2a6680"/><path d="M600 48 Q725 86 850 62" stroke="#2a6680"/></g><g transform="translate(980 60)" fill="#38bdf8"><rect x="0" y="40" width="16" height="20" rx="2" opacity=".9"/><rect x="24" y="25" width="16" height="35" rx="2" opacity=".6"/><rect x="48" y="10" width="16" height="50" rx="2" opacity=".3"/><rect x="72" y="-5" width="16" height="65" rx="2" opacity=".15"/></g><path d="M1110 30 L1090 75 L1108 75 L1094 120 L1132 62 L1112 62 L1126 30Z" fill="#fbbf24" opacity=".85"/><g fill="#38bdf8" opacity=".5"><circle cx="740" cy="110" r="3"/><circle cx="700" cy="125" r="2"/><circle cx="780" cy="128" r="2.5"/></g></svg>`;
-const BANNER_TEXT={home:["Hi Brett","Everything you follow, in one place","var(--text)"],nfl:["NFL","","var(--nfl)"],starwars:["Star Wars","News, saber workshop and trivia","var(--sw)"],games:["Video Games","","var(--vg)"],workouts:["Workouts","","var(--fit)"],wwe:["WWE","News, champions and upcoming premium live events","var(--wwe)"],outages:["Outages","","var(--out)"],marvel:["Marvel","","var(--mv)"],world:["World","","var(--wo)"],history:["History","","var(--hi)"],me:["Me","","var(--me)"]};
+const BANNER_TEXT={home:["Hi Brett","Everything you follow, in one place","var(--text)"],work:["Work","","var(--coral)"],nfl:["NFL","","var(--nfl)"],starwars:["Star Wars","News, saber workshop and trivia","var(--sw)"],games:["Video Games","","var(--vg)"],workouts:["Workouts","","var(--fit)"],wwe:["WWE","News, champions and upcoming premium live events","var(--wwe)"],outages:["Outages","","var(--out)"],marvel:["Marvel","","var(--mv)"],world:["World","","var(--wo)"],history:["History","","var(--hi)"],me:["Me","","var(--me)"]};
 const BN_ICON={
  home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
  nfl:'<ellipse cx="12" cy="12" rx="9" ry="5.5" transform="rotate(-35 12 12)"/><path d="M9.5 14.5l5-5M10.5 11.5l2 2M12 10l2 2"/>',
@@ -3327,6 +3387,7 @@ const BN_ICON={
  world:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
  history:'<path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/>',
  me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+ work:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/>',
  outages:'<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/><path d="M3 3l18 18"/>'};
 function addBanners(){
   TABS.forEach(k=>{const sec=$("#t-"+k);if(!sec||!BANNER_TEXT[k])return;const head=sec.querySelector(".tabhead");if(!head)return;const h2=head.querySelector("h2");const sub=head.querySelector(".sub");
@@ -3348,6 +3409,7 @@ function bnStats(k){if(!F)return [];const now=Date.now();const days=t=>Math.max(
    case "world":return [["Countries",String(window.WORLD?Object.keys(WORLD.data).length:0)],["Continents","7"]];
    case "history":{const o=typeof otdGet==="function"&&otdGet();return [["Today",o&&o.exact?`${o.d.events.length} events`:"—"],["Presidents","47 terms"],["Quizzes","3"]];}
    case "me":{let out=[];try{const st=bpState();out.push(["Bible plan",`${Object.keys(st.done).length} days read`]);out.push(["Journal",`${Store.me("journal",[]).length} entries`]);const c=myCountdowns().find(x=>x.days>=0);if(c)out.push([c.title.slice(0,18),`${c.days} days`]);}catch(e){}return out;}
+   case "work":{let o=[];try{const w=wkState(),p=plState();const st=wkStatus(w);o.push(["Now",st.v]);if(p.tech.length)o.push(["Simulator",`${p.tech.filter(x=>x.done).length}/${p.tech.length} · ${Math.max(0,plDays(p.due))}d left`]);else o.push(["Simulator due",plFmt(p.due)]);o.push(["Wins",String(p.wins.length)]);}catch(e){}return o;}
    case "outages":{const n=(F.outages.items||[]).filter(i=>i.status!=="resolved").length;return [["Tracking",String(n)],["Updated",F.outages.asOf?newsDate(String(F.outages.asOf).slice(0,10)):"—"]];}
   }}catch(e){console.warn(e);}return [];}
 function refreshBanners(){TABS.forEach(k=>{const el=$("#bs-"+k);if(!el)return;el.innerHTML=bnStats(k).map(([l,v])=>`<div class="bn-s"><span>${esc(l)}</span><b>${esc(v)}</b></div>`).join("");});}
@@ -3498,7 +3560,7 @@ function wireArchive(){
 /* =====================================================
    GLASS DASHBOARD: sidebar, top bar, hero, calendar, stat cards, About me interview
    ===================================================== */
-const IC={wallet:'<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/><path d="M3 7h16a2 2 0 0 1 2 2v3h-5a2 2 0 0 0 0 4h5"/>',grid:'<rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/>',
+const IC={work:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/>',wallet:'<path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/><path d="M3 7h16a2 2 0 0 1 2 2v3h-5a2 2 0 0 0 0 4h5"/>',grid:'<rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/>',
  nfl:'<ellipse cx="12" cy="12" rx="9.5" ry="5.5" transform="rotate(-40 12 12)"/><path d="M9 15l6-6M10.5 10.5l3 3"/>',
  wwe:'<path d="M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/>',
  starwars:'<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>',
@@ -3573,7 +3635,7 @@ function abWire(){
   document.addEventListener("focusout",e=>{const t=e.target.closest&&e.target.closest("textarea[data-abt]");if(t&&t.value.trim()&&abSave(+t.dataset.abt,t.value))gRefresh();});}
 
 /* ---- sidebar ---- */
-const SB=[["Main",[["home","Dashboard","grid"],["nfl","NFL","nfl"],["wwe","WWE","wwe"]]],["Fandoms",[["starwars","Star Wars","starwars"],["marvel","Marvel","marvel"],["games","Video Games","games"]]],["Learn",[["world","World","world"],["history","History","history"]]],["You",[["workouts","Workouts","workouts"],["me","Me","me"],["me-money","Money","wallet"],["me-about","About me","about"]]],["System",[["outages","Outages","outages"],["@set","Settings","settings"]]]];
+const SB=[["Main",[["home","Dashboard","grid"],["work","Work","work"],["nfl","NFL","nfl"],["wwe","WWE","wwe"]]],["Fandoms",[["starwars","Star Wars","starwars"],["marvel","Marvel","marvel"],["games","Video Games","games"]]],["Learn",[["world","World","world"],["history","History","history"]]],["You",[["workouts","Workouts","workouts"],["me","Me","me"],["me-money","Money","wallet"],["me-about","About me","about"]]],["System",[["outages","Outages","outages"],["@set","Settings","settings"]]]];
 function initSide(){if($("#side"))return;const a=document.createElement("aside");a.className="side";a.id="side";
   a.innerHTML=`<div class="sb-brand"><div class="sb-logo" aria-hidden="true">B</div><div><b>Hi Brett</b><small>Your home base</small></div><button class="sb-tog" id="sbTog" aria-label="Collapse sidebar" title="Collapse sidebar">${ic("chevL")}</button></div>
   <button class="sb-search" id="sbSearch" title="Search everything">${ic("search")}<span>Ask or search…</span><kbd>⌘K</kbd></button>
@@ -3729,7 +3791,7 @@ function planHTML(){const p=plState();const W=weekPct();
     <form class="plf" data-pf="tech"><input placeholder="Add a technology…" aria-label="Add a technology" maxlength="80"><button class="btn sm">Add</button></form>
     <div class="plw"><b>Recent wins</b>${p.wins.slice(0,3).map(w=>`<div><span>${esc(w.t)}</span><small>${esc(plFmt(w.d))}</small></div>`).join("")||`<p class="empty">Nothing logged yet.</p>`}</div>
     <form class="plf" data-pf="win"><input placeholder="Log a win for your raise talk…" aria-label="Log a win" maxlength="160"><button class="btn sm">Log</button></form>
-    <div class="row2"><span class="hint">Bring this list to your next review.</span><span class="sp"></span><button class="btn sm pri" type="button" data-pl="copywins">Copy wins</button></div></div>`;
+    <div class="row2"><span class="hint">Bring this list to your next review. <a href="#work">Work tab →</a></span><span class="sp"></span><button class="btn sm pri" type="button" data-pl="copywins">Copy wins</button></div></div>`;
   let wc=null;try{wc=myCountdowns().find(c=>/wedding/i.test(c.title));}catch(e){}
   const wd=p.wed.filter(x=>x.done).length;
   const wed=`<div class="gcard pl" style="--i:2"><div class="k">💍 Wedding prep <span>${p.wed.length?`${wd} of ${p.wed.length} done`:"Getting ready"}</span></div>
@@ -3796,6 +3858,7 @@ function moSeed(){const m=moState();let ch=false;
   if((m.v||0)<4){if(!MO_FREQ[m.pay.freq])m.pay.freq="biweekly";if(!m.pay.next)m.pay.next="2026-12-10";const DD={"rent":1,"insurance":5,"car payment":5};m.bills.forEach(b=>{const k=b.name.toLowerCase();if(!(+b.day)&&DD[k])b.day=DD[k];});const cl=m.debts.find(d=>/car/i.test(d.name));if(cl&&!cl.apr)cl.apr=7;m.v=4;ch=true;}
   const p=plState();if((p.v||0)<3){if(!p.save.have)p.save.have=3000;const dp=p.wed.find(x=>/down payment/i.test(x.t));if(dp&&!dp.amt)dp.amt=1000;p.v=3;ch=true;}
   if((p.v||0)<4){const dp=p.wed.find(x=>/down payment/i.test(x.t));if(dp)dp.nosave=true;p.v=4;ch=true;}
+  if((p.v||0)<5){p.save.by="2027-08-01";p.v=5;ch=true;}
   if(ch)Store.saveMe();}
 const moFreqAsk=m=>m.pay.amt&&!MO_FREQ[m.pay.freq]?`<div class="mfreq"><span>How often do you get your ${$c(m.pay.amt)} paycheck?</span><div>${MO_FREQL.map(([k,l])=>`<button type="button" class="btn sm" data-mfreq="${k}">${l}</button>`).join("")}</div></div>`:"";
 const moMo=s=>s.cycle==="yr"?(+s.amt||0)/12:(+s.amt||0);
@@ -3831,7 +3894,7 @@ function subAdvice(subs,goal){const v={},tips=[];
 function moTalk(c){const out=[];const {m}=c;
   if(m.pay.amt&&!MO_FREQ[m.pay.freq])out.push(`Pick how often you get your ${$c(m.pay.amt)} paycheck. Until then the budget math is off.`);
   else if(!m.income)out.push("Add your take-home pay so the budget math works.");
-  else if(c.left<0)out.push(`You're ${$m(-c.left)} short every month to hit ${$m(c.p.save.goal)} by ${plFmt(c.by)}. Cut subscriptions or spending, or push the date.`);
+  else if(c.left<0)out.push(`You're ${$m(-c.left)} short every month to hit ${$m(c.p.save.goal)} by ${plFmt(c.by)}. Cover it with OT (about ${Math.ceil(-c.left/100)} $100 calls a month), cut subscriptions and eating out, or lower the goal.`);
   else out.push(`After bills, subscriptions, debt minimums and ${$m(c.saveNeed)} to savings, you have ${$m(c.left)} a month to spend.`);
   if(c.np){const bp=c.up.filter(u=>!u.paid&&u.d&&u.d<c.np).map(u=>[u.b.name,+u.b.amt]);c.p.wed.concat(c.p.tech).forEach(x=>{if(!x.done&&x.amt&&x.due&&x.due<c.np)bp.push([x.t,+x.amt]);});const tot=bp.reduce((a,x)=>a+x[1],0);
     if(bp.length)out.push(`${$m(tot)} is due before your next paycheck on ${plFmt(c.np)}: ${bp.map(x=>`${x[0]} ${$m(x[1])}`).join(", ")}. Make sure it's in checking now.`);
@@ -3903,10 +3966,160 @@ function moneyCard(){const c=moCalc();const {m}=c;const A=subAdvice(m.subs,c.p.s
       <div class="hd"><b>Subscriptions</b><span>${m.subs.length?`${$c(A.tot)}/mo${A.cut.length?` · <em class="cutn">${A.cut.length} to cut</em>`:""}`:"None added"}</span></div>
       ${c.debt0?`<div class="hd"><b>Debt</b><span>${$m(c.debt)} left</span></div>`:""}</div>
     <div class="row2"><span class="sp"></span><a class="btn sm pri" href="#me-money">Open budget →</a></div></div>`;}
-function gRefresh(){[renderDash,renderPlan,renderMoney,renderTop,sbBadges].forEach(f=>{try{f();}catch(e){console.error(e)}});}
-function initGlass(){initSide();initTop();abWire();plWire();moWire();renderAbout(true);gRefresh();
+function gRefresh(){[renderDash,renderPlan,renderMoney,renderWork,renderTop,sbBadges].forEach(f=>{try{f();}catch(e){console.error(e)}});}
+function initGlass(){initSide();initTop();abWire();plWire();moWire();wkWire();renderAbout(true);gRefresh();
   window.addEventListener("hashchange",()=>{if((location.hash||"").startsWith("#me-about")||location.hash==="#me")renderAbout();renderTop();});
   Store.onChange(()=>{renderAbout();gRefresh();});setInterval(gRefresh,60000);}
+
+/* ---------- news: fold same-story items together ---------- */
+const NEWS_STOP=new Set(("the a an and or but for with from into onto over under after before about vs at in on of to by as is are was were be been his her their its this that these those new old big top more most less "+
+ "up back down out off pass could would should will can may might why how what who when where which here there now then just still again first last next "+
+ "report reports reported source sources update updates news live tonight today week weeks sunday monday tuesday wednesday thursday friday saturday night nights day "+
+ "black thanksgiving christmas holiday nfl afc nfc qb mvp football game games gaming season playoff playoffs odds model takeaways results result preview recap watch "+
+ "wwe raw smackdown nxt ple aew team teams men women star wars marvel lucasfilm disney pc ps5 ps6 playstation xbox nintendo switch steam sony microsoft "+
+ "coming plans returns return opens revealed announced official officially made confirms confirmed set sets").split(/\s+/));
+let newsTeamWords=null;
+function newsTeamStop(){if(newsTeamWords)return newsTeamWords;const s=new Set();try{(F.nfl.standings||[]).forEach(t=>String(t.name||"").split(/\s+/).forEach(w=>s.add(w.toLowerCase())));}catch(e){}
+  if(s.size)newsTeamWords=s;return s;}
+function newsTokens(title){const team=newsTeamStop();const out=new Set();
+  String(title||"").replace(/['’]s\b/g,"").split(/[^A-Za-z0-9.\-]+/).forEach(raw=>{const w=raw.replace(/^[.\-]+|[.\-]+$/g,"");if(w.length<3||!/^[A-Z]/.test(w))return;
+    const l=w.toLowerCase().replace(/\./g,"");if(NEWS_STOP.has(l)||team.has(l))return;out.add(l);});
+  return out;}
+/* Newest story leads; older ones that share a name with the lead within 10 days fold under it. */
+function newsCluster(sorted){const out=[];const DAY=864e5;
+  sorted.forEach(n=>{const tk=newsTokens(n.title);const t=Date.parse(n.date+"T12:00:00");
+    const c=tk.size&&out.find(c=>Math.abs(c.t-t)<=10*DAY&&[...tk].some(w=>c.tk.has(w)));
+    if(c)c.more.push(n);else out.push({n,more:[],tk,t});});
+  return out;}
+function newsLeads(arr){return newsCluster((arr||[]).slice().sort((a,b)=>b.date.localeCompare(a.date))).map(c=>c.n);}
+function newsMoreHTML(more){if(!more||!more.length)return "";
+  return `<details class="nmore"><summary>${more.length} more on this story</summary>${more.map(m=>`<a class="nm" href="${esc(m.url)}" target="_blank" rel="noopener"><span>${esc(m.title)}</span><small>${esc(m.source||"")} · ${newsDate(m.date)}</small></a>`).join("")}</details>`;}
+function newsIsTeam(n,abbr){const ts=n.teams||[];if(!ts.includes(abbr))return false;if(ts.length<=2)return true;
+  try{const nm=team(abbr).name||"";const nick=nm.split(" ").slice(-1)[0];return new RegExp(`\\b(${nick}|${nm})\\b`,"i").test(n.title);}catch(e){return true;}}
+
+/* ---------- Work tab ---------- */
+const WK_TEAM=[
+  {lead:"Anthony",role:"Your manager",pc:"Sami",techs:["You (lead tech)","Jenn","Brooke"],mine:true},
+  {lead:"Brett Woodard",role:"Manager",pc:"Dillon",techs:["Jordan","Starr"]},
+  {lead:"Bryan",role:"Manager",pc:"Courtney",techs:["Tyler","Jordin"]}];
+const WK_DOC=[["draft","Drafting"],["review","In review"],["done","Published"]];
+const WK_DAYS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+function wkState(){const w=Store.me("work",{});["calls","ot","docs","sites","notes"].forEach(k=>{if(!Array.isArray(w[k]))w[k]=[];});
+  if(!w.sched||typeof w.sched!=="object")w.sched={days:[1,2,3,4,5],start:8,end:16};
+  if(!w.cert||typeof w.cert!=="object")w.cert={name:"",by:""};
+  if(!Array.isArray(w.office))w.office=[];
+  if(typeof w.rate!=="number")w.rate=0;return w;}
+/* OT pays a flat amount per call type */
+const WK_OT=[["before","Before hours (before 6 AM)",100],["after","After hours (past 6 PM)",100],["mgb","MGB",50],["wknd","Weekend, under 4 hrs",150],["wknd4","Weekend, 4+ hrs",250]];
+const wkOtAmt=o=>{const t=WK_OT.find(x=>x[0]===o.type);return t?t[2]:(+o.amt||0);};
+const wkOtName=o=>{const t=WK_OT.find(x=>x[0]===o.type);return t?t[1]:(o.h?o.h+"h":"OT");};
+function wkSeed(){const w=wkState();if((w.v||0)>=1)return;const p=plState();
+  if(!w.cert.name)w.cert.name="CompTIA Security+";
+  ["Hubbell","Lutron"].forEach(t=>{if(!p.tech.some(x=>x.t.toLowerCase()===t.toLowerCase()))p.tech.push({id:plId(),t,done:false});});
+  w.v=1;Store.saveMe();}
+const wkHr=h=>{const H=Math.floor(h),M=Math.round((h-H)*60);return `${H%12||12}${M?":"+String(M).padStart(2,"0"):""} ${H<12?"AM":"PM"}`;};
+const wkOffice=(w,k)=>w.office.includes(k||ymdL(ctNow()));
+function wkHours(w,k){return wkOffice(w,k)?{start:6,end:14,office:true}:{start:w.sched.start,end:w.sched.end,office:false};}
+function wkStatus(w){const t=ctNow();const d=t.getDay(),h=t.getHours()+t.getMinutes()/60;const S=w.sched;const on=S.days.includes(d);const H=wkHours(w);const tag=H.office?" (office)":"";
+  if(on&&h>=H.start&&h<H.end){const left=H.end-h;return {on:true,v:"On the clock",s:`Off at ${wkHr(H.end)}${tag} · ${left>=1?Math.floor(left)+"h ":""}${Math.round(left%1*60)}m left`};}
+  if(on&&h<H.start)return {on:false,v:"Before shift",s:`Starts ${wkHr(H.start)}${tag}${h<6?" · calls before 6 AM pay $100":""}`};
+  const ot=(d===0||d===6)?" · weekend calls pay $150–250":h>=18?" · calls past 6 PM pay $100":"";
+  for(let i=1;i<=7;i++){const n=(d+i)%7;if(S.days.includes(n))return {on:false,v:"Off the clock",s:`Back ${i===1?"tomorrow":WK_DAYS[n]} at ${wkHr(S.start)}${ot}`};}
+  return {on:false,v:"Off",s:"Set your schedule below"};}
+function wkWeek(){const [mon,sun]=weekBounds(0);return [ymdL(mon),ymdL(sun)];}
+function wkPeriod(){/* current pay period: 14 days ending the day before the next payday */let np=null;try{np=moNextPay(moState());}catch(e){}
+  if(!np){const [a,b]=wkWeek();return [a,b,"this week"];}return [plAdd(np,-14),plAdd(np,-1),`since payday ${plFmt(plAdd(np,-14))}`];}
+function wkCertMin(){try{const H=hbState();if(!H.list.some(h=>h.id==="cert"))return null;let n=0;for(let i=0;i<7;i++)n+=+((H.log[dayKeyAgo(i)]||{}).cert||0);return n;}catch(e){return null;}}
+function wkTalk(w,p){const out=[];const [a,b]=wkWeek();const calls=w.calls.filter(c=>c.d>=a&&c.d<=b).length;const dow=(ctNow().getDay()+6)%7;
+  const dd=plDays(p.due),open=p.tech.filter(x=>!x.done).length;
+  if(!p.tech.length)out.push("Your simulator checklist is empty. List every technology you're adding this month so you can tell if you're on pace. This is the raise project.");
+  else if(open&&dd<0)out.push(`Simulator deadline passed with ${open} still open. Tell Anthony the new date before he asks.`);
+  else if(open){const per=dd>0?open/Math.max(1,Math.ceil(dd/7)):open;out.push(`${open} simulator technolog${open===1?"y":"ies"} left, ${dd} day${dd===1?"":"s"} to go. That's about ${Math.ceil(per)} a week.`);}
+  else out.push("Simulator checklist is done. Log it as a win and demo it. Presentations are your strength.");
+  if(!calls&&dow>=3)out.push("No verification calls logged this week. Log them as you do them; it's proof of work for your raise.");
+  else if(calls>=3)out.push(`${calls} verification calls this week. That's the top of your usual range.`);
+  const lastWin=p.wins[0];if(!lastWin||plDays(lastWin.d)<-14)out.push("No wins logged in two weeks. Write down one thing you finished, even a small one.");
+  const cm=wkCertMin();if(cm===null)out.push("Cert study keeps getting pushed. Add the 20-minute cert habit so it shows up every day.");
+  else if(cm<60)out.push(`Only ${cm} minutes of cert study in the last 7 days. 20 minutes a day gets you to 140.`);
+  const [pa,pb,pl]=wkPeriod();const otL=w.ot.filter(o=>o.d>=pa&&o.d<=pb);const ot=otL.reduce((s,o)=>s+wkOtAmt(o),0);
+  try{const c=moCalc();if(c.m.income&&c.left<0){const gap=-c.left;out.push(`Your budget is ${$m(gap)} a month short of the savings pace (${$m(c.p.save.goal)} by ${plFmt(c.p.save.by)}). That's about ${Math.ceil(gap/100)} after-hours or before-hours calls a month, or ${Math.ceil(gap/250)} long weekend calls.`);}}catch(e){}
+  if(ot)out.push(`${$m(ot)} in OT ${pl} from ${otL.length} call${otL.length===1?"":"s"} (before taxes). Move it to savings on payday.`);
+  const drafts=w.docs.filter(d=>d.st!=="done").length;if(drafts>2)out.push(`${drafts} training docs open at once. Finish one before you start another.`);
+  return out.slice(0,5);}
+function wkDel(k,id,n){return `<button type="button" class="x" data-wdel="${k}" data-id="${esc(id)}" aria-label="Remove ${esc(n)}">×</button>`;}
+function workHTML(){plSeed();wkSeed();const w=wkState(),p=plState();const st=wkStatus(w);const [a,b]=wkWeek();const [pa,pb,pl]=wkPeriod();
+  const calls=w.calls.filter(c=>c.d>=a&&c.d<=b).length;const otL=w.ot.filter(o=>o.d>=pa&&o.d<=pb);const ot=otL.reduce((s,o)=>s+wkOtAmt(o),0);
+  const dd=plDays(p.due),done=p.tech.filter(x=>x.done).length;const today=ymdL(ctNow());
+  const tile=(l,v,s,hot,extra)=>`<div class="gcard mtile${hot?" hot":""}"><small>${l}</small><b>${v}</b><span>${s}</span>${extra||""}</div>`;
+  const wd=w.sched.days.includes(ctNow().getDay());const off=wkOffice(w);
+  const obtn=wd?`<button type="button" class="wofc${off?" on":""}" data-wk="office">${off?"✓ Office day · 6–2":"In the office today? (6–2)"}</button>`:"";
+  const tiles=`<div class="mtiles wtiles">${tile("Right now",st.v,st.s,st.on,obtn)}${tile("Wiring simulator",p.tech.length?`${done}/${p.tech.length}`:"—",`${dd<0?"past due":dd+" days left"} · due ${plFmt(p.due)}`)}${tile("Verification calls",String(calls),"this week · usually 1–3")}${tile("Overtime",$m(ot),`${otL.length} call${otL.length===1?"":"s"} ${pl}`)}</div>`;
+  const talk=`<div class="gcard pltalk"><b>🗣 Straight talk</b><ul>${wkTalk(w,p).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`;
+  const sim=`<div class="gcard pl"><div class="k">🔌 Raise project <span>${p.tech.length?`${done} of ${p.tech.length} done`:"No checklist yet"}</span></div><h3>Wiring simulator</h3>
+    <p class="sub">New technologies due ${esc(plFmt(p.due))} · <b>${dd<0?"past due":dd===0?"due today":dd+" day"+(dd===1?"":"s")+" left"}</b></p>
+    <div class="abbar${dd<0&&done<p.tech.length?" over":""}"><i style="width:${p.tech.length?Math.round(done/p.tech.length*100):0}%"></i></div>
+    <div class="pll">${p.tech.map(x=>plCheck("tech",x)).join("")||`<p class="empty">Add each technology you're building into the simulator.</p>`}</div>
+    <form class="plf" data-wf="tech"><input placeholder="Add a technology…" aria-label="Add a technology" maxlength="80"><button class="btn sm">Add</button></form>
+    <details><summary>Change deadline</summary><form class="plf" data-wf="due"><input type="date" value="${esc(p.due)}" aria-label="Simulator deadline"><button class="btn sm">Save</button></form></details></div>`;
+  const wins=`<div class="gcard pl"><div class="k">🏆 Raise file <span>${p.wins.length} win${p.wins.length===1?"":"s"}</span></div><h3>Wins to bring to your review</h3>
+    <div class="plw">${p.wins.slice(0,8).map(x=>`<div><span>${esc(x.t)}</span><small>${esc(plFmt(x.d))}</small>${wkDel("win",x.id,x.t)}</div>`).join("")||`<p class="empty">Nothing logged yet.</p>`}${p.wins.length>8?`<p class="hint">+${p.wins.length-8} older (all included when you copy)</p>`:""}</div>
+    <form class="plf" data-wf="win"><input placeholder="Log a win…" aria-label="Log a win" maxlength="160"><button class="btn sm">Log</button></form>
+    <div class="wknown"><b>Known for</b><span>Hard work</span><span>Finishing escalated sites</span><span>Multitasking</span><span>Presentations</span></div>
+    <div class="row2"><span class="hint">Copy it into Teams or an email before your review.</span><span class="sp"></span><button class="btn sm pri" type="button" data-wk="copywins">Copy wins</button></div></div>`;
+  const docs=`<div class="gcard pl"><div class="k">📘 Training docs <span>${w.docs.filter(d=>d.st==="done").length} published</span></div><h3>Docs for the other techs</h3>
+    <div class="wklist">${w.docs.map(d=>`<div class="wkrow"><span>${esc(d.t)}</span><button type="button" class="wst ${esc(d.st)}" data-wdoc="${esc(d.id)}" title="Tap to change status">${esc((WK_DOC.find(x=>x[0]===d.st)||WK_DOC[0])[1])}</button>${wkDel("docs",d.id,d.t)}</div>`).join("")||`<p class="empty">Add the training docs you're writing. Tap a status to move it along.</p>`}</div>
+    <form class="plf" data-wf="doc"><input placeholder="Add a training doc…" aria-label="Add a training doc" maxlength="100"><button class="btn sm">Add</button></form></div>`;
+  const recent=w.calls.slice(0,5);
+  const callc=`<div class="gcard pl"><div class="k">📞 Verification calls <span>${calls} this week</span></div><h3>Call log</h3>
+    <div class="wklist">${recent.map(c=>`<div class="wkrow"><span>${esc(c.site||"Call")}${c.note?`<small>${esc(c.note)}</small>`:""}</span><small>${esc(plFmt(c.d))}</small>${wkDel("calls",c.id,c.site||"call")}</div>`).join("")||`<p class="empty">No calls logged yet.</p>`}</div>
+    <form class="plf wf2" data-wf="call"><input name="site" placeholder="Site or customer" aria-label="Site or customer" maxlength="80"><input name="note" placeholder="Note (optional)" aria-label="Call note" maxlength="120"><input name="d" type="date" value="${today}" aria-label="Call date"><button class="btn sm">Log call</button></form></div>`;
+  const otc=`<div class="gcard pl"><div class="k">⏱ Overtime <span>${$m(ot)} · ${esc(pl)}</span></div><h3>OT calls</h3>
+    <div class="wklist">${w.ot.slice(0,5).map(o=>`<div class="wkrow"><span>${esc(wkOtName(o))}${o.note?`<small>${esc(o.note)}</small>`:""}</span><b class="wamt">${$m(wkOtAmt(o))}</b><small>${esc(plFmt(o.d))}</small>${wkDel("ot",o.id,wkOtName(o))}</div>`).join("")||`<p class="empty">Log each OT call so you know what's coming on payday.</p>`}</div>
+    <form class="plf wf2" data-wf="ot"><select name="type" aria-label="OT call type">${WK_OT.map(([k,l,a])=>`<option value="${k}">${esc(l)} · $${a}</option>`).join("")}</select><input name="note" placeholder="Site (optional)" aria-label="OT note" maxlength="80"><input name="d" type="date" value="${today}" aria-label="OT date"><button class="btn sm">Log OT</button></form>
+    <p class="hint">Before 6 AM or past 6 PM $100 · MGB $50 · weekend under 4 hrs $150 · weekend 4+ hrs $250</p></div>`;
+  const sites=`<div class="gcard pl"><div class="k">🚨 Escalated sites <span>${w.sites.filter(s=>!s.done).length} open</span></div><h3>Sites to close out</h3>
+    <div class="pll">${w.sites.map(s=>`<label class="plc${s.done?" on":""}"><input type="checkbox" data-wsite="${esc(s.id)}" ${s.done?"checked":""}><span>${esc(s.t)}<small class="due">Added ${esc(plFmt(s.d))}</small></span>${wkDel("sites",s.id,s.t)}</label>`).join("")||`<p class="empty">No escalated sites right now.</p>`}</div>
+    <form class="plf" data-wf="site"><input placeholder="Add an escalated site…" aria-label="Add an escalated site" maxlength="100"><button class="btn sm">Add</button></form></div>`;
+  const cm=wkCertMin();
+  const cert=`<div class="gcard pl"><div class="k">🎓 Cert study <span>${cm===null?"Not tracked":cm+" min this week"}</span></div><h3>${w.cert.name?esc(w.cert.name):"Which cert?"}</h3>
+    ${w.cert.by?`<p class="sub">Test by ${esc(plFmt(w.cert.by))} · <b>${Math.max(0,plDays(w.cert.by))} days</b></p>`:""}
+    ${cm===null?`<p class="hint">You said you put this off. A daily 20-minute habit fixes that.</p><button class="btn sm pri" type="button" data-wk="certhab">Add cert study habit</button>`:`<div class="abbar"><i style="width:${Math.min(100,Math.round(cm/140*100))}%"></i></div><p class="hint">Goal: 140 minutes a week (20 a day). Log it in <a href="#me-habits">Habits</a> or on the Dashboard.</p>`}
+    <form class="plf wf2" data-wf="cert"><input name="name" placeholder="Cert name" aria-label="Cert name" value="${esc(w.cert.name)}" maxlength="80"><input name="by" type="date" value="${esc(w.cert.by)}" aria-label="Target test date"><button class="btn sm">Save</button></form></div>`;
+  const team=`<div class="gcard pl wteam"><div class="k">👥 Team <span>Austin · division manager</span></div><h3>Who's who</h3>
+    <div class="wtg">${WK_TEAM.map(t=>`<div class="wt${t.mine?" mine":""}"><b>${esc(t.lead)}</b><small>${esc(t.role)}${t.mine?" · your team":""}</small><div><span class="pc">PC · ${esc(t.pc)}</span>${t.techs.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>`).join("")}</div>
+    <p class="hint">Daintree controls · best-fit customers have worked with Daintree before.</p>
+    <div class="row2"><a class="btn sm" href="https://teams.microsoft.com" target="_blank" rel="noopener">Open Teams</a><a class="btn sm" href="https://outlook.office.com" target="_blank" rel="noopener">Open Outlook</a><span class="sp"></span><a class="btn sm" href="#me-about">About me</a></div></div>`;
+  const S=w.sched;
+  const sched=`<details class="gcard wsched"><summary>🗓 Schedule: ${S.days.map(d=>WK_DAYS[d]).join(", ")} · ${wkHr(S.start)}–${wkHr(S.end)} · office days 6 AM–2 PM</summary>
+    <form class="plf wf2" data-wf="sched"><div class="wdays">${WK_DAYS.map((n,i)=>`<label><input type="checkbox" name="d${i}" ${S.days.includes(i)?"checked":""}>${n}</label>`).join("")}</div><input name="start" type="number" min="0" max="23" step="0.5" value="${S.start}" aria-label="Start hour (24h)"><input name="end" type="number" min="1" max="24" step="0.5" value="${S.end}" aria-label="End hour (24h)"><button class="btn sm">Save</button></form></details>`;
+  return `<div class="work">${tiles}${talk}<div class="plg"><div class="col">${sim}${wins}${docs}</div><div class="col">${callc}${otc}${sites}${cert}</div></div>${team}${sched}</div>`;}
+let workLast="";
+function wkBusy(el){const a=document.activeElement;if(a&&el.contains(a)&&/INPUT/.test(a.tagName)&&a.type!=="checkbox")return true;return [...el.querySelectorAll(".plf input:not([type=checkbox])")].some(i=>i.value!==i.defaultValue);}
+function renderWork(force){const el=$("#workFull");if(!el)return;if(!force&&wkBusy(el))return;let h="";try{h=workHTML();}catch(e){console.error(e);return;}if(h===workLast&&!force)return;workLast=h;el.innerHTML=h;}
+function wkSaved(msg){Store.saveMe();renderWork(true);renderPlan(true);gRefresh();if(msg)toast(msg);}
+function wkWire(){const root=$("#workFull");if(!root)return;
+  root.addEventListener("submit",e=>{const f=e.target.closest("form[data-wf]");if(!f)return;e.preventDefault();const k=f.dataset.wf;const w=wkState(),p=plState();
+    const inp=f.querySelector("input");const v=(inp.value||"").trim();const fd=Object.fromEntries(new FormData(f));
+    if(k==="tech"){if(!v)return;p.tech.push({id:plId(),t:v,done:false});wkSaved();}
+    else if(k==="due"){if(!/^\d{4}-\d\d-\d\d$/.test(v))return;p.due=v;wkSaved("Deadline updated");}
+    else if(k==="win"){if(!v)return;p.wins.unshift({id:plId(),t:v,d:ymdL(ctNow())});p.wins=p.wins.slice(0,200);wkSaved("Win logged 🏆");}
+    else if(k==="doc"){if(!v)return;w.docs.unshift({id:plId(),t:v,st:"draft"});wkSaved();}
+    else if(k==="site"){if(!v)return;w.sites.unshift({id:plId(),t:v,done:false,d:ymdL(ctNow())});wkSaved();}
+    else if(k==="call"){const site=String(fd.site||"").trim();if(!site&&!String(fd.note||"").trim()){toast("Add the site or a note");return;}w.calls.unshift({id:plId(),site,note:String(fd.note||"").trim(),d:fd.d||ymdL(ctNow())});w.calls.sort((a,b)=>b.d.localeCompare(a.d));w.calls=w.calls.slice(0,300);wkSaved("Call logged 📞");}
+    else if(k==="ot"){const T=WK_OT.find(x=>x[0]===fd.type)||WK_OT[0];w.ot.unshift({id:plId(),type:T[0],amt:T[2],note:String(fd.note||"").trim(),d:fd.d||ymdL(ctNow())});w.ot.sort((a,b)=>b.d.localeCompare(a.d));w.ot=w.ot.slice(0,300);wkSaved(`${T[1]} logged · $${T[2]} 💵`);}
+    else if(k==="cert"){w.cert.name=String(fd.name||"").trim();w.cert.by=String(fd.by||"");wkSaved("Cert saved");}
+    else if(k==="sched"){const days=WK_DAYS.map((_,i)=>i).filter(i=>fd["d"+i]);const s=+fd.start,en=+fd.end;if(!days.length||!(en>s)){toast("Pick days and an end after the start");return;}w.sched={days,start:s,end:en};wkSaved("Schedule saved");}});
+  root.addEventListener("change",e=>{const c=e.target.closest("[data-plc],[data-wsite]");if(!c)return;
+    if(c.dataset.wsite){const w=wkState();const s=w.sites.find(x=>x.id===c.dataset.wsite);if(!s)return;s.done=c.checked;if(s.done){const p=plState();p.wins.unshift({id:plId(),t:`Closed out escalated site: ${s.t}`,d:ymdL(ctNow())});}wkSaved(s.done?"Site closed. Added to your raise file 🏆":"");}
+    else{const p=plState();const x=p.tech.find(i=>i.id===c.dataset.id);if(!x)return;x.done=c.checked;wkSaved(x.done&&p.tech.every(i=>i.done)?"Simulator checklist done ✓":"");}});
+  root.addEventListener("click",async e=>{const b=e.target.closest("[data-wdel],[data-wdoc],[data-wk],[data-pl]");if(!b)return;const w=wkState(),p=plState();
+    if(b.dataset.wdoc){const d=w.docs.find(x=>x.id===b.dataset.wdoc);if(!d)return;const i=WK_DOC.findIndex(x=>x[0]===d.st);d.st=WK_DOC[(i+1)%WK_DOC.length][0];if(d.st==="done")p.wins.unshift({id:plId(),t:`Published training doc: ${d.t}`,d:ymdL(ctNow())});wkSaved(d.st==="done"?"Published. Added to your raise file 🏆":"");}
+    else if(b.dataset.wdel){e.preventDefault();const k=b.dataset.wdel;const L=k==="win"?p.wins:w[k];const i=L.findIndex(x=>x.id===b.dataset.id);if(i<0)return;if(await confirmBox("Remove this?")){L.splice(i,1);wkSaved();}}
+    else if(b.dataset.pl==="techdel"){e.preventDefault();const i=p.tech.findIndex(x=>x.id===b.dataset.id);if(i>=0&&await confirmBox(`Remove “${p.tech[i].t}”?`)){p.tech.splice(i,1);wkSaved();}}
+    else if(b.dataset.wk==="office"){const k=ymdL(ctNow());const i=w.office.indexOf(k);if(i>=0)w.office.splice(i,1);else w.office.push(k);w.office=w.office.filter(x=>x>=plAdd(k,-60));wkSaved(i>=0?"Back to 8–4 today":"Office day: 6 AM–2 PM");}
+    else if(b.dataset.wk==="copywins")plCopy(`My recent wins\n\n`+p.wins.map(x=>`- ${x.t} (${plFmt(x.d)})`).join("\n"),"Wins copied");
+    else if(b.dataset.wk==="certhab"){const H=hbState();const h=PL_HAB.find(x=>x.id==="cert");if(!H.list.some(x=>x.id==="cert"))H.list.push({...h});wkSaved("Cert study habit added");try{renderHabits();renderTodayHab();}catch(_){}}});
+  window.addEventListener("hashchange",()=>{if(location.hash.startsWith("#work"))renderWork(true);});}
 
 /* =====================================================
    BOOT
