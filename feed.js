@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-02T16:10:00-06:00",
+ "updated": "2026-12-02T20:20:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -6287,32 +6287,32 @@ window.FEED={
   ]
  },
  "stocks": {
-  "asOf": "2026-12-01T16:00:00-05:00",
-  "session": "Close · Tue Dec 1",
-  "headline": "The S&P 500 rose 0.8% Tuesday for its first three-day winning streak since before Halloween, led by Nvidia.",
+  "asOf": "2026-12-02T16:00:00-05:00",
+  "session": "Close · Wed Dec 2",
+  "headline": "Mixed day: the Dow rose 0.6% and two of every three S&P 500 stocks gained, but a renewed drop in Nvidia left the S&P flat and the Nasdaq down 0.4%.",
   "items": [
    {
     "sym": "S&P 500",
     "name": "S&P 500",
-    "price": 7404.2,
-    "chg": 59.47,
-    "pct": 0.81,
+    "price": 7401.26,
+    "chg": -2.94,
+    "pct": -0.04,
     "idx": true
    },
    {
     "sym": "DOW",
     "name": "Dow Jones Industrial Average",
-    "price": 50935.33,
-    "chg": 111.6,
-    "pct": 0.22,
+    "price": 51257.32,
+    "chg": 321.99,
+    "pct": 0.63,
     "idx": true
    },
    {
     "sym": "NASDAQ",
     "name": "Nasdaq Composite",
-    "price": 24800.05,
-    "chg": 320.84,
-    "pct": 1.31,
+    "price": 24689.01,
+    "chg": -111.03,
+    "pct": -0.45,
     "idx": true
    },
    {
@@ -6441,6 +6441,10 @@ window.FEED={
    [
     "2026-12-01",
     7404.2
+   ],
+   [
+    "2026-12-02",
+    7401.26
    ]
   ],
   "DOW": [
@@ -6463,6 +6467,10 @@ window.FEED={
    [
     "2026-12-01",
     50935.33
+   ],
+   [
+    "2026-12-02",
+    51257.32
    ]
   ],
   "NASDAQ": [
@@ -6485,6 +6493,10 @@ window.FEED={
    [
     "2026-12-01",
     24800.05
+   ],
+   [
+    "2026-12-02",
+    24689.01
    ]
   ]
  },
@@ -6549,6 +6561,32 @@ window.FEED={
      [
       1949,
       "Jeff Bridges, Oscar-winning actor"
+     ]
+    ]
+   },
+   "12-05": {
+    "events": [
+     [
+      1933,
+      "Prohibition ends as Utah becomes the 36th state to ratify the 21st Amendment."
+     ],
+     [
+      1955,
+      "The Montgomery bus boycott begins, days after Rosa Parks' arrest."
+     ],
+     [
+      1791,
+      "Composer Wolfgang Amadeus Mozart dies in Vienna at age 35."
+     ]
+    ],
+    "births": [
+     [
+      1901,
+      "Walt Disney, animation pioneer and theme-park founder"
+     ],
+     [
+      1932,
+      "Little Richard, rock 'n' roll pioneer"
      ]
     ]
    }
