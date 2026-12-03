@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-02T20:20:00-06:00",
+ "updated": "2026-12-03T07:15:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -4339,6 +4339,17 @@ window.FEED={
   ],
   "news": [
    {
+    "date": "2026-12-02",
+    "title": "Patriots' first Week 13 injury report: Maye and LT Will Campbell sit out",
+    "summary": "Five Patriots missed Wednesday's practice — Drake Maye, Will Campbell, Christian Barmore, Christian Elliss and Carlton Davis III — while right tackle Morgan Moses was limited. Every Buffalo player practiced.",
+    "source": "Patriots.com / NESN",
+    "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
+    "teams": [
+     "NE",
+     "BUF"
+    ]
+   },
+   {
     "date": "2026-11-29",
     "title": "Patriots rout Chargers 35-10 behind Stevenson's four touchdowns",
     "summary": "Tommy DeVito won his first start in the battle of backups, Rhamondre Stevenson scored a career-high four touchdowns, and New England snapped a two-game skid to move to 6-5.",
@@ -4648,17 +4659,6 @@ window.FEED={
     "summary": "Cincinnati won 38-18 to reach 7-2 and take control of the AFC North.",
     "source": "Week 10 scores",
     "url": "https://www.nfl.com/scores/"
-   },
-   {
-    "teams": [
-     "LAC",
-     "BAL"
-    ],
-    "date": "2026-11-16",
-    "title": "Monday night: winless Chargers visit Baltimore",
-    "summary": "The 0-8 Chargers face the 4-5 Ravens tonight at 7:15 PM CT to close out Week 11.",
-    "source": "NFL schedule",
-    "url": "https://www.nfl.com/schedules/"
    }
   ],
   "insiders": [
@@ -4828,100 +4828,86 @@ window.FEED={
     [
      "Drake Maye",
      "QB",
-     "Fractured right fibula (no surgery)",
-     "Out",
-     "Inactive for the Chargers win; DeVito starting vs. Buffalo"
+     "Fibula",
+     "DNP Wed",
+     "Still recovering from a fractured fibula; DeVito expected to start"
     ],
     [
-     "A.J. Brown",
-     "WR",
-     "Hamstring",
-     "TBD",
-     "Missed Week 12; Week 13 status comes with Wednesday's practice report"
+     "Will Campbell",
+     "LT",
+     "Ankle",
+     "DNP Wed",
+     "Starting left tackle missed practice"
     ],
     [
-     "Romeo Doubs",
-     "WR",
-     "Shoulder",
-     "IR (designated to return)",
-     "Limited Thu; Vrabel says he likely won't play Sunday"
+     "Morgan Moses",
+     "RT",
+     "Foot",
+     "Limited Wed",
+     "Both starting tackles not full participants"
     ],
     [
-     "TreVeyon Henderson",
-     "RB",
-     "—",
-     "Out",
+     "Christian Barmore",
+     "DT",
+     "Knee",
+     "DNP Wed",
      ""
     ],
     [
      "Carlton Davis III",
      "CB",
      "Knee",
-     "Questionable",
-     "Did not practice Thursday"
-    ],
-    [
-     "Walter Rouse",
-     "OT",
-     "Concussion",
-     "Questionable",
-     "Concussion protocol; did not practice Thursday"
-    ],
-    [
-     "Brenden Schooler",
-     "S",
-     "Hamstring",
-     "Questionable",
+     "DNP Wed",
      ""
     ],
     [
-     "Ben Brown",
-     "G",
-     "Knee",
-     "Questionable",
-     ""
-    ],
-    [
-     "Dre'Mont Jones",
-     "DL",
-     "—",
-     "Questionable",
-     ""
-    ],
-    [
-     "Robert Spillane",
+     "Christian Elliss",
      "LB",
-     "—",
-     "Questionable",
+     "Foot",
+     "DNP Wed",
      ""
     ],
     [
-     "Mike Onwenu",
-     "G",
-     "—",
-     "IR",
-     ""
+     "Romeo Doubs",
+     "WR",
+     "Shoulder",
+     "Limited Wed",
+     "Practicing while designated to return from IR"
+    ],
+    [
+     "Mack Hollins",
+     "WR",
+     "Ankle",
+     "Limited Wed",
+     "Hurt at the Chargers; avoided a major injury"
     ],
     [
      "Alijah Vera-Tucker",
      "G",
-     "—",
-     "IR (designated to return)",
-     "Limited Thursday (hamstring)"
-    ],
-    [
-     "Julian Hill",
-     "TE",
-     "—",
-     "IR",
+     "Hamstring",
+     "Limited Wed",
      ""
     ],
     [
-     "Dell Pettus",
-     "S",
+     "Reggie Gilliam",
+     "FB",
+     "Knee",
+     "Limited Wed",
+     ""
+    ],
+    [
+     "TreVeyon Henderson",
+     "RB",
      "—",
      "IR",
-     ""
+     "Reported to be nearing a return"
+    ],
+    [
+     "A.J. Brown",
+     "WR",
+     "Hamstring",
+     "Not listed",
+     "Not on Wednesday's Week 13 injury report"
     ]
    ],
    "LAC": [
@@ -4998,6 +4984,10 @@ window.FEED={
    ],
    "sources": [
     {
+     "name": "Patriots.com Week 13 injury report",
+     "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
+    },
+    {
      "name": "Patriots.com Week 12 injury report",
      "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers"
     },
@@ -5009,7 +4999,9 @@ window.FEED={
      "name": "Bolts From The Blue (Chargers final report)",
      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67371/chargers-injury-report-justin-herbert-ruled-out-patriots-daiyan-henley"
     }
-   ]
+   ],
+   "BUF": [],
+   "note": "Buffalo had no players miss Wednesday's practice."
   },
   "depth": {
    "asOf": "2026-11-24",
@@ -5158,7 +5150,7 @@ window.FEED={
   "gameday": {
    "game": "BUF@NE",
    "venue": "Gillette Stadium, Foxborough, MA",
-   "weather": "Foxborough Sunday: partly cloudy, high 53°, rain chance 10% (rain arrives after dark)",
+   "weather": "Foxborough Sunday: high 54°, low 34°, mostly dry during the game (10% chance); rain arrives Sunday night",
    "line": "Patriots are double-digit home underdogs",
    "keys": [
     "Tommy DeVito makes his second straight start with Drake Maye out (fractured right fibula).",
@@ -6338,75 +6330,75 @@ window.FEED={
   "city": "Chatham, IL",
   "lat": 39.6762,
   "lon": -89.704,
-  "asOf": "2026-12-02T16:10:00-06:00",
+  "asOf": "2026-12-03T07:15:00-06:00",
   "now": {
-   "temp": 58,
-   "cond": "Cloudy"
+   "temp": 47,
+   "cond": "Mostly cloudy"
   },
   "days": [
    [
-    "2026-12-02",
-    "cloudy",
-    60,
-    37,
-    10,
-    15
-   ],
-   [
     "2026-12-03",
-    "rain",
-    59,
+    "drizzle",
+    62,
     47,
-    30,
+    22,
     16
    ],
    [
     "2026-12-04",
     "cloudy",
-    60,
-    50,
+    61,
+    51,
     15,
-    20
+    22
    ],
    [
     "2026-12-05",
     "cloudy",
     57,
     51,
-    10,
-    8
+    15,
+    7
    ],
    [
     "2026-12-06",
     "rain",
-    56,
+    55,
     39,
     85,
     23
    ],
    [
     "2026-12-07",
-    "cloudy",
-    43,
-    28,
-    15,
-    19
+    "clear",
+    44,
+    29,
+    0,
+    18
    ],
    [
     "2026-12-08",
     "clear",
-    46,
-    28,
+    45,
+    29,
     0,
-    15
+    7
    ],
    [
     "2026-12-09",
-    "clear",
-    47,
+    "partly_cloudy",
+    46,
     32,
     10,
-    17
+    11
+   ],
+   [
+    "2026-12-10",
+    "clear",
+    47,
+    34,
+    0,
+    31
    ]
   ],
   "gas": {
@@ -6587,6 +6579,32 @@ window.FEED={
      [
       1932,
       "Little Richard, rock 'n' roll pioneer"
+     ]
+    ]
+   },
+   "12-06": {
+    "events": [
+     [
+      1865,
+      "The 13th Amendment, abolishing slavery, is ratified."
+     ],
+     [
+      1917,
+      "A munitions ship explodes in Halifax harbor, Nova Scotia, killing about 2,000 people."
+     ],
+     [
+      1884,
+      "Workers set the capstone on the Washington Monument."
+     ]
+    ],
+    "births": [
+     [
+      1920,
+      "Dave Brubeck, jazz pianist"
+     ],
+     [
+      1896,
+      "Ira Gershwin, Broadway lyricist"
      ]
     ]
    }
