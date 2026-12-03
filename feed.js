@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-03T09:20:00-06:00",
+ "updated": "2026-12-03T11:20:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -4339,6 +4339,40 @@ window.FEED={
   ],
   "news": [
    {
+    "date": "2026-12-03",
+    "title": "Buccaneers put RB Kenny Gainwell on IR",
+    "summary": "The shoulder injury opens the door for Sean Tucker in Tampa Bay's backfield, Adam Schefter reported.",
+    "source": "ESPN (Schefter) via Bucs Report",
+    "url": "https://bucsreport.com/2026/12/03/buccaneers-place-kenny-gainwell-on-ir-creating-opportunity-for-sean-tucker/",
+    "teams": [
+     "TB"
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "title": "49ers can clinch a playoff spot; four teams face elimination",
+    "summary": "San Francisco clinches with a win over the Giants, while Arizona, Miami, Tennessee and the Chargers can be eliminated this weekend.",
+    "source": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-12-125952417.html",
+    "teams": [
+     "SF",
+     "ARI",
+     "MIA",
+     "TEN",
+     "LAC"
+    ]
+   },
+   {
+    "date": "2026-12-03",
+    "title": "Purdy and Mac Jones both nursing ankle injuries",
+    "summary": "Both 49ers quarterbacks were limited Wednesday ahead of the trip to New York; Adam Schefter flagged concern about Jones's health with Purdy's status uncertain.",
+    "source": "NFL.com",
+    "url": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2",
+    "teams": [
+     "SF"
+    ]
+   },
+   {
     "date": "2026-12-02",
     "title": "Giants claim Von Miller off waivers from the Cowboys",
     "summary": "Dallas released Miller on Tuesday after one sack in 12 games; the 7-3-1 Giants grabbed the future Hall of Famer a day later.",
@@ -4378,16 +4412,6 @@ window.FEED={
     "teams": [
      "KC",
      "LA"
-    ]
-   },
-   {
-    "date": "2026-12-02",
-    "title": "Purdy and Mac Jones limited at 49ers practice",
-    "summary": "Brock Purdy, who missed the Seattle game with an ankle injury, practiced on a limited basis along with Jones ahead of the trip to New York.",
-    "source": "NFL.com",
-    "url": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2",
-    "teams": [
-     "SF"
     ]
    },
    {
@@ -5283,6 +5307,13 @@ window.FEED={
    "news": [
     {
      "date": "2026-12-03",
+     "title": "The Witcher IV expected at The Game Awards",
+     "summary": "CD Projekt's sequel, quiet for months, has been strongly hinted for next week's show.",
+     "source": "PlayStation Universe",
+     "url": "https://www.psu.com/"
+    },
+    {
+     "date": "2026-12-03",
      "title": "Dawn of War IV and Thief Remastered launch today",
      "summary": "December 3 is the month's big PC day, with Warhammer 40,000: Dawn of War IV, Thief: The Dark Project Remastered and Rayman Legends Retold.",
      "source": "PC Gamer",
@@ -5361,11 +5392,11 @@ window.FEED={
   "ps": {
    "news": [
     {
-     "date": "2026-12-01",
-     "title": "PS Plus December games are live",
-     "summary": "Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker are free to claim through Jan. 4.",
-     "source": "Game Rant",
-     "url": "https://gamerant.com/ps-plus-december-2026-free-games-dragon-ball-amnesia-tony-hawk-pro-skater/"
+     "date": "2026-12-03",
+     "title": "New PS5 system update rolling out",
+     "summary": "Update 26.08-14.40.00 adds security fixes and stability improvements, and it's required to keep playing GTA VI online.",
+     "source": "PlayStation LifeStyle",
+     "url": "https://www.playstationlifestyle.net/2026/12/03/ps5-system-update-december-3-2026-patch-notes"
     },
     {
      "date": "2026-12-03",
@@ -5396,11 +5427,18 @@ window.FEED={
      "url": "https://bespinbulletin.com/the-game-awards-2026-star-wars-preview-jedi-3-kotor-remake-and-more-rumors/"
     },
     {
-     "date": "2026-11-04",
-     "title": "God of War Laufey delayed to May 2027",
-     "summary": "The next God of War release has moved out of this year.",
-     "source": "PlayStation Universe",
-     "url": "https://www.psu.com/tag/news/"
+     "date": "2026-12-01",
+     "title": "Helldivers 2 Warbond 'Helldrivers' lands Dec. 8",
+     "summary": "Also announced this week: action RPG Second Stone for PS5, and RuneScape: Dragonwilds' 1.1 update on Dec. 8.",
+     "source": "PlayStation Blog",
+     "url": "https://blog.playstation.com/2026/"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "PS Plus December games are live",
+     "summary": "Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker are free to claim through Jan. 4.",
+     "source": "Game Rant",
+     "url": "https://gamerant.com/ps-plus-december-2026-free-games-dragon-ball-amnesia-tony-hawk-pro-skater/"
     },
     {
      "date": "2026-11-11",
@@ -5440,6 +5478,20 @@ window.FEED={
   "xbox": {
    "news": [
     {
+     "date": "2026-12-03",
+     "title": "Free Play Days: House Flipper 2, Descenders Next and more",
+     "summary": "Free to try for Game Pass members through Sunday; Rubber Bandits and We Were Here Forever are free for everyone.",
+     "source": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/03/free-play-days-12-03-2026/"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Surprise: ARC Raiders joins Game Pass today",
+     "summary": "Embark's extraction shooter is now on Ultimate, Premium and PC Game Pass, with Play Anywhere across console and PC.",
+     "source": "Xbox Wire",
+     "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/"
+    },
+    {
      "date": "2026-12-02",
      "title": "The Outer Worlds 2 joins Game Pass Premium",
      "summary": "Obsidian's sequel, already on Ultimate and PC Game Pass, headlines December wave 1.",
@@ -5461,20 +5513,6 @@ window.FEED={
      "url": "https://windowsreport.com/xbox-game-pass-december-2026-wave-1-brings-12-games-and-six-bethesda-dlc-packs/"
     },
     {
-     "date": "2026-12-03",
-     "title": "Rayman Legends Retold and FreeStyle Football 2 out this week",
-     "summary": "FreeStyle Football 2 is a day-one Game Pass release on Dec. 3.",
-     "source": "The Click",
-     "url": "https://www.theclick.gg/xbox-game-pass-december-2026-wave-1/"
-    },
-    {
-     "date": "2026-11-11",
-     "title": "Streaming GTA 6 on Xbox One? Mind the new cloud time caps",
-     "summary": "Xbox Cloud Gaming now limits monthly play time by Game Pass tier, which applies to GTA 6 streams too.",
-     "source": "Pure Xbox",
-     "url": "https://www.purexbox.com/news/2026/11/gta-6-will-be-playable-on-xbox-one-through-xbox-cloud-gaming"
-    },
-    {
      "date": "2026-11-15",
      "title": "Xbox turns 25",
      "summary": "The original Xbox anniversary landed this weekend, with 10+ Game Pass titles lined up for the celebration week.",
@@ -5482,11 +5520,11 @@ window.FEED={
      "url": "https://www.purexbox.com/news/2014/09/xbox_one_flops_in_japan"
     },
     {
-     "date": "2026-11-03",
-     "title": "Bethesda confirms The Elder Scrolls VI: Sentinel",
-     "summary": "The long-rumored subtitle is now official.",
-     "source": "PlayStation Universe",
-     "url": "https://www.psu.com/news/?page=906"
+     "date": "2026-11-11",
+     "title": "Streaming GTA 6 on Xbox One? Mind the new cloud time caps",
+     "summary": "Xbox Cloud Gaming now limits monthly play time by Game Pass tier, which applies to GTA 6 streams too.",
+     "source": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/11/gta-6-will-be-playable-on-xbox-one-through-xbox-cloud-gaming"
     }
    ],
    "deals": [
@@ -5512,18 +5550,11 @@ window.FEED={
   "nintendo": {
    "news": [
     {
-     "date": "2026-12-01",
-     "title": "Nine Switch 2 games arrive Dec. 1–10",
-     "summary": "Five land on Dec. 3, including Xenoblade Chronicles 3 Switch 2 Edition and Dragon Quest Monsters: The Withered World.",
-     "source": "Notebookcheck",
-     "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
-    },
-    {
-     "date": "2026-12-01",
-     "title": "Monster Hunter Wilds hits Switch 2 on Dec. 4",
-     "summary": "Capcom's hunter arrives nearly two years after its first launch.",
-     "source": "Notebookcheck",
-     "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
+     "date": "2026-12-03",
+     "title": "Xenoblade Chronicles 3 Switch 2 Edition out now",
+     "summary": "Adds 4K output on TV, 60fps and newly voiced event scenes; Rayman Legends Retold and Dragon Quest Monsters: The Withered World also launched today.",
+     "source": "Nintendo Everything / Notebookcheck",
+     "url": "https://nintendoeverything.com/nintendo-download-december-3-2026-north-america-xenoblade-chronicles-3-nintendo-switch-2-edition-monster-hunter-wilds-rayman-more/"
     },
     {
      "date": "2026-12-02",
@@ -5531,6 +5562,13 @@ window.FEED={
      "summary": "The long-delayed Level-5 adventure comes to Switch and Switch 2.",
      "source": "Game Rant",
      "url": "https://gamerant.com/nintendo-switch-2-games-coming-out-soon-december-2026/"
+    },
+    {
+     "date": "2026-12-01",
+     "title": "Monster Hunter Wilds hits Switch 2 on Dec. 4",
+     "summary": "Capcom's hunter arrives nearly two years after its first launch.",
+     "source": "Notebookcheck",
+     "url": "https://notebookcheck.net/Every-Nintendo-Switch-2-game-arriving-in-December-2026.1464175.0.html"
     },
     {
      "date": "2026-12-01",
@@ -5547,18 +5585,18 @@ window.FEED={
      "url": "https://nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition"
     },
     {
-     "date": "2026-11-08",
-     "title": "Switch 2 sales slow but still outpace the original",
-     "summary": "Sales fell 37%, yet Switch 2 remains about 6 million ahead of the original Switch's pace.",
-     "source": "My Nintendo News",
-     "url": "https://mynintendonews.com/tag/nintendo-switch/"
-    },
-    {
      "date": "2026-11-13",
      "title": "System update brings back gifting next week",
      "summary": "A new Switch 2 and Switch software update reveals the return of game gifting.",
      "source": "Nintendo World Report",
      "url": "https://www.nintendoworldreport.com/?system=Switch"
+    },
+    {
+     "date": "2026-11-08",
+     "title": "Switch 2 sales slow but still outpace the original",
+     "summary": "Sales fell 37%, yet Switch 2 remains about 6 million ahead of the original Switch's pace.",
+     "source": "My Nintendo News",
+     "url": "https://mynintendonews.com/tag/nintendo-switch/"
     }
    ],
    "deals": [
