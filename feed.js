@@ -5158,7 +5158,7 @@ window.FEED={
   "gameday": {
    "game": "BUF@NE",
    "venue": "Gillette Stadium, Foxborough, MA",
-   "weather": "Outdoors — check the forecast closer to kickoff",
+   "weather": "Foxborough Sunday: partly cloudy, high 53°, rain chance 10% (rain arrives after dark)",
    "line": "Patriots are double-digit home underdogs",
    "keys": [
     "Tommy DeVito makes his second straight start with Drake Maye out (fractured right fibula).",
@@ -5256,7 +5256,16 @@ window.FEED={
      "name": "Pro Football Network",
      "url": "https://www.profootballnetwork.com/nfl-playoff-picture-week-13-2026/"
     }
-   ]
+   ],
+   "h2h": {
+    "PIT": "NE won 20-3 (Week 2)",
+    "JAC": "NE lost 35-6 (Week 3)",
+    "BUF": "NE won 29-26 (Week 4)",
+    "LV": "NE won 45-17 (Week 5)",
+    "NYJ": "NE won 26-19 (Week 6)",
+    "MIA": "NE won 24-19 (Week 8)",
+    "LAC": "NE won 35-10 (Week 12)"
+   }
   }
  },
  "starwars": {
@@ -6340,56 +6349,64 @@ window.FEED={
     "cloudy",
     60,
     37,
-    10
+    10,
+    15
    ],
    [
     "2026-12-03",
     "rain",
     59,
     47,
-    30
+    30,
+    16
    ],
    [
     "2026-12-04",
     "cloudy",
     60,
     50,
-    15
+    15,
+    20
    ],
    [
     "2026-12-05",
     "cloudy",
     57,
     51,
-    10
+    10,
+    8
    ],
    [
     "2026-12-06",
     "rain",
     56,
     39,
-    85
+    85,
+    23
    ],
    [
     "2026-12-07",
     "cloudy",
     43,
     28,
-    15
+    15,
+    19
    ],
    [
     "2026-12-08",
     "clear",
     46,
     28,
-    0
+    0,
+    15
    ],
    [
     "2026-12-09",
     "clear",
     47,
     32,
-    10
+    10,
+    17
    ]
   ],
   "gas": {
@@ -6400,7 +6417,8 @@ window.FEED={
     "name": "AAA",
     "url": "https://gasprices.aaa.com/?state=IL"
    }
-  }
+  },
+  "alerts": []
  },
  "stockHist": {
   "S&P 500": [
