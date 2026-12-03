@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-03T15:30:00-06:00",
+ "updated": "2026-12-03T17:40:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -4373,6 +4373,16 @@ window.FEED={
     ]
    },
    {
+    "date": "2026-12-03",
+    "title": "Will Campbell and Carlton Davis III back at Patriots practice",
+    "summary": "Both starters returned as limited participants Thursday. Drake Maye, Christian Barmore and Christian Elliss sat out again, and center Jared Wilson joined the report with an elbow injury.",
+    "source": "Patriots.com / Pats Pulpit",
+    "url": "https://www.patspulpit.com/new-england-patriots-news/146046/patriots-vs-bills-thursday-injury-report-will-campbell-carlton-davis-iii-return-limited-participants",
+    "teams": [
+     "NE"
+    ]
+   },
+   {
     "date": "2026-12-02",
     "title": "Giants claim Von Miller off waivers from the Cowboys",
     "summary": "Dallas released Miller on Tuesday after one sack in 12 games; the 7-3-1 Giants grabbed the future Hall of Famer a day later.",
@@ -4462,17 +4472,6 @@ window.FEED={
     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-12-125952417.html",
     "teams": [
      "NE"
-    ]
-   },
-   {
-    "date": "2026-12-02",
-    "title": "Patriots' first Week 13 injury report: Maye and LT Will Campbell sit out",
-    "summary": "Five Patriots missed Wednesday's practice — Drake Maye, Will Campbell, Christian Barmore, Christian Elliss and Carlton Davis III — while right tackle Morgan Moses was limited. Every Buffalo player practiced.",
-    "source": "Patriots.com / NESN",
-    "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills",
-    "teams": [
-     "NE",
-     "BUF"
     ]
    },
    {
@@ -4804,21 +4803,21 @@ window.FEED={
    }
   ],
   "injuries": {
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-03",
    "NE": [
     [
      "Drake Maye",
      "QB",
      "Fibula",
-     "DNP Wed",
+     "DNP Thu",
      "Still recovering from a fractured fibula; DeVito expected to start"
     ],
     [
      "Will Campbell",
      "LT",
      "Ankle",
-     "DNP Wed",
-     "Starting left tackle missed practice"
+     "Limited Thu",
+     "Back at practice after sitting Wednesday"
     ],
     [
      "Morgan Moses",
@@ -4828,24 +4827,31 @@ window.FEED={
      "Both starting tackles not full participants"
     ],
     [
+     "Jared Wilson",
+     "C",
+     "Elbow",
+     "Limited Thu",
+     "New to the report Thursday"
+    ],
+    [
      "Christian Barmore",
      "DT",
      "Knee",
-     "DNP Wed",
+     "DNP Thu",
      ""
     ],
     [
      "Carlton Davis III",
      "CB",
      "Knee",
-     "DNP Wed",
-     ""
+     "Limited Thu",
+     "Returned to practice; hasn't played a defensive snap since mid-November"
     ],
     [
      "Christian Elliss",
      "LB",
      "Foot",
-     "DNP Wed",
+     "DNP Thu",
      ""
     ],
     [
@@ -4969,16 +4975,8 @@ window.FEED={
      "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
     },
     {
-     "name": "Patriots.com Week 12 injury report",
-     "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers"
-    },
-    {
-     "name": "Chargers.com",
-     "url": "https://www.chargers.com/news/justin-herbert-akheem-mesidor-patriots-injury-report-2026"
-    },
-    {
-     "name": "Bolts From The Blue (Chargers final report)",
-     "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67371/chargers-injury-report-justin-herbert-ruled-out-patriots-daiyan-henley"
+     "name": "Pats Pulpit (Thursday report)",
+     "url": "https://www.patspulpit.com/new-england-patriots-news/146046/patriots-vs-bills-thursday-injury-report-will-campbell-carlton-davis-iii-return-limited-participants"
     }
    ],
    "BUF": [],
@@ -6258,32 +6256,32 @@ window.FEED={
   ]
  },
  "stocks": {
-  "asOf": "2026-12-02T16:00:00-05:00",
-  "session": "Close · Wed Dec 2",
-  "headline": "Mixed day: the Dow rose 0.6% and two of every three S&P 500 stocks gained, but a renewed drop in Nvidia left the S&P flat and the Nasdaq down 0.4%.",
+  "asOf": "2026-12-03T16:00:00-05:00",
+  "session": "Close · Thu Dec 3",
+  "headline": "Mixed finish as Nvidia zigzagged after its CEO faced questions from senators; the S&P 500 is up 1.5% this week.",
   "items": [
    {
     "sym": "S&P 500",
     "name": "S&P 500",
-    "price": 7401.26,
-    "chg": -2.94,
-    "pct": -0.04,
+    "price": 7405.98,
+    "chg": 4.72,
+    "pct": 0.06,
     "idx": true
    },
    {
     "sym": "DOW",
     "name": "Dow Jones Industrial Average",
-    "price": 51257.32,
-    "chg": 321.99,
-    "pct": 0.63,
+    "price": 51156.87,
+    "chg": -100.45,
+    "pct": -0.2,
     "idx": true
    },
    {
     "sym": "NASDAQ",
     "name": "Nasdaq Composite",
-    "price": 24689.01,
-    "chg": -111.03,
-    "pct": -0.45,
+    "price": 24773.02,
+    "chg": 84.01,
+    "pct": 0.34,
     "idx": true
    },
    {
@@ -6416,6 +6414,10 @@ window.FEED={
    [
     "2026-12-02",
     7401.26
+   ],
+   [
+    "2026-12-03",
+    7405.98
    ]
   ],
   "DOW": [
@@ -6442,6 +6444,10 @@ window.FEED={
    [
     "2026-12-02",
     51257.32
+   ],
+   [
+    "2026-12-03",
+    51156.87
    ]
   ],
   "NASDAQ": [
@@ -6468,6 +6474,10 @@ window.FEED={
    [
     "2026-12-02",
     24689.01
+   ],
+   [
+    "2026-12-03",
+    24773.02
    ]
   ]
  },
@@ -6584,6 +6594,32 @@ window.FEED={
      [
       1896,
       "Ira Gershwin, Broadway lyricist"
+     ]
+    ]
+   },
+   "12-07": {
+    "events": [
+     [
+      1941,
+      "Japan attacks Pearl Harbor, Hawaii, drawing the United States into World War II."
+     ],
+     [
+      1787,
+      "Delaware becomes the first state to ratify the U.S. Constitution."
+     ],
+     [
+      1972,
+      "Apollo 17, the last crewed moon mission, launches."
+     ]
+    ],
+    "births": [
+     [
+      1928,
+      "Noam Chomsky, linguist"
+     ],
+     [
+      1979,
+      "Sara Bareilles, singer-songwriter"
      ]
     ]
    }
