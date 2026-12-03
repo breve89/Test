@@ -18,6 +18,7 @@
 .lniql{display:flex;flex-wrap:wrap;gap:6px}.lniql button{padding:7px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-size:13px;cursor:pointer}.lniql button.on{border-color:var(--learn);color:var(--learn);font-weight:700}
 .lngoal,.lnbook{padding:12px 0;border-top:1px solid var(--line)}.lngoal:first-of-type{margin-top:12px}
 nav a[data-t=learn],.ngm a[data-t=learn]{--tc:var(--learn)}
+.wap select{max-width:130px;font-size:12px;padding:4px 6px}.wap.done span{opacity:.55;text-decoration:line-through}.wbh{font-style:normal;font-size:11px;font-weight:700;padding:1px 6px;border-radius:999px;background:rgba(255,182,72,.18);color:var(--warn);margin-left:4px}.wappts form input[type=time]{max-width:110px}
 </style></head><body>
 <!DOCTYPE html>
 <html lang="en">
@@ -1968,6 +1969,7 @@ function renderMyDay(){const el=$("#myDay");if(!el||!F)return;const out=[];
   try{const st=bpState();const pl=BP_PLANS[st.plan]||BP_PLANS.year;const d=Math.min(Math.max(bpTodayIdx(st),0),pl.days-1);out.unshift({c:"#f3c969",go:"me-bible",k:"Bible plan",b:bpLabel(bpDayReading(pl,d)),s:st.done[d]?"✓ Done today":`Day ${d+1} · ${bpStreak(st)} day streak`});}catch(e){}
   try{const PO=F.nfl.playoff;if(PO&&PO.odds&&PO.team===favTeam){const me=(F.nfl.standings||[]).find(t=>t.abbr===favTeam)||{};out.push({c:"var(--nfl)",go:"nfl-playoffs",k:"Playoff odds",b:`${PO.odds.pct}% chance`,s:me.confRank?`${ordinal(me.confRank)} in the ${me.conf} right now`:""});}}catch(e){}
   try{const c=myCountdowns().find(x=>x.days>=0);if(c)out.push({c:"var(--me)",go:"me-countdowns",k:"Countdown",b:c.title,s:c.days===0?"Today!":`${c.days} day${c.days===1?"":"s"}`});}catch(e){}
+  try{const w=wkState();const t=ymdL(ctNow());const tm=new Date(t+"T12:00:00");tm.setDate(tm.getDate()+1);wkUpcoming(w).filter(a=>a.st!=="done"&&a.s.slice(0,10)<=ymdL(tm)).slice(0,2).forEach(a=>out.push({c:"var(--coral,#ff7a59)",go:"work",k:"Work",b:wkApName(a),s:`${wkApDay(a.s)} · ${wkApTime(a.s)}–${wkApTime(a.e)}${wkApBefore(a)?" · before hours":""}`}));}catch(e){}
   const o2=typeof otdGet==="function"&&otdGet();if(o2&&o2.exact)out.push({c:"var(--hi)",go:"history-today",k:"On this day",b:`${o2.d.events.length} moments in history`,s:o2.date.toLocaleDateString("en-US",{month:"long",day:"numeric"})});
   el.innerHTML=out.map(x=>`<button class="md" style="--c:${x.c}" ${x.go?`data-go="${x.go}"`:`data-scroll="${x.scroll}"`}><div class="k">${esc(x.k)}</div><b>${esc(x.b)}</b><span>${esc(x.s)}</span></button>`).join("");
   el.onclick=e=>{const b=e.target.closest("[data-scroll]");if(b){const t=$(b.dataset.scroll);if(t)t.scrollIntoView({behavior:"smooth",block:"center"});}};}
@@ -2693,6 +2695,7 @@ function calEvents(){const ev=[];const add=(d,t,c,go,time)=>{if(d)ev.push({d,t,c
   try{Store.me("countdowns",[]).forEach(c=>{const n=cdNext(c);add(ymdL(n.d),c.title,"var(--me)","me-countdowns");});}catch(e){}
   try{const sb=F.nfl.superBowl;if(sb)add(sb.date,sb.name||"Super Bowl","var(--nfl)","nfl-overview");}catch(e){}
   try{moCal(add);}catch(e){}
+  try{wkState().appts.forEach(a=>add(a.s.slice(0,10),wkApName(a),"var(--coral,#ff7a59)","work",wkApTime(a.s)));}catch(e){}
   const y=ctNow().getFullYear();[[`${y}-12-25`,"Christmas"],[`${y+1}-01-01`,"New Year's Day"],[`${y}-12-31`,"New Year's Eve"]].forEach(([d,t])=>add(d,t,"var(--good)",null));
   const nov1=new Date(y,10,1).getDay();add(`${y}-11-${String(1+((4-nov1+7)%7)+21).padStart(2,"0")}`,"Thanksgiving","var(--good)",null);
   return ev;}
@@ -4254,7 +4257,15 @@ function wkState(){const w=Store.me("work",{});["calls","ot","docs","sites","not
   if(!w.sched||typeof w.sched!=="object")w.sched={days:[1,2,3,4,5],start:8,end:16};
   if(!w.cert||typeof w.cert!=="object")w.cert={name:"",by:""};
   if(!Array.isArray(w.office))w.office=[];
-  if(typeof w.rate!=="number")w.rate=0;return w;}
+  if(typeof w.rate!=="number")w.rate=0;if(!Array.isArray(w.appts))w.appts=[];
+  if(!w.apptSeed1){[["ap1","Performance Eval","2026-12-04T10:15","2026-12-04T11:15",1],["ap2","JPMC Odenton *Before Hours*","2026-12-07T05:00","2026-12-07T07:00",2],["ap3","Tech Training","2026-12-08T13:00","2026-12-08T15:00",6],["ap4","JPMC Vanderbilt *Before Hours*","2026-12-17T04:00","2026-12-17T07:00",3],["ap5","JPMC Vanderbilt","2026-12-17T08:00","2026-12-17T09:00",1]].forEach(([id,t,s0,e0,n])=>{if(!w.appts.some(x=>x.id===id))w.appts.push({id,t,s:s0,e:e0,n,st:"todo"});});w.apptSeed1=1;setTimeout(()=>{try{Store.saveMe();}catch(e){}},0);}
+  return w;}
+const WK_AST=[["todo","Not started"],["doing","In progress"],["done","Done"]];
+const wkApTime=x=>new Date(x).toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"});
+const wkApDay=x=>{const k=x.slice(0,10);const t=ymdL(ctNow());const tm=new Date(t+"T12:00:00");tm.setDate(tm.getDate()+1);return k===t?"Today":k===ymdL(tm)?"Tomorrow":new Date(x).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});};
+const wkApBefore=a=>/before hours/i.test(a.t)||new Date(a.s).getHours()<6;
+const wkApName=a=>a.t.replace(/\s*\*?before hours\*?\s*/i," ").trim();
+function wkUpcoming(w){const t=ymdL(ctNow());return w.appts.filter(a=>a.e.slice(0,10)>=t).sort((a,b)=>a.s.localeCompare(b.s));}
 /* OT pays a flat amount per call type */
 const WK_OT=[["before","Before hours (before 6 AM)",100],["after","After hours (past 6 PM)",100],["mgb","MGB",50],["wknd","Weekend, under 4 hrs",150],["wknd4","Weekend, 4+ hrs",250]];
 const wkOtAmt=o=>{const t=WK_OT.find(x=>x[0]===o.type);return t?t[2]:(+o.amt||0);};
@@ -4334,10 +4345,14 @@ function workHTML(){plSeed();wkSeed();const w=wkState(),p=plState();const st=wkS
     <div class="wtg">${WK_TEAM.map(t=>`<div class="wt${t.mine?" mine":""}"><b>${esc(t.lead)}</b><small>${esc(t.role)}${t.mine?" · your team":""}</small><div><span class="pc">PC · ${esc(t.pc)}</span>${t.techs.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>`).join("")}</div>
     <p class="hint">Daintree controls · best-fit customers have worked with Daintree before.</p>
     <div class="row2"><a class="btn sm" href="https://teams.microsoft.com" target="_blank" rel="noopener">Open Teams</a><a class="btn sm" href="https://outlook.office.com" target="_blank" rel="noopener">Open Outlook</a><span class="sp"></span><a class="btn sm" href="#me-about">About me</a></div></div>`;
+  const UP=wkUpcoming(w);
+  const appts=`<div class="gcard pl wappts"><div class="k">🗓 Schedule <span>${UP.length} upcoming</span></div><h3>Upcoming appointments</h3>
+    <div class="wklist">${UP.slice(0,12).map(a=>`<div class="wkrow wap${a.st==="done"?" done":""}"><span>${esc(wkApName(a))}${wkApBefore(a)?` <em class="wbh">Before hours</em>`:""}<small>${esc(wkApDay(a.s))} · ${esc(wkApTime(a.s))}–${esc(wkApTime(a.e))}</small></span><select data-wap="${esc(a.id)}" aria-label="Status for ${esc(wkApName(a))}">${WK_AST.map(([k,l])=>`<option value="${k}" ${a.st===k?"selected":""}>${l}</option>`).join("")}</select>${wkDel("appts",a.id,wkApName(a))}</div>`).join("")||`<p class="empty">Nothing scheduled.</p>`}</div>
+    <form class="plf wf2" data-wf="appt"><input name="t" placeholder="Appointment" aria-label="Appointment" maxlength="80" required><input name="d" type="date" aria-label="Date" required><input name="s" type="time" aria-label="Start time" value="08:00"><input name="e" type="time" aria-label="End time" value="09:00"><button class="btn sm">Add</button></form></div>`;
   const S=w.sched;
   const sched=`<details class="gcard wsched"><summary>🗓 Schedule: ${S.days.map(d=>WK_DAYS[d]).join(", ")} · ${wkHr(S.start)}–${wkHr(S.end)} · office days 6 AM–2 PM</summary>
     <form class="plf wf2" data-wf="sched"><div class="wdays">${WK_DAYS.map((n,i)=>`<label><input type="checkbox" name="d${i}" ${S.days.includes(i)?"checked":""}>${n}</label>`).join("")}</div><input name="start" type="number" min="0" max="23" step="0.5" value="${S.start}" aria-label="Start hour (24h)"><input name="end" type="number" min="1" max="24" step="0.5" value="${S.end}" aria-label="End hour (24h)"><button class="btn sm">Save</button></form></details>`;
-  return `<div class="work">${tiles}${talk}<div class="plg"><div class="col">${sim}${wins}${docs}</div><div class="col">${callc}${otc}${sites}${cert}</div></div>${team}${sched}</div>`;}
+  return `<div class="work">${tiles}${talk}<div class="plg"><div class="col">${appts}${sim}${wins}${docs}</div><div class="col">${callc}${otc}${sites}${cert}</div></div>${team}${sched}</div>`;}
 let workLast="";
 function wkBusy(el){const a=document.activeElement;if(a&&el.contains(a)&&/INPUT/.test(a.tagName)&&a.type!=="checkbox")return true;return [...el.querySelectorAll(".plf input:not([type=checkbox])")].some(i=>i.value!==i.defaultValue);}
 function renderWork(force){const el=$("#workFull");if(!el)return;if(!force&&wkBusy(el))return;let h="";try{h=workHTML();}catch(e){console.error(e);return;}if(h===workLast&&!force)return;workLast=h;el.innerHTML=h;}
@@ -4350,11 +4365,12 @@ function wkWire(){const root=$("#workFull");if(!root)return;
     else if(k==="win"){if(!v)return;p.wins.unshift({id:plId(),t:v,d:ymdL(ctNow())});p.wins=p.wins.slice(0,200);wkSaved("Win logged 🏆");}
     else if(k==="doc"){if(!v)return;w.docs.unshift({id:plId(),t:v,st:"draft"});wkSaved();}
     else if(k==="site"){if(!v)return;w.sites.unshift({id:plId(),t:v,done:false,d:ymdL(ctNow())});wkSaved();}
+    else if(k==="appt"){const tt=String(fd.t||"").trim();if(!tt||!fd.d){toast("Add a name and date");return;}const s0=`${fd.d}T${fd.s||"08:00"}`;let e0=`${fd.d}T${fd.e||fd.s||"09:00"}`;if(e0<s0)e0=s0;w.appts.push({id:plId(),t:tt,s:s0,e:e0,st:"todo"});w.appts.sort((a,b)=>a.s.localeCompare(b.s));w.appts=w.appts.slice(-200);wkSaved("Added to your schedule 🗓");}
     else if(k==="call"){const site=String(fd.site||"").trim();if(!site&&!String(fd.note||"").trim()){toast("Add the site or a note");return;}w.calls.unshift({id:plId(),site,note:String(fd.note||"").trim(),d:fd.d||ymdL(ctNow())});w.calls.sort((a,b)=>b.d.localeCompare(a.d));w.calls=w.calls.slice(0,300);wkSaved("Call logged 📞");}
     else if(k==="ot"){const T=WK_OT.find(x=>x[0]===fd.type)||WK_OT[0];w.ot.unshift({id:plId(),type:T[0],amt:T[2],note:String(fd.note||"").trim(),d:fd.d||ymdL(ctNow())});w.ot.sort((a,b)=>b.d.localeCompare(a.d));w.ot=w.ot.slice(0,300);wkSaved(`${T[1]} logged · $${T[2]} 💵`);}
     else if(k==="cert"){w.cert.name=String(fd.name||"").trim();w.cert.by=String(fd.by||"");wkSaved("Cert saved");}
     else if(k==="sched"){const days=WK_DAYS.map((_,i)=>i).filter(i=>fd["d"+i]);const s=+fd.start,en=+fd.end;if(!days.length||!(en>s)){toast("Pick days and an end after the start");return;}w.sched={days,start:s,end:en};wkSaved("Schedule saved");}});
-  root.addEventListener("change",e=>{const c=e.target.closest("[data-plc],[data-wsite]");if(!c)return;
+  root.addEventListener("change",e=>{const ap=e.target.closest("[data-wap]");if(ap){const w=wkState();const a=w.appts.find(x=>x.id===ap.dataset.wap);if(a){a.st=ap.value;wkSaved(a.st==="done"?"Marked done ✓":"");}return;}const c=e.target.closest("[data-plc],[data-wsite]");if(!c)return;
     if(c.dataset.wsite){const w=wkState();const s=w.sites.find(x=>x.id===c.dataset.wsite);if(!s)return;s.done=c.checked;if(s.done){const p=plState();p.wins.unshift({id:plId(),t:`Closed out escalated site: ${s.t}`,d:ymdL(ctNow())});}wkSaved(s.done?"Site closed. Added to your raise file 🏆":"");}
     else{const p=plState();const x=p.tech.find(i=>i.id===c.dataset.id);if(!x)return;x.done=c.checked;wkSaved(x.done&&p.tech.every(i=>i.done)?"Simulator checklist done ✓":"");}});
   root.addEventListener("click",async e=>{const b=e.target.closest("[data-wdel],[data-wdoc],[data-wk],[data-pl]");if(!b)return;const w=wkState(),p=plState();
