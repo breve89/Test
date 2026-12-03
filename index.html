@@ -431,7 +431,7 @@ th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--text)}th.sort.
   .bnav a,.bnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:var(--muted);font-family:inherit;font-weight:600;font-size:11px;line-height:1.1;background:none;border:0;border-radius:0;padding:6px 0;min-height:48px;cursor:pointer}
   .bnav a.on{background:none;border-bottom:0}
   .bnav a.on{color:var(--tc,var(--accent))}.bnav svg{display:block}
-  .bnav a[data-t=nfl]{--tc:var(--nfl)}.bnav a[data-t=wwe]{--tc:var(--wwe)}.bnav a[data-t=history]{--tc:var(--hi)}
+  .bnav a[data-t=nfl]{--tc:var(--nfl)}.bnav .bfan.on{color:var(--sw)}.bnav a[data-t=workouts]{--tc:var(--fit)}.bnav a[data-t=me]{--tc:var(--me)}.bnav a[data-t=wwe]{--tc:var(--wwe)}.bnav a[data-t=history]{--tc:var(--hi)}
   .bsheet{display:block;position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55)}.bsheet[hidden]{display:none}
   .bsheet-in{position:absolute;left:0;right:0;bottom:0;background:var(--panel);border-radius:18px 18px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
   .bsh{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:10px}
@@ -693,7 +693,7 @@ nav .ngb.on{color:var(--text);background:var(--panel);border-bottom-color:var(--
 .ngm{display:none;position:fixed;z-index:60;min-width:190px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
 .ngm.open{display:block}.ngm a{display:block;text-decoration:none;font-weight:600;border:0!important;border-radius:8px!important;padding:9px 12px!important;background:none!important;color:var(--text)!important}
 .ngm a:hover,.ngm a.on{background:var(--panel2)!important}.ngm a.on{box-shadow:inset 3px 0 0 var(--tc,var(--accent))}
-.ngm a[data-t=starwars],.ngrp[data-g=fan]{--tc:var(--sw)}.ngm a[data-t=marvel]{--tc:var(--mv)}.ngm a[data-t=games]{--tc:var(--vg)}.ngm a[data-t=world],.ngrp[data-g=learn]{--tc:var(--wo)}.ngm a[data-t=history]{--tc:var(--hi)}
+.ngm a[data-t=nfl]{--tc:var(--nfl)}.ngm a[data-t=wwe]{--tc:var(--wwe)}.ngm a[data-t=starwars],.ngrp[data-g=fan]{--tc:var(--sw)}.ngm a[data-t=marvel]{--tc:var(--mv)}.ngm a[data-t=games]{--tc:var(--vg)}.ngm a[data-t=world],.ngrp[data-g=learn]{--tc:var(--wo)}.ngm a[data-t=history]{--tc:var(--hi)}
 nav a[data-t=me]{--tc:var(--me)}nav a[data-t=outages]{--tc:var(--out)}
 .setin{max-width:460px}.prefrow{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 2px;border-top:1px solid var(--line);font-weight:600}
 .prefrow small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}.prefrow input[type=checkbox]{width:22px;height:22px;accent-color:var(--accent)}
@@ -1301,16 +1301,14 @@ html.todayv #t-home>.hsec:not([data-g=today]){display:none}
   <nav id="nav">
     <a href="#home" data-t="home">Home</a>
     <a href="#work" data-t="work">Work</a>
-    <a href="#nfl" data-t="nfl">NFL</a>
-    <a href="#wwe" data-t="wwe">WWE</a>
-    <div class="ngrp" data-g="fan"><button class="ngb" aria-haspopup="true" aria-expanded="false">Fandoms<i>▾</i></button><div class="ngm" role="menu"><a href="#starwars" data-t="starwars">Star Wars</a><a href="#marvel" data-t="marvel">Marvel</a><a href="#games" data-t="games">Video Games</a></div></div>
+    <div class="ngrp" data-g="fan"><button class="ngb" aria-haspopup="true" aria-expanded="false">Fandoms<i>▾</i></button><div class="ngm" role="menu"><a href="#nfl" data-t="nfl">NFL</a><a href="#wwe" data-t="wwe">WWE</a><a href="#starwars" data-t="starwars">Star Wars</a><a href="#marvel" data-t="marvel">Marvel</a><a href="#games" data-t="games">Video Games</a></div></div>
     <div class="ngrp" data-g="learn"><button class="ngb" aria-haspopup="true" aria-expanded="false">Learn<i>▾</i></button><div class="ngm" role="menu"><a href="#world" data-t="world">World</a><a href="#history" data-t="history">History</a></div></div>
     <a href="#workouts" data-t="workouts">Workouts</a>
     <a href="#me" data-t="me">Me</a>
     <a href="#outages" data-t="outages">Outages</a>
   </nav>
 </header>
-<nav class="bnav" id="bnav" aria-label="Quick tabs"><a href="#home" data-t="home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Home</a><a href="#nfl" data-t="nfl"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="5.5" transform="rotate(-35 12 12)"/><path d="M9.5 14.5l5-5M10.5 11.5l2 2M12 10l2 2"/></svg>NFL</a><a href="#wwe" data-t="wwe"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="2"/><circle cx="12" cy="12" r="3.2"/><path d="M3 12H1M23 12h-2"/></svg>WWE</a><a href="#history" data-t="history"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9"/><path d="M3 20h18"/></svg>History</a><button id="bMore" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>More</button></nav>
+<nav class="bnav" id="bnav" aria-label="Quick tabs"><a href="#home" data-t="home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Home</a><button id="bFan" class="bfan" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8z"/></svg>Fandoms</button><a href="#workouts" data-t="workouts"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg>Workouts</a><a href="#me" data-t="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Me</a><button id="bMore" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>More</button></nav>
 <div class="gs" id="gs" hidden><div class="gs-box" role="dialog" aria-label="Search everything"><div class="gs-in"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gsQ" type="search" placeholder="Search teams, players, characters, countries, movies, news…" autocomplete="off" aria-label="Search"><button class="btn sm" id="gsX">Esc</button></div><div class="gs-res" id="gsRes" role="listbox"></div><div class="gs-ft small dim">↑ ↓ to move · Enter to open · Esc to close</div></div></div>
 <div class="bsheet" id="setSheet" hidden><div class="bsheet-in setin" role="dialog" aria-label="Display settings"><div class="bsh">Display<button class="btn sm" id="setClose">Close</button></div>
 <div class="prefrow"><span>Theme</span><div class="seg" id="setTheme"><button data-v="glass">Glass</button><button data-v="dark">Dark</button><button data-v="light">Light</button><button data-v="auto">Auto</button><button data-v="black">True black</button><button data-v="patriots">Patriots</button><button data-v="galaxy">Galaxy</button></div></div>
@@ -1986,9 +1984,10 @@ function renderTrophies(){const el=$("#trophyCard");if(!el)return;const best=(St
       (todo.length?`<div class="ttodo"><span class="small muted">Try next:</span> ${todo.map(t=>`<button data-go="${t.go}">${esc(t.b)}</button>`).join("")}</div>`:"");}).join("");}
 function initPhone(){const sheet=$("#bSheet"),more=$("#bMore");if(!sheet)return;
   const tabs=[["home","Home","var(--accent)"],["work","Work","var(--coral)"],["nfl","NFL","var(--nfl)"],["starwars","Star Wars","var(--sw)"],["games","Video Games","var(--vg)"],["workouts","Workouts","var(--fit)"],["wwe","WWE","var(--wwe)"],["marvel","Marvel","var(--mv)"],["world","World","var(--wo)"],["history","History","var(--hi)"],["me","Me","var(--me)"],["me-money","Money","var(--coral)"],["me-about","About me","var(--coral)"],["outages","Outages","var(--out)"]];
-  $("#bGrid").innerHTML=tabs.map(([k,l,c])=>`<a href="#${k}" style="--c:${c}">${esc(l)}</a>`).join("");
-  const open=v=>{sheet.hidden=!v;more.setAttribute("aria-expanded",v);};more.onclick=()=>open(true);$("#bClose").onclick=()=>open(false);sheet.onclick=e=>{if(e.target===sheet||e.target.closest("a"))open(false);};
-  const sync=()=>{const t=(location.hash||"#home").slice(1).split("-")[0];$$("#bnav a").forEach(a=>a.classList.toggle("on",a.dataset.t===t));};window.addEventListener("hashchange",sync);sync();
+  const FAN=["nfl","wwe","starwars","marvel","games"];const fanBtn=$("#bFan");const ttl=sheet.querySelector(".bsh");
+  const fill=(keys,title)=>{$("#bGrid").innerHTML=tabs.filter(t=>!keys||keys.includes(t[0])).map(([k,l,c])=>`<a href="#${k}" style="--c:${c}">${esc(l)}</a>`).join("");if(ttl&&ttl.firstChild&&ttl.firstChild.nodeType===3)ttl.firstChild.nodeValue=title;};
+  const open=v=>{sheet.hidden=!v;more.setAttribute("aria-expanded",v);if(fanBtn)fanBtn.setAttribute("aria-expanded",v);};more.onclick=()=>{fill(null,"All sections");open(true);};if(fanBtn)fanBtn.onclick=()=>{fill(FAN,"Fandoms");open(true);};$("#bClose").onclick=()=>open(false);sheet.onclick=e=>{if(e.target===sheet||e.target.closest("a"))open(false);};
+  const sync=()=>{const t=(location.hash||"#home").slice(1).split("-")[0];$$("#bnav a").forEach(a=>a.classList.toggle("on",a.dataset.t===t));if(fanBtn)fanBtn.classList.toggle("on",FAN.includes(t));};window.addEventListener("hashchange",sync);sync();
   /* one-time add-to-home-screen tip on phones */
   const tip=$("#a2hs");let seen=false;try{seen=localStorage.getItem("hq_a2hs")==="1";}catch(e){}
   if(tip&&!seen&&window.matchMedia("(max-width:700px)").matches){tip.hidden=false;const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
@@ -2187,14 +2186,14 @@ function renderReigns(){const el=$("#reignList");const C=F.wwe&&F.wwe.champions;
   el.innerHTML=rows.map(r=>`<div class="rg" style="--c:${r.color||"var(--wwe)"}"><span><b>${esc(r.holder)}</b><small>${esc(r.title)} · ${esc(r.brand)} · since ${esc(newsDate(r.since))}${r.event?" ("+esc(r.event)+")":""}</small></span><div class="bar"><i style="width:${Math.max(2,r.days/max*100)}%"></i></div><span class="dd">${r.days} d</span></div>`).join("")+`<div class="small dim" style="margin-top:10px">Champions verified as of ${esc(newsDate(C.asOf))}; reign lengths count up daily.</div>`;}
 /* predictions */
 function wpPicks(){return Store.me("wwePicks",{});}
-function wpEvents(){return (F.wwe.events||[]).filter(e=>e.matches&&e.matches.length);}
+function wpEvents(){return (F.wwe.events||[]).filter(e=>e.matches&&e.matches.length&&wweLive(e));}
 function renderPredict(){const el=$("#wpList");if(!el)return;const evs=wpEvents();const P=wpPicks();
   const now=Date.now();const ev=evs.find(e=>Date.parse(e.date)>now-8*36e5)||evs[evs.length-1];
   if(!ev){el.innerHTML=`<div class="empty-state"><b>No match card yet</b><span>The next card appears with the refresh.</span></div>`;}
   else{$("#wpEvent").textContent=`${ev.name} · ${new Date(ev.date).toLocaleDateString("en-US",{...CT,weekday:"short",month:"short",day:"numeric"})}`;const locked=Date.parse(ev.date)<=now;const mine=P[ev.name]||{};
     el.innerHTML=ev.matches.map((m,i)=>{const pick=mine[i];const w=m.winner;const cls=side=>[pick===side?"on":"",w&&pick===side?(w===side?"right":"wrong"):""].join(" ");
       return `<div class="wp"><div class="h">${esc(m.title)}${w?` · ${pick?(pick===w?"✓ you got it":"✗ missed"):"result in"}`:""}</div><div class="opts"><button data-wpe="${esc(ev.name)}" data-wpi="${i}" data-wps="a" class="${cls("a")}" ${locked?"disabled":""}>${esc(m.a)}</button><button data-wpe="${esc(ev.name)}" data-wpi="${i}" data-wps="b" class="${cls("b")}" ${locked?"disabled":""}>${esc(m.b)}</button></div></div>`;}).join("")+`<div class="small dim" style="margin-top:8px">${locked?"Picks are locked once the show starts.":"Picks lock when the show starts. Results are graded after the event."}</div>`;}
-  let w=0,l=0,open=0;evs.forEach(e=>{const mine=P[e.name]||{};e.matches.forEach((m,i)=>{if(mine[i]==null)return;if(!m.winner)open++;else if(m.winner===mine[i])w++;else l++;});});
+  let w=0,l=0,open=0;(F.wwe.events||[]).filter(e=>e.matches).forEach(e=>{const mine=P[e.name]||{};e.matches.forEach((m,i)=>{if(mine[i]==null)return;if(!m.winner)open++;else if(m.winner===mine[i])w++;else l++;});});
   $("#wpRecord").innerHTML=`<div class="tsum"><b>${w}-${l}</b><span class="muted">${open?`${open} pick${open===1?"":"s"} waiting on results`:"all picks graded"}</span></div><p class="small muted" style="margin:0">Like the NFL pick'em, your WWE picks are saved and graded after each premium live event.</p>`;}
 function wirePredict(){const el=$("#wpList");if(!el)return;el.onclick=e=>{const b=e.target.closest("[data-wps]");if(!b||b.disabled)return;const P=wpPicks();const ev=b.dataset.wpe;P[ev]=P[ev]||{};P[ev][b.dataset.wpi]=b.dataset.wps;Store.saveMe();renderPredict();};renderPredict();}
 function initGW(){wireBacklog();renderReleases();renderReigns();wirePredict();}
@@ -3200,9 +3199,12 @@ function renderChamps(){const C=F.wwe&&F.wwe.champions;if(!C||!$("#wweChamps"))r
   $("#wweChamps").innerHTML=C.brands.map(b=>`<div class="champcol"><div class="bh" style="background:linear-gradient(90deg,${b.color},${b.color}55)">${esc(b.brand)}</div>${b.titles.map((t,ti)=>ti===0?`<div class="champhero">${beltSVG(t,b.color,b.brand+ti)}<div class="t">${esc(t.title)}</div><div class="h">${esc(t.holder)}</div><div class="m">Won ${fmtDate(t.since+"T12:00:00",{month:"short",day:"numeric",year:"numeric"})}${t.event?" · "+esc(t.event):""} · <b style="color:var(--text)">${days(t.since)} days</b></div></div>`:`<div class="champ${t.top?" top":""}"><div class="minibelt">${beltSVG(t,b.color,b.brand+ti)}</div><div style="min-width:0"><div class="t">${esc(t.title)}</div><div class="h">${esc(t.holder)}</div><div class="m">Won ${fmtDate(t.since+"T12:00:00",{month:"short",day:"numeric",year:"numeric"})}${t.event?" · "+esc(t.event):""}${t.note?" · "+esc(t.note):""}</div></div><div class="d"><b>${days(t.since)}</b><span>days</span></div></div>`).join("")}</div>`).join("");
   $("#wweChampAsOf").textContent="Checked through "+fmtDate(C.asOf+"T12:00:00",{month:"long",day:"numeric"});
   $("#wweChampSrc").innerHTML="Sources: "+C.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(" · ");}
+function wweShowUntil(e){try{const d=new Date(e.date);const wd=new Date(d.toLocaleString("en-US",{timeZone:"America/Chicago"})).getDay();const add=((2-wd+7)%7)||7;return ctYMD(new Date(d.getTime()+add*864e5).toISOString());}catch(x){return "9999";}}
+function wweLive(e){return ctYMD(new Date().toISOString())<=wweShowUntil(e);}
+function wweShown(){return (F.wwe.events||[]).filter(wweLive);}
 function renderWWE(){
   if(!F)return;
-  $("#wweEvents").innerHTML=F.wwe.events.map(ev=>{const u=until(ev.date);return `<div class="card" style="border-color:#4a2024;background:linear-gradient(160deg,#2a1215 0%,var(--panel) 55%)">
+  $("#wweEvents").innerHTML=wweShown().map(ev=>{const u=until(ev.date);return `<div class="card" style="border-color:#4a2024;background:linear-gradient(160deg,#2a1215 0%,var(--panel) 55%)">
     <div class="row"><span class="pill" style="color:var(--wwe);border-color:#5a2a2e">${esc(ev.type)}</span><span class="small muted">${fmtDate(ev.date,{weekday:"long",month:"long",day:"numeric"})} · ${esc(ev.venue)}, ${esc(ev.city)}</span></div>
     <div class="row" style="margin:8px 0 4px;align-items:flex-end"><h3 style="font-size:26px;margin:0">${esc(ev.name)}</h3><span class="sp"></span>${u?`<div style="text-align:right"><div class="bigcd">${u}</div><div class="small muted">to go</div></div>`:`<span class="pill">Happened</span>`}</div>
     <div class="small muted" style="margin-bottom:10px">${esc(ev.note)} · Watch: ${esc(ev.watch)}</div>
@@ -3284,7 +3286,7 @@ function renderHome(){
   if(!F){$("#countdowns").innerHTML=`<div class="card">The news feed didn't load. Try refreshing.</div>`;return;}
   const ne=team(favTeam);
   const myNext=F.nfl.games.filter(g=>(g.away===favTeam||g.home===favTeam)&&g.status!=="final").sort((a,b)=>a.time.localeCompare(b.time))[0];
-  const ss=F.wwe.events[0];
+  const ss=wweShown()[0]||{name:"Next WWE event",date:new Date(Date.now()+864e5).toISOString(),matches:[]};
   const wk=new Set(Store.workouts.filter(w=>weekStart(w.date)===weekStart(ymd(new Date()))).map(w=>w.date)).size;
   const liveDeals=PLAT.reduce((a,x)=>a+F.games[x.k].deals.filter(d=>dealStatus(d).c==="live").length,0);
   const newPods=(F.podcasts||[]).filter(p=>podIsNew(p.episodes[0])).length;
@@ -3680,7 +3682,7 @@ function abWire(){
   document.addEventListener("focusout",e=>{const t=e.target.closest&&e.target.closest("textarea[data-abt]");if(t&&t.value.trim()&&abSave(+t.dataset.abt,t.value))gRefresh();});}
 
 /* ---- sidebar ---- */
-const SB=[["Main",[["home","Dashboard","grid"],["work","Work","work"],["nfl","NFL","nfl"],["wwe","WWE","wwe"]]],["Fandoms",[["starwars","Star Wars","starwars"],["marvel","Marvel","marvel"],["games","Video Games","games"]]],["Learn",[["world","World","world"],["history","History","history"]]],["You",[["workouts","Workouts","workouts"],["me","Me","me"],["me-money","Money","wallet"],["me-about","About me","about"]]],["System",[["outages","Outages","outages"],["@set","Settings","settings"]]]];
+const SB=[["Main",[["home","Dashboard","grid"],["work","Work","work"]]],["Fandoms",[["nfl","NFL","nfl"],["wwe","WWE","wwe"],["starwars","Star Wars","starwars"],["marvel","Marvel","marvel"],["games","Video Games","games"]]],["Learn",[["world","World","world"],["history","History","history"]]],["You",[["workouts","Workouts","workouts"],["me","Me","me"],["me-money","Money","wallet"],["me-about","About me","about"]]],["System",[["outages","Outages","outages"],["@set","Settings","settings"]]]];
 function initSide(){if($("#side"))return;const a=document.createElement("aside");a.className="side";a.id="side";
   a.innerHTML=`<div class="sb-brand"><div class="sb-logo" aria-hidden="true">B</div><div><b>Hi Brett</b><small>Your home base</small></div><button class="sb-tog" id="sbTog" aria-label="Collapse sidebar" title="Collapse sidebar">${ic("chevL")}</button></div>
   <button class="sb-search" id="sbSearch" title="Search everything">${ic("search")}<span>Ask or search…</span><kbd>⌘K</kbd></button>
