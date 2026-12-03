@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-03T11:20:00-06:00",
+ "updated": "2026-12-03T15:30:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -6110,123 +6110,9 @@ window.FEED={
   }
  ],
  "outages": {
-  "asOf": "2026-11-22T07:15:00-06:00",
-  "summary": "A wave of US outages hit in mid-November: Microsoft 365, an FAA nationwide ground stop, Chase online banking, United, Apple, Marriott and Schwab. Officials say the incidents appear unrelated, with no sign of a coordinated cyberattack.",
-  "items": [
-   {
-    "cat": "apps",
-    "title": "Apple services (iCloud, Apple Pay, App Store)",
-    "date": "2026-11-17",
-    "status": "unknown",
-    "impact": "Thousands of users couldn't sign in to iCloud or use Apple Pay. App Store, Apple Music and AppleCare were also affected.",
-    "cause": "Apple said it wasn't a cyberattack. Reports point to an internal update.",
-    "source": "The National Desk",
-    "url": "https://thenationaldesk.com/news/americas-news-now/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft"
-   },
-   {
-    "cat": "apps",
-    "title": "Marriott.com & Bonvoy app",
-    "date": "2026-11-17",
-    "status": "resolved",
-    "impact": "Sign-in problems on the website and Bonvoy app disrupted hotel bookings.",
-    "cause": "A technical issue. Marriott's review found no sign it was cyber-related.",
-    "source": "The National Desk",
-    "url": "https://thenationaldesk.com/news/americas-news-now/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft"
-   },
-   {
-    "cat": "apps",
-    "title": "Charles Schwab app & website",
-    "date": "2026-11-17",
-    "status": "resolved",
-    "impact": "Pages wouldn't load (1,000+ Downdetector reports). Trading stayed available.",
-    "cause": "A webpage loading issue. Schwab called it brief.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/article/cyberattacks-and-outages-here-are-all-of-the-major-national-disruptions-in-november-181143019.html"
-   },
-   {
-    "cat": "other",
-    "title": "NSA classified communications network",
-    "date": "2026-11-17",
-    "status": "resolved",
-    "impact": "Temporary degradation of some internal systems. The NSA says mission-critical capabilities stayed up.",
-    "cause": "Happened during scheduled maintenance. No cause named, and no evidence of a cyberattack.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/technology/article/cyberattacks-and-outages-here-are-all-of-the-major-national-disruptions-in-november-181143019.html"
-   },
-   {
-    "cat": "apps",
-    "title": "Chase online banking (and other banks)",
-    "date": "2026-11-16",
-    "status": "resolved",
-    "impact": "Customers at several big banks couldn't reach online accounts. Some other banks saw delays on transactions involving Chase.",
-    "cause": "Chase blamed a software bug in its hardware systems, not a cyberattack. Transactions were processing normally again later that day.",
-    "source": "The National Desk",
-    "url": "https://thenationaldesk.com/news/americas-news-now/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft"
-   },
-   {
-    "cat": "other",
-    "title": "United Airlines systems",
-    "date": "2026-11-16",
-    "status": "resolved",
-    "impact": "Some departing flights were delayed. Weight-and-balance apps for pilots were reportedly among the systems hit.",
-    "cause": "Not confirmed. United said there was no sign of a cybersecurity issue.",
-    "source": "The National Desk",
-    "url": "https://thenationaldesk.com/news/americas-news-now/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft"
-   },
-   {
-    "cat": "other",
-    "title": "FAA nationwide ground stop",
-    "date": "2026-11-13",
-    "status": "resolved",
-    "impact": "All US air traffic halted for over four hours, the third nationwide ground stop in FAA history. Thousands of flights were canceled, and the knock-on delays lasted days.",
-    "cause": "Telecommunications failure. Technicians linked it to a Juniper router at an Arkansas facility, and the root cause is still under investigation.",
-    "source": "The National Desk",
-    "url": "https://thenationaldesk.com/news/americas-news-now/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft"
-   },
-   {
-    "cat": "apps",
-    "title": "Microsoft 365 (Outlook, Teams, Copilot, SharePoint)",
-    "date": "2026-11-12",
-    "end": "2026-11-14",
-    "status": "resolved",
-    "impact": "People couldn't open their mailboxes and email was delayed worldwide. Outlook reports on Downdetector peaked near 130,000.",
-    "cause": "A fault left over from an earlier network capacity upgrade, triggered by a newer network change. Microsoft says it was not cyber-related. Its final report is due by Nov 20.",
-    "source": "TechPowerUp",
-    "url": "https://www.techpowerup.com/354904/microsoft-explains-last-weeks-365-outage"
-   },
-   {
-    "cat": "power",
-    "title": "Pacific Northwest windstorm",
-    "date": "2026-11-08",
-    "status": "unknown",
-    "impact": "PSE had 12,000+ customers out in Kitsap, Thurston, Pierce and King counties, plus 9,000+ at Grays Harbor PUD. Portland General Electric had 11,000+ the night before.",
-    "cause": "High winds and heavy rain.",
-    "source": "MyNorthwest",
-    "url": "https://mynorthwest.com/?p=4296771"
-   },
-   {
-    "cat": "phone",
-    "title": "Verizon nationwide wireless outage",
-    "date": "2026-01-14",
-    "status": "resolved",
-    "earlier": true,
-    "impact": "Calls, texts and data were down for 10+ hours across the US, with phones stuck in SOS mode and over 1 million Downdetector reports. Verizon gave customers credits.",
-    "cause": "Not disclosed. It was resolved by 10:20 PM ET.",
-    "source": "AP via WTOP",
-    "url": "https://wtop.com/national/2026/01/verizon-outage-disrupts-calling-and-data-services-for-phone-customers-across-the-us/"
-   },
-   {
-    "cat": "phone",
-    "title": "Multi-carrier service disruption",
-    "date": "2026-08-08",
-    "status": "resolved",
-    "earlier": true,
-    "impact": "AT&T, T-Mobile and Verizon customers reported outages on a Saturday afternoon.",
-    "cause": "Verizon acknowledged a voice issue. T-Mobile said its network was fine and the problem was with another carrier.",
-    "source": "Gray News",
-    "url": "https://www.wafb.com/2026/08/08/reports-verizon-other-major-networks-experiencing-service-disruptions/"
-   }
-  ],
+  "asOf": "2026-12-03T15:30:00-06:00",
+  "summary": "No major outages are being reported right now. Fixed outages are removed automatically; new ones show up here as they happen.",
+  "items": [],
   "links": [
    {
     "name": "Downdetector",
