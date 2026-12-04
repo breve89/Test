@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-03T17:40:00-06:00",
+ "updated": "2026-12-03T22:35:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -101,7 +101,7 @@ window.FEED={
     "conf": "NFC",
     "div": "NFC West",
     "w": 7,
-    "l": 4,
+    "l": 5,
     "confRank": 7,
     "divRank": 2
    },
@@ -166,18 +166,18 @@ window.FEED={
     "divRank": 4
    },
    {
-    "abbr": "DEN",
-    "name": "Denver Broncos",
+    "abbr": "KC",
+    "name": "Kansas City Chiefs",
     "conf": "AFC",
     "div": "AFC West",
-    "w": 8,
+    "w": 9,
     "l": 3,
-    "confRank": 4,
+    "confRank": 2,
     "divRank": 1
    },
    {
-    "abbr": "KC",
-    "name": "Kansas City Chiefs",
+    "abbr": "DEN",
+    "name": "Denver Broncos",
     "conf": "AFC",
     "div": "AFC West",
     "w": 8,
@@ -252,7 +252,7 @@ window.FEED={
     "div": "AFC South",
     "w": 8,
     "l": 3,
-    "confRank": 2,
+    "confRank": 3,
     "divRank": 1
    },
    {
@@ -292,7 +292,7 @@ window.FEED={
     "div": "AFC North",
     "w": 8,
     "l": 3,
-    "confRank": 3,
+    "confRank": 4,
     "divRank": 1
    },
    {
@@ -703,6 +703,22 @@ window.FEED={
       "pick": "CAR",
       "prob": 55,
       "result": "CAR 38, TB 20",
+      "correct": true
+     }
+    ]
+   },
+   {
+    "week": 13,
+    "label": "Week 13",
+    "w": 1,
+    "l": 0,
+    "games": [
+     {
+      "away": "KC",
+      "home": "LA",
+      "pick": "KC",
+      "prob": 55,
+      "result": "KC 17, LA 10",
       "correct": true
      }
     ]
@@ -4224,11 +4240,13 @@ window.FEED={
    {
     "away": "KC",
     "home": "LA",
-    "status": "upcoming",
+    "status": "final",
     "time": "2026-12-04T01:15:00Z",
     "fav": "KC",
     "favPct": 55,
-    "tag": "TNF"
+    "tag": "TNF",
+    "as": 17,
+    "hs": 10
    },
    {
     "away": "WAS",
@@ -4338,6 +4356,17 @@ window.FEED={
    }
   ],
   "news": [
+   {
+    "date": "2026-12-03",
+    "title": "Chiefs edge Rams 17-10 on Thursday night",
+    "summary": "Kenneth Walker III scored the go-ahead touchdown early in the fourth quarter and Chris Jones had two sacks as Kansas City moved to 9-3. Patrick Mahomes threw for 315 yards but was intercepted twice; the Rams fell to 7-5.",
+    "source": "ESPN",
+    "url": "https://www.espn.com/nfl/scoreboard/_/week/13/year/2026/seasontype/2",
+    "teams": [
+     "KC",
+     "LA"
+    ]
+   },
    {
     "date": "2026-12-03",
     "title": "Buccaneers put RB Kenny Gainwell on IR",
@@ -6629,6 +6658,32 @@ window.FEED={
      [
       1979,
       "Sara Bareilles, singer-songwriter"
+     ]
+    ]
+   },
+   "12-08": {
+    "events": [
+     [
+      1980,
+      "John Lennon is shot and killed outside his New York apartment building."
+     ],
+     [
+      1941,
+      "The United States declares war on Japan, a day after Pearl Harbor."
+     ],
+     [
+      1987,
+      "Reagan and Gorbachev sign the INF Treaty eliminating intermediate-range nuclear missiles."
+     ]
+    ],
+    "births": [
+     [
+      1925,
+      "Sammy Davis Jr., entertainer"
+     ],
+     [
+      1953,
+      "Kim Basinger, actress"
      ]
     ]
    }

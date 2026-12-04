@@ -1523,6 +1523,52 @@ a.lnp:hover{background:rgba(255,255,255,.7)}
 .lsp{display:flex;gap:6px;flex-wrap:wrap}
 .lsp a{padding:6px 11px;border-radius:999px;font-size:12px;font-weight:600;text-decoration:none;color:#14833b;background:rgba(30,215,96,.12);border:1px solid rgba(30,215,96,.25)}
 .lsp a:hover{background:rgba(30,215,96,.2)}
+
+/* ---- wedding planner / Security+ / trip ---- */
+.l4{display:grid;gap:16px}
+.l4 .gcard{padding:20px}
+.l4 .k,.l4trip .k{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent,#4b5bdc);margin-bottom:10px}
+.l4 .k span,.l4trip .k span{margin-left:auto;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:600}
+.l4hero h3,.l4trip h3{margin:0;font:700 clamp(22px,2.4vw,30px)/1.15 Inter,system-ui,sans-serif;letter-spacing:-.02em;text-transform:none}
+.l4hero .sub,.l4trip .sub{color:var(--muted);font-size:13.5px;margin:6px 0 14px}
+.l4ts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.l4t{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--gline,rgba(255,255,255,.8));min-width:0}
+.l4t span{display:block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.l4t b{display:block;font-size:20px;font-weight:700;margin-top:4px;letter-spacing:-.01em}
+.l4t small{display:block;font-size:12px;color:var(--muted);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:720px){.l4ts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.l4m small{display:block;font-size:11.5px;color:var(--muted)}
+.l4m.late small{color:#d6336c;font-weight:600}.l4m.soon small{color:#b7791f;font-weight:600}
+.l4vs{display:grid;gap:8px;margin-bottom:12px}
+.l4v{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.l4v:first-child{border-top:0}
+.l4v small{display:block;font-size:12px;color:var(--muted)}.l4v em{font-style:normal;color:var(--coral,#e8590c);font-weight:600}
+.l4v .x{border:0;background:none;color:var(--muted);font-size:18px;cursor:pointer}
+.l4pay{display:flex;gap:6px}.l4pay input{width:96px}
+.l4add{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.l4add input,.l4add select{flex:1 1 90px;min-width:0}
+.l4add input[type=range]{flex:1 1 140px}
+.l4rs{display:grid;gap:8px}.l4rs>div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.l4rs .ctl{display:flex;align-items:center;gap:8px}.l4rs b{min-width:28px;text-align:center;font-size:17px}
+.l4ds{display:grid;gap:8px}
+.l4d{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;padding:11px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.5);cursor:pointer;font:inherit;color:var(--text)}
+.l4d small{display:block;font-size:11.5px;color:var(--muted)}
+.l4d em{font-style:normal;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap;background:rgba(120,130,170,.15);color:var(--muted)}
+.l4d.lv1 em{background:rgba(245,159,0,.16);color:#b7791f}.l4d.lv2 em{background:rgba(75,91,220,.14);color:#4b5bdc}.l4d.lv3 em{background:rgba(34,197,94,.16);color:#15803d}
+.l4sc{display:flex;gap:8px;flex-wrap:wrap}
+.l4sc>div{padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.55);border:1px solid var(--line);text-align:center}
+.l4sc>div.ok{border-color:rgba(34,197,94,.5);background:rgba(34,197,94,.1)}
+.l4sc b{display:block;font-size:16px}.l4sc small{font-size:11px;color:var(--muted)}
+.l4trip{padding:20px;margin-bottom:16px;border-left:4px solid #c60c30}
+.l4tl{margin:0 0 12px;padding:0;list-style:none;display:grid;gap:6px;font-size:13.5px}
+.l4ok{font-weight:700;color:#15803d;margin:0 0 8px}
+
+/* ---- QB voice: game plan downs ---- */
+html.lav .pltalk ul{list-style:none;padding-left:0;gap:7px}
+html.lav .pltalk li{display:flex;gap:10px;align-items:baseline}
+html.lav .pltalk li::before{content:"1ST";flex:none;min-width:30px;text-align:center;font:800 10.5px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;padding:4px 6px;border-radius:6px;background:rgba(75,91,220,.12);color:#4b5bdc}
+html.lav .pltalk li:nth-child(2)::before{content:"2ND"}html.lav .pltalk li:nth-child(3)::before{content:"3RD"}html.lav .pltalk li:nth-child(4)::before{content:"4TH";background:rgba(214,51,108,.12);color:#d6336c}html.lav .pltalk li:nth-child(n+5)::before{content:"OT";background:rgba(245,159,0,.16);color:#b7791f}
+.l4np{margin:-6px 0 14px;font-size:14px}
 </style>
 <script>(function(){try{var p=JSON.parse(localStorage.getItem("hq_prefs")||"{}");if(!localStorage.getItem("hq_glass_v1")){p.theme="glass";localStorage.setItem("hq_prefs",JSON.stringify(p));localStorage.setItem("hq_glass_v1","1");}if(!localStorage.getItem("hq_lav_v1")){p.theme="lavender";localStorage.setItem("hq_prefs",JSON.stringify(p));localStorage.setItem("hq_lav_v1","1");}var t=p.theme||"lavender";if(t==="lavender"){t="glass";document.documentElement.classList.add("lav","sbmini");}if(t==="auto")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t;document.documentElement.dataset.density=p.density||"comfy";}catch(e){}})();</script>
 </head>
@@ -1599,6 +1645,7 @@ a.lnp:hover{background:rgba(255,255,255,.7)}
     <div class="teamsel"><span class="small muted">Team</span><select id="teamSel"></select><button class="btn sm" id="favBtn" title="Use this team on the Home screen"></button></div></div>
   </div>
   <div class="subp" data-tab="nfl" data-sub="overview">
+  <div id="l4Trip"></div>
   <div class="cols">
     <div class="grid">
       <div class="card" id="teamCard"></div>
@@ -1797,11 +1844,12 @@ a.lnp:hover{background:rgba(255,255,255,.7)}
   <div class="subp" data-tab="world" data-sub="trivia"><div class="card quiz" style="--qc:var(--wo);max-width:760px"><h3>Geography quiz <span class="tag" id="wBest"></span></h3><p class="small muted" style="margin-top:-4px">Capitals, continents, biggest and most populous countries. New questions every round.</p><div id="quiz-world"></div></div></div>
 </section>
 <section class="tab" id="t-learn">
-  <div class="tabhead"><h2 style="color:var(--learn)">Learn</h2><span class="sub" id="lnStatus">A few minutes a day</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="learn"><option value="lesson">Daily lesson</option><option value="words">Word of the day</option><option value="football">Football IQ</option><option value="goals">Learning goals</option><option value="reading">Reading list</option></select></div></div></div>
+  <div class="tabhead"><h2 style="color:var(--learn)">Learn</h2><span class="sub" id="lnStatus">A few minutes a day</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="learn"><option value="lesson">Daily lesson</option><option value="words">Word of the day</option><option value="football">Football IQ</option><option value="goals">Learning goals</option><option value="secplus">Security+</option><option value="reading">Reading list</option></select></div></div></div>
   <div class="subp" data-tab="learn" data-sub="lesson"><div id="lnLesson"></div></div>
   <div class="subp" data-tab="learn" data-sub="words"><div id="lnWords"></div></div>
   <div class="subp" data-tab="learn" data-sub="football"><div id="lnIQ"></div></div>
   <div class="subp" data-tab="learn" data-sub="goals"><div id="lnGoals"></div></div>
+  <div class="subp" data-tab="learn" data-sub="secplus"><div id="l4Sec"></div></div>
   <div class="subp" data-tab="learn" data-sub="reading"><div id="lnBooks"></div></div>
 </section>
 
@@ -1821,7 +1869,8 @@ a.lnp:hover{background:rgba(255,255,255,.7)}
   <div class="subp" data-tab="history" data-sub="quiz"><div class="card quiz" style="--qc:var(--hi);max-width:760px"><h3>History quiz <span class="tag" id="hiBest"></span></h3><div class="seg" id="hiQF" style="margin-bottom:12px"></div><div id="quiz-hist_us" class="hiquiz"></div></div></div>
 </section>
 <section class="tab" id="t-me">
-  <div class="tabhead"><h2 style="color:var(--me)">Me</h2><span class="sub">Your reading plan, journal, countdowns, habits, flashcards, saved stuff and About me</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="me"><option value="calendar">Calendar</option><option value="growth">Growth charts</option><option value="bible">Bible reading plan</option><option value="faith">Verse memory, sermons & prayer list</option><option value="journal">Prayer & gratitude journal</option><option value="countdowns">My countdowns</option><option value="habits">Habits</option><option value="study">Flashcards</option><option value="notes">Notes & links</option><option value="saved">Saved & muted news</option><option value="money">Money: budget & subscriptions</option><option value="about">About me (50 questions)</option></select></div></div></div>
+  <div class="tabhead"><h2 style="color:var(--me)">Me</h2><span class="sub">Your reading plan, journal, countdowns, habits, flashcards, saved stuff and About me</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="me"><option value="calendar">Calendar</option><option value="wedding">Wedding planner</option><option value="growth">Growth charts</option><option value="bible">Bible reading plan</option><option value="faith">Verse memory, sermons & prayer list</option><option value="journal">Prayer & gratitude journal</option><option value="countdowns">My countdowns</option><option value="habits">Habits</option><option value="study">Flashcards</option><option value="notes">Notes & links</option><option value="saved">Saved & muted news</option><option value="money">Money: budget & subscriptions</option><option value="about">About me (50 questions)</option></select></div></div></div>
+  <div class="subp" data-tab="me" data-sub="wedding"><div id="l4Wed"></div></div>
   <div class="subp" data-tab="me" data-sub="growth"><p class="small muted" style="margin:0 0 12px">How you're growing, built from what you log across the dashboard. Hover or tap a bar or point for details.</p><div class="gcols" id="growthWrap"></div></div>
   <div class="subp" data-tab="me" data-sub="bible"><div class="cols"><div class="card"><h3>Today's reading <span class="tag" id="bpDay"></span></h3><div id="bpToday"></div></div><div class="card"><h3>Your plan</h3><div id="bpSetup"></div></div></div><div class="card" style="margin-top:16px"><h3>Plan calendar <span class="tag" id="bpProg"></span></h3><div class="wo-bar"><i id="bpBar" style="background:#f3c969"></i></div><div class="bpgrid" id="bpGrid"></div></div></div>
   <div class="subp" data-tab="me" data-sub="journal"><div class="cols"><div class="card"><h3>New entry</h3><div class="seg" id="jType" style="margin-bottom:10px"></div><textarea id="jText" rows="5" placeholder="What are you praying about or thankful for today?" style="width:100%"></textarea><div class="row" style="margin-top:10px;gap:8px"><span class="small muted" id="jNote"></span><span class="sp"></span><button class="btn pri" id="jSave" style="background:var(--me);color:#1a0612">Save entry</button></div></div><div class="card"><h3>Entries <span class="tag" id="jCount"></span></h3><div class="seg" id="jFilter" style="margin-bottom:10px"></div><div id="jList"></div></div></div></div>
@@ -1920,7 +1969,7 @@ function newsList(items,el,emptyMsg){
 
 /* ---------- tabs ---------- */
 const TABS=["home","work","nfl","starwars","games","workouts","wwe","marvel","learn","world","history","me","outages"];
-const SUBS={nfl:["overview","gameday","scores","picks","playoffs","insiders","injuries","draft","fantasy","stats","trivia"],starwars:["news","saber","archive","characters","watch","battle","trivia"],games:["news","backlog","releases","bl","gta","ac","trivia"],wwe:["news","champions","reigns","predict","rumble","trivia"],marvel:["movies","watch","trivia"],world:["explore","game","timeline","trivia"],history:["today","us","greece","quiz"],learn:["lesson","words","football","goals","reading"],me:["calendar","growth","bible","faith","journal","countdowns","habits","study","notes","saved","money","about"]};
+const SUBS={nfl:["overview","gameday","scores","picks","playoffs","insiders","injuries","draft","fantasy","stats","trivia"],starwars:["news","saber","archive","characters","watch","battle","trivia"],games:["news","backlog","releases","bl","gta","ac","trivia"],wwe:["news","champions","reigns","predict","rumble","trivia"],marvel:["movies","watch","trivia"],world:["explore","game","timeline","trivia"],history:["today","us","greece","quiz"],learn:["lesson","words","football","goals","secplus","reading"],me:["calendar","wedding","growth","bible","faith","journal","countdowns","habits","study","notes","saved","money","about"]};
 const subState=lsGet("hq_subs",{});
 function showSub(tab,sub){if(!SUBS[tab])return;if(!SUBS[tab].includes(sub))sub=subState[tab]||SUBS[tab][0];subState[tab]=sub;lsSet("hq_subs",subState);
   $$(`.subp[data-tab="${tab}"]`).forEach(p=>p.classList.toggle("on",p.dataset.sub===sub));const sel=$(`.subsel[data-tab="${tab}"]`);if(sel)sel.value=sub;}
@@ -4132,7 +4181,7 @@ function initTop(){const w=$(".wrap");if(!w||$("#gtop"))return;const d=document.
   w.prepend(d);const pop=document.createElement("div");pop.className="attnpop";pop.id="attnPop";pop.hidden=true;pop.setAttribute("role","menu");document.body.appendChild(pop);
   const close=()=>{pop.hidden=true;$("#gtAttn").setAttribute("aria-expanded","false");};
   $("#gtAttn").onclick=e=>{e.stopPropagation();if(!pop.hidden){close();return;}const A=attnItems();
-    pop.innerHTML=A.length?A.map(x=>`<a href="#${x[3]}" ${x[4]?`data-gscroll="${x[4]}"`:""} role="menuitem"><i>${x[0]}</i><span><b>${esc(x[1])}</b><small>${esc(x[2])}</small></span></a>`).join(""):`<div class="none">You're all caught up. Nice.</div>`;
+    pop.innerHTML=A.length?A.map(x=>`<a href="#${x[3]}" ${x[4]?`data-gscroll="${x[4]}"`:""} role="menuitem"><i>${x[0]}</i><span><b>${esc(x[1])}</b><small>${esc(x[2])}</small></span></a>`).join(""):`<div class="none">Nothing on the board. Stay ready.</div>`;
     const r=e.currentTarget.getBoundingClientRect();pop.style.left=Math.max(16,Math.min(r.left,innerWidth-376))+"px";pop.style.top=(r.bottom+8)+"px";pop.hidden=false;$("#gtAttn").setAttribute("aria-expanded","true");};
   document.addEventListener("click",e=>{if(!e.target.closest("#attnPop"))close();else if(e.target.closest("a"))close();});document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});window.addEventListener("resize",close);
   document.addEventListener("click",e=>{const s=e.target.closest("[data-gscroll]");if(s)setTimeout(()=>{const el=document.getElementById(s.dataset.gscroll);if(el)el.scrollIntoView({behavior:"smooth",block:"center"});},90);});
@@ -4239,7 +4288,7 @@ function plTalk(p,W){const out=[];
 function plDue(x){if(!x.due)return "";const d=plDays(x.due);return `<small class="due${!x.done&&d<=3?" soon":""}">${x.done?"":d<0?"Overdue · ":d===0?"Today · ":d===1?"Tomorrow · ":""}${esc(new Date(x.due+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}))}</small>`;}
 function plCheck(kind,x){return `<label class="plc${x.done?" on":""}"><input type="checkbox" data-plc="${kind}" data-id="${esc(x.id)}" ${x.done?"checked":""}><span>${esc(x.t)}${x.amt?` · <b>$${plMoney(x.amt)}</b>`:""}${plDue(x)}</span><button type="button" class="x" data-pl="${kind}del" data-id="${esc(x.id)}" aria-label="Remove ${esc(x.t)}">×</button></label>`;}
 function planHTMLFull(){const p=plState();const W=weekPct();
-  const talk=`<div class="gcard pltalk" style="--i:0"><b>🗣 Straight talk</b><ul>${plTalk(p,W).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`;
+  const talk=`<div class="gcard pltalk" style="--i:0"><b>🏈 Game plan</b><ul>${plTalk(p,W).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`;
   const dd=plDays(p.due),done=p.tech.filter(x=>x.done).length;
   const raise=`<div class="gcard pl" style="--i:1"><div class="k">💼 Raise file <span>${p.wins.length} win${p.wins.length===1?"":"s"} logged</span></div><h3>Wiring simulator</h3>
     <p class="sub">New technologies due ${esc(plFmt(p.due))} · <b>${dd<0?"past due":dd===0?"due today":dd+" day"+(dd===1?"":"s")+" left"}</b>${p.tech.length?` · ${done} of ${p.tech.length} done`:""}</p>
@@ -4323,7 +4372,7 @@ function moSeed(){const m=moState();let ch=false;
   if((p.v||0)<4){const dp=p.wed.find(x=>/down payment/i.test(x.t));if(dp)dp.nosave=true;p.v=4;ch=true;}
   if((p.v||0)<5){p.save.by="2027-08-01";p.v=5;ch=true;}
   if((p.v||0)<6){["Hubbell","Lutron"].forEach(t=>{if(!p.tech.some(x=>x.t.toLowerCase()===t.toLowerCase()))p.tech.push({id:plId(),t,done:false});});p.v=6;ch=true;}
-  if((p.v||0)<8){const L=Store.me("countdowns",[]);const add=(t,d,k)=>{if(!L.some(c=>(c.title||"").toLowerCase()===t.toLowerCase()))L.push({id:plId(),title:t,date:d,yearly:true,gift:true,kind:k});};add("Kennedy's birthday 🎂","2027-02-05","bday");add("Brittney's birthday 🎂","2027-02-09","bday");add("Parents 🎉","2027-04-30","other");add("Breanna's birthday 🎂","2027-09-24","bday");add("Lakyn's birthday 🎂","2027-09-28","bday");add("Zach's birthday 🎂","2027-09-30","bday");add("Dating anniversary ❤️","2026-12-30","anniv");add("Engagement anniversary 💍","2027-09-19","anniv");if(!L.some(c=>/wedding/i.test(c.title||"")))L.push({id:plId(),title:"Wedding 💍",date:"2027-05-08",yearly:false});p.wedInfo=Object.assign({guests:150,budget:20000},p.wedInfo||{});p.routine=Object.assign({wake:"06:40",bed:"23:00",gym:"18:00"},p.routine||{});p.media=Object.assign({game:"GTA 6",plat:"PS5",show:"Dexter: Resurrection",pod:"The Gronk & Jules Show"},p.media||{});p.raise=Object.assign({review:"2026-12-04"},p.raise||{});p.v=8;ch=true;try{renderCountdowns();}catch(e){}}
+  if((p.v||0)<8){const L=Store.me("countdowns",[]);const add=(t,d,k)=>{if(!L.some(c=>(c.title||"").toLowerCase()===t.toLowerCase()))L.push({id:plId(),title:t,date:d,yearly:true,gift:true,kind:k});};add("Kennedy's birthday 🎂","2027-02-05","bday");add("Brittney's birthday 🎂","2027-02-09","bday");add("Parents' anniversary 💕","2027-04-30","anniv");add("Breanna's birthday 🎂","2027-09-24","bday");add("Lakyn's birthday 🎂","2027-09-28","bday");add("Zach's birthday 🎂","2027-09-30","bday");add("Dating anniversary ❤️","2026-12-30","anniv");add("Engagement anniversary 💍","2027-09-19","anniv");if(!L.some(c=>/wedding/i.test(c.title||"")))L.push({id:plId(),title:"Wedding 💍",date:"2027-05-08",yearly:false});p.wedInfo=Object.assign({guests:150,budget:20000},p.wedInfo||{});p.routine=Object.assign({wake:"06:40",bed:"23:00",gym:"18:00"},p.routine||{});p.media=Object.assign({game:"GTA 6",plat:"PS5",show:"Dexter: Resurrection",pod:"The Gronk & Jules Show"},p.media||{});p.raise=Object.assign({review:"2026-12-04"},p.raise||{});p.v=8;ch=true;try{renderCountdowns();}catch(e){}}if((p.v||0)<9){const c=Store.me("countdowns",[]).find(c=>c.title==="Parents 🎉");if(c){c.title="Parents' anniversary 💕";c.kind="anniv";}p.v=9;ch=true;try{renderCountdowns();}catch(e){}}if((p.v||0)<10){const L=Store.me("countdowns",[]);const S=(re,y)=>{const c=L.find(c=>re.test(c.title||""));if(c)c.since=y;};S(/^kennedy/i,2002);S(/^brittney/i,1997);S(/^breanna/i,2003);S(/^dating/i,2018);p.people=Object.assign({mom:1972,dad:1967,kennedy:2002,brittney:1997,breanna:2003,dating:"2018-12"},p.people||{});p.v=10;ch=true;try{renderCountdowns();}catch(e){}}if((p.v||0)<11){const c=Store.me("countdowns",[]).find(c=>/^engagement/i.test(c.title||""));if(c)c.since=2025;p.people=Object.assign(p.people||{},{engaged:"2025-09-19"});p.v=11;ch=true;try{renderCountdowns();}catch(e){}}if((p.v||0)<12){const c=Store.me("countdowns",[]).find(c=>/^parents/i.test(c.title||""));if(c){c.title="Mom & Dad's birthday 🎂";c.kind="bday";c.gift=true;c.ages=[["Mom",1972],["Dad",1967]];}p.v=12;ch=true;try{renderCountdowns();}catch(e){}}if((p.v||0)<13){const L=Store.me("countdowns",[]);if(!L.some(c=>/^mom & dad's anniversary/i.test(c.title||"")))L.push({id:plId(),title:"Mom & Dad's anniversary 💕",date:"2027-04-11",yearly:true,gift:true,kind:"anniv"});p.v=13;ch=true;try{renderCountdowns();}catch(e){}}if((p.v||0)<14){const L=Store.me("countdowns",[]);const a=L.find(c=>/^mom & dad's anniversary/i.test(c.title||""));if(a)a.since=1992;if(!L.some(c=>/^your birthday/i.test(c.title||"")))L.push({id:plId(),title:"Your birthday 🎂",date:"2027-06-05",yearly:true,kind:"bday",since:2001});p.people=Object.assign(p.people||{},{brett:"2001-06-05",parentsWed:1992});p.v=14;ch=true;try{renderCountdowns();}catch(e){}}
   if((p.v||0)<7){const L=Store.me("countdowns",[]);if(!L.some(c=>/wedding/i.test(c.title||"")))L.push({id:plId(),title:"Wedding 💍",date:"2027-05-08",yearly:false});p.v=7;ch=true;try{renderCountdowns();}catch(e){}}
   if(ch)Store.saveMe();}
 const moFreqAsk=m=>m.pay.amt&&!MO_FREQ[m.pay.freq]?`<div class="mfreq"><span>How often do you get your ${$c(m.pay.amt)} paycheck?</span><div>${MO_FREQL.map(([k,l])=>`<button type="button" class="btn sm" data-mfreq="${k}">${l}</button>`).join("")}</div></div>`:"";
@@ -4361,15 +4410,15 @@ function subAdvice(subs,goal){const v={},tips=[];
 function moTalk(c){const out=[];const {m}=c;
   if(m.pay.amt&&!MO_FREQ[m.pay.freq])out.push(`Pick how often you get your ${$c(m.pay.amt)} paycheck. Until then the budget math is off.`);
   else if(!m.income)out.push("Add your take-home pay so the budget math works.");
-  else if(c.left<0)out.push(`You're ${$m(-c.left)} short every month to hit ${$m(c.p.save.goal)} by ${plFmt(c.by)}. Cover it with OT (about ${Math.ceil(-c.left/100)} $100 calls a month), cut subscriptions and eating out, or lower the goal.`);
-  else out.push(`After bills, subscriptions, debt minimums and ${$m(c.saveNeed)} to savings, you have ${$m(c.left)} a month to spend.`);
-  if(c.np){const bp=c.up.filter(u=>!u.paid&&u.d&&u.d<c.np).map(u=>[u.b.name,+u.b.amt]);c.p.wed.concat(c.p.tech).forEach(x=>{if(!x.done&&x.amt&&x.due&&x.due<c.np)bp.push([x.t,+x.amt]);});const tot=bp.reduce((a,x)=>a+x[1],0);
-    if(bp.length)out.push(`${$m(tot)} is due before your next paycheck on ${plFmt(c.np)}: ${bp.map(x=>`${x[0]} ${$m(x[1])}`).join(", ")}. Make sure it's in checking now.`);
-    let ym=c.ym;for(let i=0;i<7;i++){if(moPaydays(m,ym).length===3){out.push(`${new Date(ym+"-15T12:00:00").toLocaleDateString("en-US",{month:"long",year:"numeric"})} has 3 paydays. Send that whole extra check to savings.`);break;}ym=moNextYM(ym);}}
-  if(c.budget&&c.spent){const over=c.proj-c.budget;out.push(over>0?`On pace to spend ${$m(c.proj)} this month, ${$m(over)} over your ${m.limit?"limit":"budget"}. Slow down.`:`Spending is on track: ${$m(c.spent)} so far, ${$m((c.budget-c.spent)/Math.max(1,c.dim-c.dom+1))} a day left.`);}
+  else if(c.left<0)out.push(`You're ${$m(-c.left)} short every month to hit ${$m(c.p.save.goal)} by ${plFmt(c.by)}. Close the gap: about ${Math.ceil(-c.left/100)} $100 OT calls a month, cut subs and eating out, or adjust the goal. Pick one and execute.`);
+  else out.push(`After bills, subscriptions, debt minimums and ${$m(c.saveNeed)} to savings, you've got ${$m(c.left)} a month to spend. Stay disciplined.`);
+  if(c.np){const bp=c.up.filter(u=>!u.paid&&u.d&&u.d<c.np).map(u=>[u.b.name,+u.b.amt]);c.p.tech.forEach(x=>{if(!x.done&&x.amt&&x.due&&x.due<c.np)bp.push([x.t,+x.amt]);});const tot=bp.reduce((a,x)=>a+x[1],0);
+    if(bp.length)out.push(`${$m(tot)} is due before your next paycheck on ${plFmt(c.np)}: ${bp.map(x=>`${x[0]} ${$m(x[1])}`).join(", ")}. Get it in checking now. Don't get caught short.`);
+    let ym=c.ym;for(let i=0;i<7;i++){if(moPaydays(m,ym).length===3){out.push(`${new Date(ym+"-15T12:00:00").toLocaleDateString("en-US",{month:"long",year:"numeric"})} has 3 paydays. That's a bonus possession. Send the whole check to savings.`);break;}ym=moNextYM(ym);}}
+  if(c.budget&&c.spent){const over=c.proj-c.budget;out.push(over>0?`On pace to spend ${$m(c.proj)} this month, ${$m(over)} over your ${m.limit?"limit":"budget"}. Tighten it up.`:`Spending is on track: ${$m(c.spent)} so far, ${$m((c.budget-c.spent)/Math.max(1,c.dim-c.dom+1))} a day left. Keep it there.`);}
   c.up.filter(u=>!u.paid&&u.days>=0&&u.days<=5).forEach(u=>out.push(`${u.b.name} (${$c(u.b.amt)}) is due ${u.days===0?"today":u.days===1?"tomorrow":plFmt(u.d)}.`));
   const D=m.debts.filter(d=>d.bal>0).sort((a,b)=>(+b.apr||0)-(+a.apr||0));if(D.length>1)out.push(`Any extra debt money goes to ${D[0].name} first: it has the highest rate (${D[0].apr}%).`);
-  const eat=c.spentL.filter(x=>x.cat==="Eating out").reduce((a,x)=>a+(+x.amt||0),0);if(eat>=150)out.push(`${$m(eat)} on eating out this month. That's the eat-clean goal and the savings goal both taking a hit.`);
+  const eat=c.spentL.filter(x=>x.cat==="Eating out").reduce((a,x)=>a+(+x.amt||0),0);if(eat>=150)out.push(`${$m(eat)} on eating out this month. That hurts the eat-clean goal and the savings goal. Fuel right, save more.`);
   const ending=m.subs.filter(x=>x.end&&plDays(x.end)>=0);if(ending.length){const fr=ending.reduce((a,x)=>a+moMo(x),0);const after=c.left+fr;const last=ending.map(x=>x.end).sort().pop();
     out.push(`${ending.map(x=>x.name).join(" and ")} ${ending.length===1?"ends":"end"} ${plFmt(last)}, which frees ${$m(fr)}/mo. After that you're ${after<0?`${$m(-after)} short a month (about ${Math.ceil(-after/100)} OT call${Math.ceil(-after/100)===1?"":"s"})`:`${$m(after)} ahead a month`}.`);}
   return out;}
@@ -4378,7 +4427,7 @@ const moDel=(k,id,n)=>`<button type="button" class="x" data-mdel="${k}" data-id=
 function moneyHTML(){const c=moCalc();const {m}=c;const A=subAdvice(m.subs,c.p.save.goal);const mon=c.t.toLocaleDateString("en-US",{month:"long"});
   const tile=(l,v,s,hot)=>`<div class="gcard mtile${hot?" hot":""}"><small>${l}</small><b>${v}</b><span>${s}</span></div>`;
   const tiles=`<div class="mtiles">${tile("Take-home pay",m.income?$m(m.income):"—",m.income?`per month${MO_FREQ[m.pay.freq]?" · "+$c(m.pay.amt)+" "+(MO_FREQL.find(f=>f[0]===m.pay.freq)||["",""])[1].toLowerCase():""}${c.np?" · next payday "+plFmt(c.np):""}`:"pick your pay frequency")}${tile("Fixed costs",$m(c.fixed),`bills ${$m(c.bills)} · subs ${$m(c.subs)} · debt ${$m(c.mins)}`)}${tile("To savings",$m(c.saveNeed),`a month to hit ${$m(c.p.save.goal)} by ${plFmt(c.by)}`)}${tile("Left to spend",m.income?$m(c.left):"—",m.income?`a month · ${$m(c.spent)} spent in ${mon}`:m.pay.amt?"pick how often you're paid":"add your pay below",true)}</div>`;
-  const talk=`${moFreqAsk(m)?`<div class="gcard">${moFreqAsk(m)}</div>`:""}<div class="gcard pltalk"><b>🗣 Straight talk</b><ul>${moTalk(c).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  const talk=`${moFreqAsk(m)?`<div class="gcard">${moFreqAsk(m)}</div>`:""}<div class="gcard pltalk"><b>🏈 Game plan</b><ul>${moTalk(c).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`;
   const setup=`<div class="gcard mo"><div class="k">⚙️ Monthly setup</div>
     <form class="mgrid mf" data-mf="paycheck"><label>Take-home per paycheck<input name="amt" type="number" inputmode="decimal" min="0" step="0.01" placeholder="${m.pay.amt?$c(m.pay.amt):"e.g. 1550"}"></label><label>How often${moSel("freq",[["","Pick one…"],...MO_FREQL],m.pay.freq||"","How often you get paid")}</label><label>Next payday<input name="next" type="date" value="${esc(m.pay.next||"")}" aria-label="Next payday"></label><button class="btn sm">Save</button></form>
     <form class="plf mf" data-mf="limit"><label>Spending limit per month <small>(groceries, gas, eating out, fun)</small><input name="v" type="number" inputmode="decimal" min="0" step="1" placeholder="${m.limit?$m(m.limit):"Leave blank to use what's left"}"></label><button class="btn sm">Save</button></form>
@@ -4508,19 +4557,19 @@ function wkPeriod(){/* current pay period: 14 days ending the day before the nex
 function wkCertMin(){try{const H=hbState();if(!H.list.some(h=>h.id==="cert"))return null;let n=0;for(let i=0;i<7;i++)n+=+((H.log[dayKeyAgo(i)]||{}).cert||0);return n;}catch(e){return null;}}
 function wkTalk(w,p){const out=[];const [a,b]=wkWeek();const calls=w.calls.filter(c=>c.d>=a&&c.d<=b).length;const dow=(ctNow().getDay()+6)%7;
   const dd=plDays(p.due),open=p.tech.filter(x=>!x.done).length;
-  if(!p.tech.length)out.push("Your simulator checklist is empty. List every technology you're adding this month so you can tell if you're on pace. This is the raise project.");
-  else if(open&&dd<0)out.push(`Simulator deadline passed with ${open} still open. Tell Anthony the new date before he asks.`);
-  else if(open){const per=dd>0?open/Math.max(1,Math.ceil(dd/7)):open;out.push(`${open} simulator technolog${open===1?"y":"ies"} left, ${dd} day${dd===1?"":"s"} to go. That's about ${Math.ceil(per)} a week.`);}
-  else out.push("Simulator checklist is done. Log it as a win and demo it. Presentations are your strength.");
-  if(!calls&&dow>=3)out.push("No verification calls logged this week. Log them as you do them; it's proof of work for your raise.");
-  else if(calls>=3)out.push(`${calls} verification calls this week. That's the top of your usual range.`);
-  const lastWin=p.wins[0];if(!lastWin||plDays(lastWin.d)<-14)out.push("No wins logged in two weeks. Write down one thing you finished, even a small one.");
-  const cm=wkCertMin();if(cm===null)out.push("Cert study keeps getting pushed. Add the 20-minute cert habit so it shows up every day.");
-  else if(cm<60)out.push(`Only ${cm} minutes of cert study in the last 7 days. 20 minutes a day gets you to 140.`);
+  if(!p.tech.length)out.push("No checklist on the simulator yet. List every technology you're adding this month. This is the raise project, so treat it like one.");
+  else if(open&&dd<0)out.push(`Simulator deadline passed with ${open} still open. Own it. Tell Anthony the new date before he asks.`);
+  else if(open){const per=dd>0?open/Math.max(1,Math.ceil(dd/7)):open;out.push(`${open} simulator technolog${open===1?"y":"ies"} left, ${dd} day${dd===1?"":"s"} to go. That's about ${Math.ceil(per)} a week. One rep at a time.`);}
+  else out.push("Simulator's done. That's a win. Log it, then demo it. Presenting is your strength.");
+  if(!calls&&dow>=3)out.push("No verification calls logged this week. Log every one. That's your film for the raise.");
+  else if(calls>=3)out.push(`${calls} verification calls this week. That's the top of your range. Keep stacking.`);
+  const lastWin=p.wins[0];if(!lastWin||plDays(lastWin.d)<-14)out.push("No wins logged in two weeks. Small wins count. Write one down.");
+  const cm=wkCertMin();if(cm===null)out.push("Cert study keeps getting pushed. Add the 20-minute cert habit and show up every day.");
+  else if(cm<60)out.push(`Only ${cm} minutes of cert study in the last 7 days. 20 minutes a day gets you to 140. Consistency wins.`);
   const [pa,pb,pl]=wkPeriod();const otL=w.ot.filter(o=>o.d>=pa&&o.d<=pb);const ot=otL.reduce((s,o)=>s+wkOtAmt(o),0);
   try{const c=moCalc();if(c.m.income&&c.left<0){const gap=-c.left;out.push(`Your budget is ${$m(gap)} a month short of the savings pace (${$m(c.p.save.goal)} by ${plFmt(c.p.save.by)}). That's about ${Math.ceil(gap/100)} after-hours or before-hours calls a month, or ${Math.ceil(gap/250)} long weekend calls.`);}}catch(e){}
-  if(ot)out.push(`${$m(ot)} in OT ${pl} from ${otL.length} call${otL.length===1?"":"s"} (before taxes). Move it to savings on payday.`);
-  const drafts=w.docs.filter(d=>d.st!=="done").length;if(drafts>2)out.push(`${drafts} training docs open at once. Finish one before you start another.`);
+  if(ot)out.push(`${$m(ot)} in OT ${pl} from ${otL.length} call${otL.length===1?"":"s"} (before taxes). Move it to savings on payday. Don't give it back.`);
+  const drafts=w.docs.filter(d=>d.st!=="done").length;if(drafts>2)out.push(`${drafts} training docs open at once. Finish one before you start another. Complete the drive.`);
   return out.slice(0,5);}
 function wkDel(k,id,n){return `<button type="button" class="x" data-wdel="${k}" data-id="${esc(id)}" aria-label="Remove ${esc(n)}">×</button>`;}
 function workHTML(){plSeed();wkSeed();const w=wkState(),p=plState();const st=wkStatus(w);const [a,b]=wkWeek();const [pa,pb,pl]=wkPeriod();
@@ -4530,7 +4579,7 @@ function workHTML(){plSeed();wkSeed();const w=wkState(),p=plState();const st=wkS
   const wd=w.sched.days.includes(ctNow().getDay());const off=wkOffice(w);
   const obtn=wd?`<button type="button" class="wofc${off?" on":""}" data-wk="office">${off?"✓ Office day · 6–2":"In the office today? (6–2)"}</button>`:"";
   const tiles=`<div class="mtiles wtiles">${tile("Right now",st.v,st.s,st.on,obtn)}${tile("Wiring simulator",p.tech.length?`${done}/${p.tech.length}`:"—",`${dd<0?"past due":dd+" days left"} · due ${plFmt(p.due)}`)}${tile("Verification calls",String(calls),"this week · usually 1–3")}${tile("Overtime",$m(ot),`${otL.length} call${otL.length===1?"":"s"} ${pl}`)}</div>`;
-  const talk=`<div class="gcard pltalk"><b>🗣 Straight talk</b><ul>${wkTalk(w,p).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`;
+  const talk=`<div class="gcard pltalk"><b>🏈 Game plan</b><ul>${wkTalk(w,p).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`;
   const sim=`<div class="gcard pl"><div class="k">🔌 Raise project <span>${p.tech.length?`${done} of ${p.tech.length} done`:"No checklist yet"}</span></div><h3>Wiring simulator</h3>
     <p class="sub">New technologies due ${esc(plFmt(p.due))} · <b>${dd<0?"past due":dd===0?"due today":dd+" day"+(dd===1?"":"s")+" left"}</b></p>
     <div class="abbar${dd<0&&done<p.tech.length?" over":""}"><i style="width:${p.tech.length?Math.round(done/p.tech.length*100):0}%"></i></div>
@@ -4617,7 +4666,7 @@ function hbSections(){const home=$("#t-home");if(!home)return;home.querySelector
 /* compact plan: straight talk + four equal cards */
 function pcRow(l,v){return `<li><span>${l}</span><b>${v}</b></li>`;}
 function planHTML(){const p=plState();const W=weekPct();let miss=[];try{const H=hbState();miss=PL_HAB.filter(h=>!H.list.some(x=>x.id===h.id));}catch(e){}
-  const talk=`<div class="gcard pltalk" style="--i:0"><b>🗣 Straight talk</b><ul>${plTalk(p,W).map(t=>`<li>${esc(t)}</li>`).join("")}</ul>${miss.length?`<div class="pltb"><span>Track ${esc(miss.map(h=>h.name.toLowerCase()).join(", "))} as daily habits.</span><button class="btn sm pri" type="button" data-pl="habits">Add ${miss.length} habit${miss.length===1?"":"s"}</button></div>`:""}</div>`;
+  const talk=`<div class="gcard pltalk" style="--i:0"><b>🏈 Game plan</b><ul>${plTalk(p,W).map(t=>`<li>${esc(t)}</li>`).join("")}</ul>${miss.length?`<div class="pltb"><span>Track ${esc(miss.map(h=>h.name.toLowerCase()).join(", "))} as daily habits.</span><button class="btn sm pri" type="button" data-pl="habits">Add ${miss.length} habit${miss.length===1?"":"s"}</button></div>`:""}</div>`;
   /* work */
   const dd=plDays(p.due),done=p.tech.filter(x=>x.done).length;let ot=0,calls=0;try{const w=wkState();const [pa,pb]=wkPeriod();ot=w.ot.filter(o=>o.d>=pa&&o.d<=pb).reduce((s,o)=>s+wkOtAmt(o),0);const [a,b]=wkWeek();calls=w.calls.filter(c=>c.d>=a&&c.d<=b).length;}catch(e){}
   const work=`<div class="gcard pc4" style="--i:1"><div class="k">💼 Work <span>${dd<0?"Past due":dd+" days left"}</span></div>
@@ -4689,7 +4738,7 @@ function lavTopPaint(){if(!$("#ltop"))return;const t=ctNow();$("#ltTab").textCon
   try{const s=abState();$("#ltLoc").textContent=trunc(s.a[46]||(F&&F.local&&F.local.city)||"Chatham, IL",22);}catch(e){}}
 const _lavRT=renderTop;renderTop=function(){_lavRT();try{lavTopPaint();}catch(e){}};
 function lavAttn(btn){const pop=$("#attnPop");if(!pop)return;if(!pop.hidden&&pop.dataset.by===btn.id){pop.hidden=true;btn.setAttribute("aria-expanded","false");return;}const A=attnItems();
-  pop.innerHTML=A.length?A.map(x=>`<a href="#${x[3]}" ${x[4]?`data-gscroll="${x[4]}"`:""} role="menuitem"><i>${x[0]}</i><span><b>${esc(x[1])}</b><small>${esc(x[2])}</small></span></a>`).join(""):`<div class="none">You're all caught up. Nice.</div>`;
+  pop.innerHTML=A.length?A.map(x=>`<a href="#${x[3]}" ${x[4]?`data-gscroll="${x[4]}"`:""} role="menuitem"><i>${x[0]}</i><span><b>${esc(x[1])}</b><small>${esc(x[2])}</small></span></a>`).join(""):`<div class="none">Nothing on the board. Stay ready.</div>`;
   const r=btn.getBoundingClientRect();pop.dataset.by=btn.id||"";pop.style.left=Math.max(16,Math.min(btn.id==="ltBell"?r.right-360:r.left,innerWidth-376))+"px";pop.style.top=(r.bottom+8)+"px";pop.hidden=false;btn.setAttribute("aria-expanded","true");}
 /* ---- Home ---- */
 let lavMode=null;
@@ -4710,7 +4759,7 @@ function lavFeat(){const auto=lavAuto();const mode=lavMode||auto;const t=ctNow()
     body=`<div class="lft">${esc(st.v)}</div><div class="lfs">${esc(st.s)}</div>
       <div class="lfviz"><div class="lfbar"><i style="width:${pct.toFixed(1)}%"></i>${st.on?`<b style="left:${pct.toFixed(1)}%"></b>`:""}</div><div class="lfax"><span>${esc(wkHr(H.start))}</span><span>${H.office?"Office day":"Shift"}</span><span>${esc(wkHr(H.end))}</span></div></div>
       <div class="lftiles">${lavTile("OT since payday",$m(ot),"#4ade80")}${lavTile("Calls this week",String(calls),"#5fd4ff")}${lavTile("Simulator",`${done}<small>/${p.tech.length}</small>`,"#ff7eb3",p.due?`${Math.max(0,plDays(p.due))} days left`:"")}${lavTile("Pay period",String(w.ot.filter(o=>o.d>=pa&&o.d<=pb).length),"#ffd166","OT calls")}</div>
-      ${(()=>{const RI=lavRaiseInfo();return RI&&RI.days<=1?`<div class="lfline lfhot">🎯 ${esc(RI.name)} ${RI.days===0?"today":"tomorrow"}${RI.time?" at "+esc(RI.time):""}. Talking points are on the Work tab.</div>`:"";})()}${nx?`<div class="lfline">${esc(nx)}</div>`:""}<div class="lfbtns"><a class="lfbtn" href="#work">Open Work ↗</a><a class="lfbtn" href="${LAV_SP.work[1]}" target="_blank" rel="noopener">♫ Work playlist</a></div>`;}
+      ${(()=>{const RI=lavRaiseInfo();return RI&&RI.days<=1?`<div class="lfline lfhot">🎯 ${esc(RI.name)} ${RI.days===0?"today":"tomorrow"}${RI.time?" at "+esc(RI.time):""}. Game plan's on the Work tab.</div>`:"";})()}${nx?`<div class="lfline">${esc(nx)}</div>`:""}<div class="lfbtns"><a class="lfbtn" href="#work">Open Work ↗</a><a class="lfbtn" href="${LAV_SP.work[1]}" target="_blank" rel="noopener">♫ Work playlist</a></div>`;}
   else if(mode==="gym"){body=lavGymFeat();}
   else if(mode==="nfl"){let g=null;try{g=nextFavGame();}catch(e){}
     if(!g){try{g=(F.nfl.games||[]).filter(x=>x.away===favTeam||x.home===favTeam).sort((x,y)=>Date.parse(y.time)-Date.parse(x.time))[0];}catch(e){}}
@@ -4734,10 +4783,10 @@ function lavFeat(){const auto=lavAuto();const mode=lavMode||auto;const t=ctNow()
   return `<div class="lfeat" style="--i:2"><div class="lfh"><span class="lfk${live?" live":""}"><i></i>${live?"Live":lavMode?"Pinned":"Right now"}</span><div class="lfp" role="group" aria-label="Feature card">${pills}</div></div>${body}</div>`;}
 function lavDash(){const t=ctNow();const today=ymdL(t);const W=weekPct();const h=t.getHours();
   let n=0;try{n=attnItems().length;}catch(e){}
-  let greet=h<12?"Good morning":h<17?"Good afternoon":"Good evening";greet+=", here's your day";
+  let greet=h<12?"Early start. Let's go win the day":h<17?"Second half. Stay locked in":"Fourth quarter. Finish strong";
   try{const RT=lavRoutine();const hh=h+t.getMinutes()/60;const bed=lavHM(RT.bed),gym=lavHM(RT.gym);const gymDone=(Store.workouts||[]).some(w=>w.date===today);
-    if(hh>=bed-0.75||hh<4)greet=`Wind down. Bed by ${lavHr(RT.bed)} for your ${lavHr(RT.wake)} alarm`;else if(!gymDone&&hh>=gym-2&&hh<gym+1)greet=`Good ${h<17?"afternoon":"evening"}. Gym at ${lavHr(RT.gym)}`;}catch(e){}
-  const wel=`<div class="lwel"><div class="lwl"><div class="lmeta"><button type="button" class="lchip" id="lChip" data-lbell aria-haspopup="true"><i></i>${n?`${n} thing${n===1?"":"s"} need${n===1?"s":""} you`:"All caught up"}</button><span>${esc(greet)}</span></div><h1>Welcome back,<em>Brett</em></h1></div>
+    if(hh>=bed-0.75||hh<4)greet=`Recovery is part of the job. Lights out by ${lavHr(RT.bed)}, up at ${lavHr(RT.wake)}`;else if(!gymDone&&hh>=gym-2&&hh<gym+1)greet=`Workout at ${lavHr(RT.gym)}. Go get your reps`;}catch(e){}
+  const wel=`<div class="lwel"><div class="lwl"><div class="lmeta"><button type="button" class="lchip" id="lChip" data-lbell aria-haspopup="true"><i></i>${n?`${n} play${n===1?"":"s"} to run`:"Clean sheet"}</button><span>${esc(greet)}</span></div><h1>Let's go,<em>Brett</em></h1></div>
     <div class="lwa"><a class="lpill" href="#me-calendar">${ic("clock")}This week</a><a class="lpill dark" href="#workouts">${ic("plus")}Log workout</a></div></div>`;
   /* stats */
   const st=[];
@@ -4811,7 +4860,7 @@ function lavFlow(){const raw=(location.hash||"#home").slice(1);const t=TABS.incl
   sec.classList.remove("lflow");sec.querySelectorAll(".lfx").forEach(x=>{x.classList.remove("lfx");x.style.removeProperty("--k");});void sec.offsetWidth;
   const root=same?(sec.querySelector(".subp.on")||sec):sec;let k=0;const H=innerHeight*1.15;
   root.querySelectorAll(":is(.banner2,.tabhead,.lwel,.hsec,.gcard,.card,.lfeat,.pc4,.mtile,.bn-s,.lsubp)").forEach(el=>{if(k>16||el.closest(".lfx"))return;const r=el.getBoundingClientRect();if(!r.height||r.top>H)return;el.classList.add("lfx");el.style.setProperty("--k",k++);});
-  sec.classList.add(same?"lflow sub":"lflow");lavCount(root);clearTimeout(lavFlowT);lavFlowT=setTimeout(()=>{sec.classList.remove("lflow","sub");},1600);}
+  sec.classList.add("lflow");if(same)sec.classList.add("sub");lavCount(root);clearTimeout(lavFlowT);lavFlowT=setTimeout(()=>{sec.classList.remove("lflow","sub");},1600);}
 /* first-load intro: navy screen that closes into the rail */
 function lavIntro(){if(!isLav()||lavReduce())return;try{if(sessionStorage.getItem("hq_intro"))return;sessionStorage.setItem("hq_intro","1");}catch(e){return;}
   const d=document.createElement("div");d.id="lintro";d.setAttribute("aria-hidden","true");d.innerHTML=`<span>B</span>`;document.body.appendChild(d);
@@ -4844,13 +4893,13 @@ function lavRaisePoints(){const p=plState();const s=abState();let w=null;try{w=w
   out.push(["The ask","Ask for a specific number and a date. If the answer is \"not yet\": \"What exactly do I need to show, and can we set a check-in for a specific date?\""]);
   return out;}
 function lavRaiseCard(){const R=lavRaiseInfo();if(!R)return "";const pts=lavRaisePoints();const when=R.days===0?"Today":R.days===1?"Tomorrow":plFmt(R.d);
-  return `<div class="gcard lraise"><div class="lrh"><span class="k">🎯 ${esc(R.name)}</span><span class="lrw">${esc(when)}${R.time?` · ${esc(R.time)}`:""}</span></div><h3>Your case, in 60 seconds</h3>
+  return `<div class="gcard lraise"><div class="lrh"><span class="k">🎯 ${esc(R.name)}</span><span class="lrw">${esc(when)}${R.time?` · ${esc(R.time)}`:""}</span></div><h3>Game plan: your case in 60 seconds</h3>
     <ol>${pts.map(([k,v])=>`<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join("")}</ol>
-    <div class="lra"><button type="button" class="btn sm pri" data-lraise="copy">Copy talking points</button><span class="small muted">Bring 1 example per point. Let them talk after the ask.</span></div></div>`;}
+    <div class="lra"><button type="button" class="btn sm pri" data-lraise="copy">Copy talking points</button><span class="small muted">Prepare like it's a playoff game: one example per point. Make the ask, then stop talking.</span></div></div>`;}
 const _lavWH=workHTML;workHTML=function(){const h=_lavWH();let r="";try{r=lavRaiseCard();}catch(e){console.error(e)}return r?h.replace('<div class="work">','<div class="work">'+r):h;};
 /* gifts: birthdays & anniversaries two weeks out */
-const _lavAI=attnItems;attnItems=function(){const out=_lavAI();try{Store.me("countdowns",[]).filter(c=>c.gift).forEach(c=>{const n=cdNext(c);if(n.days>7&&n.days<=14)out.push(["🎁",c.title.replace(/\s*[🎂❤️💍🎉]+\s*$/u,""),`${n.days} days away · time to plan a gift`,"me-countdowns"]);});}catch(e){}
-  try{const R=lavRaiseInfo();if(R&&R.days<=1)out.unshift(["🎯",`${R.name} ${R.days===0?"today":"tomorrow"}${R.time?" at "+R.time:""}`,"Your talking points are on the Work tab","work"]);}catch(e){}return out;};
+const _lavAI=attnItems;attnItems=function(){const out=_lavAI();try{Store.me("countdowns",[]).filter(c=>c.gift).forEach(c=>{const n=cdNext(c);if(n.days>7&&n.days<=14)out.push(["🎁",c.title.replace(/\s*[🎂❤️💍🎉💕]+\s*$/u,""),`${n.days} days away${cdMile(c,n.d)?" · "+cdMile(c,n.d):""} · get the gift handled early`,"me-countdowns"]);});}catch(e){}
+  try{const R=lavRaiseInfo();if(R&&R.days<=1)out.unshift(["🎯",`${R.name} ${R.days===0?"today":"tomorrow"}${R.time?" at "+R.time:""}`,"Game plan's on the Work tab","work"]);}catch(e){}return out;};
 /* debt payoff estimate */
 function lavPayoff(d){const bal=+d.bal||0,pay=+d.pay||0;if(!bal||!pay)return "";const r=(+d.apr||0)/1200;if(r&&r*bal>=pay)return " · payment doesn't cover the interest";
   const mo=P=>r?-Math.log(1-r*bal/P)/Math.log(1+r):bal/P;const n=Math.ceil(mo(pay));const t=ctNow();const end=new Date(t.getFullYear(),t.getMonth()+n,1);
@@ -4874,14 +4923,125 @@ function lavGymFeat(){const t=ctNow();const today=ymdL(t);const R=lavRoutine();c
   const done=ws.some(w=>w.date===today);const last=ws[0];const mo=today.slice(0,7);const thisM=new Set(ws.filter(w=>w.date.startsWith(mo)).map(w=>w.date)).size;
   const [mon]=weekBounds(0);const dots=[...Array(7).keys()].map(i=>{const d=new Date(mon);d.setDate(mon.getDate()+i);const k=ymdL(d);return `<i class="${ws.some(w=>w.date===k)?"y":""}${k===today?" t":""}" title="${"MTWTFSS"[i]}"></i>`;}).join("");
   const ld=last?Math.round((new Date(today+"T12:00:00")-new Date(last.date+"T12:00:00"))/864e5):null;
-  return `<div class="lft">${done?"Workout logged ✓":`Workout at ${lavHr(R.gym)}`}</div><div class="lfs">${done?"Nice. Eat, then wind down by "+lavHr(R.bed):`Gym days this week: ${W.gym} of ${GYM_GOAL}`}</div>
+  return `<div class="lft">${done?"Workout's in ✓":`Workout at ${lavHr(R.gym)}. Get your reps.`}</div><div class="lfs">${done?"That's the work. Refuel, recover, lights out by "+lavHr(R.bed):`Gym days this week: ${W.gym} of ${GYM_GOAL}`}</div>
     <div class="lfviz"><div class="lfdots">${dots}</div><div class="lfax"><span>Mon</span><span>This week</span><span>Sun</span></div></div>
     <div class="lftiles">${lavTile("This week",`${W.gym}<small>/${GYM_GOAL}</small>`,"#4ade80")}${lavTile("This month",String(thisM),"#5fd4ff","gym days")}${lavTile("Last session",ld===null?"—":ld===0?"Today":ld+"d",ld!==null&&ld>3?"#ff7eb3":"#ffd166",last?trunc(last.name||"Workout",18):"")}${lavTile("Bed by",lavHr(R.bed),"#c4b5fd",`alarm ${lavHr(R.wake)}`)}</div>
     <div class="lfbtns"><a class="lfbtn" href="${LAV_IO}" target="_blank" rel="noopener">Iron &amp; Ounces ↗</a><a class="lfbtn" href="${LAV_SP.lift[1]}" target="_blank" rel="noopener">♫ Lift playlist</a></div>`;}
 function lavWire3(){document.addEventListener("click",e=>{const b=e.target.closest("[data-lraise]");if(!b)return;const R=lavRaiseInfo();const txt=`${R?R.name:"Raise review"}: talking points\n`+lavRaisePoints().map(([k,v])=>`- ${k}: ${v}`).join("\n");
-  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast(R&&R.days===1?"Copied. Good luck tomorrow.":"Copied."),()=>{const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Copied.");}catch(x){}ta.remove();});});}
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast(R&&R.days===1?"Copied. Go get it.":"Copied."),()=>{const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Copied.");}catch(x){}ta.remove();});});}
 function lavWedLine(p){const I=Object.assign({},p.wedInfo||{});if(!I.guests&&!I.budget)return "";const com=(p.wed||[]).reduce((a,x)=>a+(+x.amt||0),0);
-  return `<ul class="pcrows"><li><span>Guests</span><b>${I.guests||"—"}</b></li><li><span>Budget</span><b>${I.budget?$m(I.budget):"—"}${I.budget&&I.guests?` · ${$m(I.budget/I.guests)}/guest`:""}</b></li>${com?`<li><span>Committed</span><b>${$m(com)}${I.budget?` · ${$m(Math.max(0,I.budget-com))} left`:""}</b></li>`:""}</ul>`;}
+  return `<ul class="pcrows"><li><span>Guests</span><b>${I.guests||"—"}</b></li><li><span>Budget</span><b>${I.budget?$m(I.budget):"—"}${I.budget&&I.guests?` · ${$m(I.budget/I.guests)}/guest`:""}</b></li>${com?`<li><span>Committed</span><b>${$m(com)}${I.budget?` · ${$m(Math.max(0,I.budget-com))} left`:""}</b></li>`:""}<li><span>Funding</span><b>Separate from your savings goal</b></li></ul><a class="small" href="#me-wedding">Open the wedding planner →</a>`;}
+
+
+/* ---- Dec 4: wedding planner, Security+ tracker, Chiefs trip ---- */
+const L4_MS=[["std","Save-the-dates sent","2026-11-30"],["ven","Venue booked","2026-12-15"],["pho","Photographer booked","2026-12-31"],["cat","Caterer booked","2026-12-31"],["dj","DJ or band booked","2027-01-15"],["off","Officiant booked","2027-01-15"],["att","Dress & suits ordered (they take months)","2027-01-15"],["flo","Florist & cake booked","2027-01-31"],["hmf","🇨🇭 Switzerland flights booked","2027-01-31"],["pas","🇨🇭 Passports good for 3+ months after the trip","2027-01-31"],["hm","Hair & makeup booked","2027-02-15"],["hmh","🇨🇭 Switzerland hotels & train pass","2027-02-28"],["rng","Rings ordered","2027-02-28"],["inv","Invitations mailed (8 weeks out)","2027-03-13"],["rsv","RSVP deadline","2027-04-10"],["hc","Final headcount to the caterer","2027-04-17"],["lic","Marriage license (Illinois licenses last 60 days)","2027-04-23"],["sea","Seating chart done","2027-04-24"],["fin","Final vendor payments","2027-04-24"],["reh","Rehearsal & rehearsal dinner","2027-05-07"]];
+const L4_VT=["Venue","Photographer","Videographer","Caterer","DJ / band","Florist","Officiant","Cake","Hair & makeup","Attire","Rings","Rentals","Honeymoon","Other"];
+const L4_DOM=[["Security concepts",12],["Threats, vulnerabilities & mitigations",22],["Security architecture",18],["Security operations",28],["Program management & oversight",20]];
+const L4_LV=["Not started","Learning","Solid","Exam-ready"];
+function l4Wed(){const p=plState();const w=p.wedPlan||(p.wedPlan={});if(!w.done||typeof w.done!=="object")w.done={std:true};if(!Array.isArray(w.vendors))w.vendors=[];w.yes=+w.yes||0;w.no=+w.no||0;return w;}
+function l4Sec(){const s=Store.me("secplus",{});if(!s.ver)s.ver="701";if(!Array.isArray(s.dom))s.dom=[0,0,0,0,0];if(!Array.isArray(s.tests))s.tests=[];s.messer=+s.messer||0;s.ch=+s.ch||0;s.chT=+s.chT||0;return s;}
+function l4Trip(){const p=plState();return p.trip||(p.trip={bought:false});}
+function l4Next(){const w=l4Wed();return L4_MS.filter(m=>!w.done[m[0]]).map(m=>({id:m[0],t:m[1],d:m[2],days:plDays(m[2])}));}
+function l4WedHTML(){const p=plState(),w=l4Wed(),I=Object.assign({guests:150,budget:20000},p.wedInfo||{});let wc=null;try{wc=myCountdowns().find(c=>/wedding/i.test(c.title));}catch(e){}
+  const todo=(p.wed||[]).filter(x=>x.amt);const wv=w.vendors.filter(v=>v.type!=="Honeymoon"),hv=w.vendors.filter(v=>v.type==="Honeymoon");const booked=wv.reduce((a,v)=>a+(+v.total||0),0)+todo.reduce((a,x)=>a+(+x.amt||0),0);
+  const paid=wv.reduce((a,v)=>a+(+v.paid||0),0)+todo.filter(x=>x.done).reduce((a,x)=>a+(+x.amt||0),0);
+  const pend=Math.max(0,I.guests-w.yes-w.no);const nx=l4Next();const done=L4_MS.length-nx.length;
+  const tile=(k,v,s)=>`<div class="l4t"><span>${k}</span><b>${v}</b>${s?`<small>${s}</small>`:""}</div>`;
+  const ms=L4_MS.map(m=>{const ok=!!w.done[m[0]],d=plDays(m[2]);return `<label class="plc l4m${ok?" on":""}${!ok&&d<0?" late":!ok&&d<=14?" soon":""}"><input type="checkbox" data-l4ms="${m[0]}" ${ok?"checked":""}><span>${esc(m[1])}<small>${ok?"Done":d<0?`${-d} day${d===-1?"":"s"} late · ${plFmt(m[2])}`:`by ${plFmt(m[2])}`}</small></span></label>`;}).join("");
+  const vrow=v=>{const bal=Math.max(0,(+v.total||0)-(+v.paid||0));return `<div class="l4v"><div><b>${esc(v.type)}</b>${v.name?` · ${esc(v.name)}`:""}<small>${$m(+v.total||0)} total · ${$m(+v.paid||0)} paid${bal?` · <em>${$m(bal)} left</em>`:" · paid in full ✓"}</small></div>
+    <form class="l4pay" data-l4f="pay" data-id="${esc(v.id)}"><input type="number" inputmode="decimal" min="0" step="0.01" placeholder="Payment $" aria-label="Log a payment to ${esc(v.type)}"><button class="btn sm">Log</button></form><button type="button" class="x" data-l4="vdel" data-id="${esc(v.id)}" aria-label="Remove ${esc(v.type)}">×</button></div>`;};
+  return `<div class="l4">
+  <div class="gcard l4hero"><div class="k">💍 Brett & Kennedy <span>together since Dec 2018</span></div><h3>${wc?`${Math.max(0,wc.days)} days to go`:"Wedding planner"}</h3><p class="sub">Sat, May 8, 2027 · Wedding money is separate from your savings goal · Switzerland honeymoon 🇨🇭 has its own budget</p>${nx[0]?`<p class="l4np">Next play: <b>${esc(nx[0].t.replace(/^🇨🇭 /,""))}</b>${nx[0].days<0?". It's late, so handle it today.":` by ${plFmt(nx[0].d)}.`}</p>`:`<p class="l4np">Every box checked. Now go enjoy it.</p>`}
+    <div class="l4ts">${tile("Budget",$m(I.budget),`${$m(I.budget/I.guests)}/guest`)}${tile("Booked",$m(booked),`${$m(Math.max(0,I.budget-booked))} left to book`)}${tile("Paid",$m(paid),booked?`${$m(Math.max(0,booked-paid))} still owed`:"")}${tile("Checklist",`${done}/${L4_MS.length}`,nx[0]?`Next: ${esc(nx[0].t.replace(/^🇨🇭 /,""))}`:"All done")}</div></div>
+  <div class="cols"><div class="gcard"><div class="k">🗓 Checklist <span>${nx.filter(m=>m.days<0).length?`${nx.filter(m=>m.days<0).length} late`:"On track"}</span></div><div class="pll">${ms}</div></div>
+  <div class="grid"><div class="gcard"><div class="k">🤝 Vendors <span>${wv.length} booked</span></div>
+    <div class="l4vs">${w.vendors.map(vrow).join("")||`<p class="empty">No vendors yet. Add each one as you book it, with the total and what you've paid.</p>`}</div>${hv.length?`<p class="hint">🇨🇭 Honeymoon: ${$m(hv.reduce((a,v)=>a+(+v.total||0),0))} booked, ${$m(hv.reduce((a,v)=>a+(+v.paid||0),0))} paid. Not counted in the wedding budget.</p>`:""}
+    <form class="l4add" data-l4f="vend"><select aria-label="Vendor type">${L4_VT.map(t=>`<option>${t}</option>`).join("")}</select><input name="n" placeholder="Name (optional)" maxlength="60" aria-label="Vendor name"><input name="t" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Total $" aria-label="Total cost"><input name="p" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Paid $" aria-label="Paid so far"><button class="btn sm pri">Add</button></form></div>
+  <div class="gcard"><div class="k">✉️ Guests <span>${I.guests} invited</span></div>
+    <div class="l4rs"><div><span>Coming</span><div class="ctl"><button class="btn sm" type="button" data-l4="yes-">−</button><b>${w.yes}</b><button class="btn sm" type="button" data-l4="yes+">+</button></div></div><div><span>Can't come</span><div class="ctl"><button class="btn sm" type="button" data-l4="no-">−</button><b>${w.no}</b><button class="btn sm" type="button" data-l4="no+">+</button></div></div><div><span>Waiting</span><b>${pend}</b></div></div>
+    <p class="hint">Save-the-dates are out ✓ · Invitations go out around Mar 13 · RSVPs due Apr 10</p></div></div></div></div>`;}
+function l4SecHTML(){const s=l4Sec();const ex=s.date?plDays(s.date):null;const ready=Math.round(L4_DOM.reduce((a,d,i)=>a+d[1]*(s.dom[i]||0)/3,0));
+  const last=s.tests.slice(-5);const best=s.tests.reduce((a,t)=>Math.max(a,t.s),0);const two=s.tests.length>=2&&s.tests.slice(-2).every(t=>t.s>=85);
+  let hab="";try{const H=hbState();const h=H.list.find(x=>x.id==="cert");if(h){let m=0;const [mon]=weekBounds(0);for(let d=new Date(mon);d<=ctNow();d.setDate(d.getDate()+1))m+=(H.log[ymdL(d)]||{}).cert||0;hab=`${m} min this week · ${hbStreak(h,H)}-day streak`;}}catch(e){}
+  const ret=s.ver==="701"?(plDays("2027-06-11")>0?`SY0-701 retires Jun 11, 2027, so test before then.`:"SY0-701 has retired. Switch to SY0-801."):"SY0-801 launched Nov 17, 2026. Make sure your book and courses are the 801 versions.";
+  const doms=s.ver==="701"?L4_DOM.map((d,i)=>`<button type="button" class="l4d lv${s.dom[i]||0}" data-l4dom="${i}"><span>${esc(d[0])}<small>${d[1]}% of the exam</small></span><em>${L4_LV[s.dom[i]||0]}</em></button>`).join(""):`<p class="hint">The SY0-801 objectives are different. Download them from CompTIA's Security+ page and track them here once you pick a date.</p>`;
+  return `<div class="l4">
+  <div class="gcard l4hero"><div class="k">🛡 CompTIA Security+</div><h3>${ex===null?"Set the date. Then go to work.":ex<0?"Exam done":ex===0?"Exam day. You prepared for this.":`${ex} days to the exam`}</h3><p class="sub">${esc(ret)}</p>
+    <div class="l4ts"><div class="l4t"><span>Readiness</span><b>${s.ver==="701"?ready+"%":"—"}</b><small>from your topic ratings</small></div><div class="l4t"><span>Best practice test</span><b>${best?best+"%":"—"}</b><small>${two?"Ready to book ✓":"aim for 85%+ twice in a row"}</small></div><div class="l4t"><span>Messer course</span><b>${s.messer}%</b><small>watched</small></div><div class="l4t"><span>Study habit</span><b>${hab?"✓":"—"}</b><small>${hab||`<a href="#me-habits">add Cert study</a>`}</small></div></div>
+    <form class="l4add" data-l4f="exam"><label class="small muted">Exam</label><select aria-label="Exam version"><option value="701"${s.ver==="701"?" selected":""}>SY0-701</option><option value="801"${s.ver==="801"?" selected":""}>SY0-801</option></select><input type="date" value="${esc(s.date||"")}" aria-label="Exam date"><button class="btn sm pri">Save</button></form></div>
+  <div class="cols"><div class="gcard"><div class="k">📚 Topics <span>tap to rate yourself</span></div><div class="l4ds">${doms}</div></div>
+  <div class="grid"><div class="gcard"><div class="k">🎯 Jason Dion practice tests <span>${s.tests.length} taken</span></div>
+    <div class="l4sc">${last.map(t=>`<div class="${t.s>=85?"ok":""}"><b>${t.s}%</b><small>${plFmt(t.d)}</small></div>`).join("")||`<p class="empty">Log each practice test score here.</p>`}</div>
+    <form class="l4add" data-l4f="test"><input type="number" min="0" max="100" step="1" placeholder="Score %" aria-label="Practice test score"><button class="btn sm pri">Log score</button>${s.tests.length?`<button type="button" class="btn sm" data-l4="tundo">Undo last</button>`:""}</form></div>
+  <div class="gcard"><div class="k">🎥 Professor Messer & 📖 book</div>
+    <form class="l4add" data-l4f="messer"><label class="small muted">Course watched</label><input type="range" min="0" max="100" step="5" value="${s.messer}" aria-label="Professor Messer course percent watched"><b class="l4rv">${s.messer}%</b></form>
+    <form class="l4add" data-l4f="book"><label class="small muted">Book chapter</label><input type="number" min="0" step="1" value="${s.ch||""}" placeholder="0" aria-label="Chapter you're on"><span class="small muted">of</span><input type="number" min="0" step="1" value="${s.chT||""}" placeholder="total" aria-label="Total chapters"><button class="btn sm">Save</button></form>
+    ${s.chT?`<div class="abbar"><i style="width:${Math.min(100,Math.round(s.ch/s.chT*100))}%"></i></div>`:""}</div></div></div></div>`;}
+function l4TripHTML(){const T=l4Trip();const d=plDays("2026-12-21");if(d<0)return "";
+  const links=[["Ticketmaster","https://www.ticketmaster.com/search?q=patriots%20chiefs"],["SeatGeek","https://seatgeek.com/search?search=patriots%20chiefs"],["StubHub","https://www.stubhub.com/find/s/?q=patriots%20chiefs"],["Chiefs.com","https://www.chiefs.com/tickets/"]];
+  return `<div class="gcard l4trip"><div class="k">🎟 Road trip <span>${d===0?"Tonight":d===1?"Tomorrow":d+" days"}</span></div><h3>Patriots @ Chiefs · Monday Night Football</h3>
+    <p class="sub">Mon, Dec 21 · 7:15 PM CT · Arrowhead Stadium, Kansas City · ESPN</p>
+    <ul class="l4tl"><li>🚗 Road game. About 5 hours each way from Chatham. Leave the stadium around 10:30 PM and you're home around 3:30 AM.</li><li>💼 You're on the clock Tuesday at 8 AM. Request the day off or book a hotel in KC now. Plan ahead and you never get caught short.</li><li>🥶 December night game, outdoors. Dress for it.</li><li>💵 Budget's already about $270 a month short. Set your ticket limit before you shop, and stick to it.</li></ul>
+    ${T.bought?`<p class="l4ok">✓ Tickets bought${T.note?` · ${esc(T.note)}`:""}</p><button type="button" class="btn sm" data-l4="tripundo">Not bought yet</button>`:`<div class="lsp l4tk">${links.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]} ↗</a>`).join("")}</div><form class="l4add" data-l4f="trip"><input placeholder="Section / price (optional)" maxlength="60" aria-label="Ticket details"><button class="btn sm pri">I bought tickets</button></form>`}</div>`;}
+function l4Render(){const put=(sel,f)=>{const el=$(sel);if(!el)return;const a=document.activeElement;if(a&&el.contains(a)&&/INPUT|SELECT/.test(a.tagName)&&!/checkbox|range/.test(a.type))return;try{const h=f();if(el._h!==h){el._h=h;el.innerHTML=h;}}catch(e){console.error(e)}};
+  put("#l4Wed",l4WedHTML);put("#l4Sec",l4SecHTML);put("#l4Trip",l4TripHTML);}
+function l4Save(msg){Store.saveMe();l4Render();try{renderPlan(true);}catch(e){}try{renderTop();}catch(e){}if(msg)toast(msg);}
+const _l4AI=attnItems;attnItems=function(){const out=_l4AI();
+  try{const n=l4Next().filter(m=>m.days<=7)[0];if(n)out.push(["💍",n.t.replace(/^🇨🇭 /,""),n.days<0?`${-n.days} day${n.days===-1?"":"s"} late`:n.days===0?"Due today":`Due ${plFmt(n.d)}`,"me-wedding"]);}catch(e){}
+  try{const T=l4Trip(),d=plDays("2026-12-21");if(!T.bought&&d>=0)out.push(["🎟","Patriots @ Chiefs tickets",`Mon Dec 21 · ${d} day${d===1?"":"s"} away`,"nfl-overview"]);}catch(e){}return out;};
+function lavWire4(){l4Render();window.addEventListener("hashchange",()=>setTimeout(l4Render,30));setInterval(l4Render,60000);
+  document.addEventListener("change",e=>{const c=e.target.closest("[data-l4ms]");if(c){const w=l4Wed();w.done[c.dataset.l4ms]=c.checked;l4Save(c.checked?"Checked off ✓":"");return;}
+    const r=e.target.closest('[data-l4f="messer"] input');if(r){l4Sec().messer=+r.value;r.blur();l4Save("Saved");}});
+  document.addEventListener("input",e=>{const r=e.target.closest('[data-l4f="messer"] input');if(r){const b=r.parentNode.querySelector(".l4rv");if(b)b.textContent=r.value+"%";}});
+  document.addEventListener("click",e=>{const b=e.target.closest("[data-l4],[data-l4dom]");if(!b)return;e.preventDefault();
+    if(b.dataset.l4dom!=null){const s=l4Sec(),i=+b.dataset.l4dom;s.dom[i]=((s.dom[i]||0)+1)%4;return l4Save();}
+    const a=b.dataset.l4,w=l4Wed();
+    if(a==="yes+")w.yes++;else if(a==="yes-")w.yes=Math.max(0,w.yes-1);else if(a==="no+")w.no++;else if(a==="no-")w.no=Math.max(0,w.no-1);
+    else if(a==="vdel"){const i=w.vendors.findIndex(v=>v.id===b.dataset.id);if(i<0)return;Promise.resolve(typeof confirmBox==="function"?confirmBox(`Remove ${w.vendors[i].type}?`):true).then(ok=>{if(ok){w.vendors.splice(i,1);l4Save("Removed");}});return;}
+    else if(a==="tundo"){l4Sec().tests.pop();}
+    else if(a==="tripundo"){l4Trip().bought=false;}
+    l4Save();});
+  document.addEventListener("submit",e=>{const f=e.target.closest("[data-l4f]");if(!f)return;e.preventDefault();const k=f.dataset.l4f;const ins=f.querySelectorAll("input");
+    if(k==="vend"){const t=+ins[1].value||0;if(!t){toast("Add the total cost");return;}l4Wed().vendors.push({id:plId(),type:f.querySelector("select").value,name:ins[0].value.trim(),total:t,paid:+ins[2].value||0});document.activeElement.blur();l4Save("Vendor added");}
+    else if(k==="pay"){const v=l4Wed().vendors.find(x=>x.id===f.dataset.id),n=+ins[0].value||0;if(!v||!n)return;v.paid=Math.round(((+v.paid||0)+n)*100)/100;document.activeElement.blur();l4Save(`Logged ${$m(n)}`);}
+    else if(k==="exam"){const s=l4Sec();s.ver=f.querySelector("select").value;s.date=ins[0].value||"";document.activeElement.blur();
+      try{const L=Store.me("countdowns",[]);const i=L.findIndex(c=>c.sec);if(s.date){if(i>=0)L[i].date=s.date;else L.push({id:plId(),title:"Security+ exam 🛡",date:s.date,yearly:false,sec:true});}else if(i>=0)L.splice(i,1);renderCountdowns();}catch(x){}
+      l4Save(s.date?"Exam date saved":"Saved");}
+    else if(k==="test"){const n=Math.round(+ins[0].value);if(!(n>=0&&n<=100)||ins[0].value==="")return;l4Sec().tests.push({s:n,d:ymdL(ctNow())});document.activeElement.blur();l4Save(n>=85?"85%+. That's how you prepare.":"Logged");}
+    else if(k==="book"){const s=l4Sec();s.ch=+ins[0].value||0;s.chT=+ins[1].value||0;document.activeElement.blur();l4Save("Saved");}
+    else if(k==="trip"){const T=l4Trip();T.bought=true;T.note=ins[0].value.trim();document.activeElement.blur();
+      try{const L=Store.me("countdowns",[]);if(!L.some(c=>/chiefs/i.test(c.title||"")))L.push({id:plId(),title:"Patriots @ Chiefs 🏈",date:"2026-12-21",yearly:false});renderCountdowns();}catch(x){}
+      l4Save("Tickets locked in 🏈");}});}
+
+
+/* ---- QB voice (Dec 4) ---- */
+function lavQBTalk(p,W){const out=[];
+  p.wed.filter(x=>x.due&&!x.done&&plDays(x.due)<=7).forEach(x=>{const d=plDays(x.due);const nm=x.t+(x.amt?` ($${plMoney(x.amt)})`:"");
+    out.push(d<0?`${nm} is overdue. No excuses. Handle it today.`:`${nm} is due ${d===0?"today":d===1?"tomorrow":new Date(x.due+"T12:00:00").toLocaleDateString("en-US",{weekday:"long"})}. Have the wedding money ready.`);});
+  const left=7-W.days,need=GYM_GOAL-W.gym;
+  if(need<=0)out.push(`Gym goal hit: ${W.gym} days this week. That's how you stack wins. 💪`);
+  else if(need>left+1)out.push(`The ${GYM_GOAL}-day goal is gone this week. Doesn't matter. Next play: ${left+1>0?"get one more in anyway":"reset Monday"}.`);
+  else if(need===left+1)out.push(`You need the gym every day left this week to hit ${GYM_GOAL}. Today counts. No days off.`);
+  else out.push(`${need} more gym day${need===1?"":"s"} to hit ${GYM_GOAL} this week. Stay on schedule.`);
+  const dd=plDays(p.due),open=p.tech.filter(x=>!x.done).length;
+  if(!p.tech.length)out.push("No checklist on the simulator yet. You can't execute what you haven't planned.");
+  else if(open&&dd<0)out.push(`Simulator deadline passed with ${open} still open. Own it and close it out.`);
+  else if(open)out.push(`${open} simulator technolog${open===1?"y":"ies"} left, ${dd} day${dd===1?"":"s"} to go. One rep at a time.`);
+  else out.push("Simulator's done. That's a win. Put it in the raise file.");
+  const sv=p.save;if(!sv.goal)out.push("No savings goal yet. Pick a number and go after it.");
+  else{const tot=Math.max(1,plDays(sv.by)-plDays(sv.start)),el=Math.min(tot,Math.max(0,-plDays(sv.start)));const pace=sv.goal*el/tot;const need2=Math.max(0,sv.goal-sv.have)/Math.max(1,plDays(sv.by)/30.44);
+    if(sv.have>=sv.goal)out.push("Savings goal reached. Raise the bar.");
+    else if(!sv.have)out.push(`Nothing saved yet. It's about $${plMoney(Math.round(need2))} a month to hit $${plMoney(sv.goal)} by ${plFmt(sv.by)}. Start the drive.`);
+    else if(sv.have+1<pace)out.push(`Savings is $${plMoney(Math.round(pace-sv.have))} behind pace. It's about $${plMoney(Math.round(need2))} a month from here. Time to make up ground.`);
+    else{let gap=0;try{const c=moCalc();if(c.m.income&&c.left<0)gap=-c.left;}catch(e){}
+      out.push(gap?`Savings needs about $${plMoney(Math.round(need2))} a month and the budget's $${plMoney(Math.round(gap))} short. OT calls or cuts. Pick one and execute.`:`Savings is on pace. Keep putting away $${plMoney(Math.round(need2))} a month. Stay consistent.`);}}
+  return out.slice(0,4);}
+plTalk=lavQBTalk;
+
+
+/* ---- ages & years together ---- */
+function cdMile(c,d){if(c&&Array.isArray(c.ages)){const y=(d||cdNext(c).d).getFullYear();return c.ages.map(([w,b])=>{const n=y-b;return `${w} turns ${n}${n%5===0?" 🎉":""}`;}).join(" · ");}if(!c||!c.since)return "";const n=(d||cdNext(c).d).getFullYear()-c.since;if(n<=0)return "";return ((c.kind==="anniv"||/anniversary/i.test(c.title||""))?`${n} year${n===1?"":"s"}`:`turns ${n}`)+(n%5===0?" 🎉":"");}
+const _cdMC=myCountdowns;myCountdowns=function(){return _cdMC().map(c=>{const m=cdMile(c,c.d);return m?{...c,title:`${c.title} · ${m}`}:c;});};
 
 /* =====================================================
    BOOT
@@ -4908,6 +5068,7 @@ function boot(){
   try{initDesign3();}catch(e){console.error(e)}
   try{initGlass();}catch(e){console.error(e)}
   try{lavWire();}catch(e){console.error(e)}
+  try{lavWire4();}catch(e){console.error(e)}
   try{initFeat4();}catch(e){console.error(e)}
   try{initPhone();renderMyDay();renderWatch();renderTrophies();Store.onChange(()=>{try{renderTrophies();}catch(e){}});window.addEventListener("hashchange",()=>{try{refreshBanners();}catch(e){}if((location.hash||"#home").startsWith("#home"))try{renderTrophies();}catch(e){}});}catch(e){console.error(e)}
   ["nfl","sw","vg","wwe"].forEach(k=>{renderBest(k);startQuiz(k);});
@@ -4924,4 +5085,5 @@ boot();
 </script>
 </body>
 </html>
+</body></html>
 </body></html>
