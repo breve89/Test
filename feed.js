@@ -6065,20 +6065,29 @@ window.FEED={
    "link": "https://www.iheart.com/podcast/1119-the-gronk-jules-show-226235432/",
    "episodes": [
     {
-     "title": "Greg Olsen Talks NFL Trade Deadline Winners & Losers",
-     "date": "2026-11-12",
-     "url": "https://www.iheart.com/podcast/1119-the-gronk-jules-show-226235432/"
+     "title": "Khalil Shakir & Julian Edelman Talk Route Running and Bills Historic Start",
+     "date": "2026-12-03",
+     "url": "https://open.spotify.com/episode/30qUCdd1cRm8bdkrQ0KOSD"
     },
     {
-     "title": "The Tom Brady Episode",
-     "date": "2026-11-09",
-     "note": "Brady relives the 28-3 comeback 10 years later.",
-     "url": "https://www.foxsports.com/stories/nfl/tom-brady-revisits-2016-suspension-28-3-super-bowl-comeback-gronk-jules"
+     "title": "Gronk and Jules React to NFL Week 12",
+     "date": "2026-11-30",
+     "url": "https://open.spotify.com/episode/6LRpRu623HUFXv2O96Fuyp"
     },
     {
-     "title": "Drake Maye and Julian Edelman Talk Patriots Getting Hot at the Right Time",
-     "date": "2026-11-05",
-     "url": "https://www.iheart.com/podcast/1119-the-gronk-jules-show-226235432/"
+     "title": "Terrell Owens Shares Stories About Iconic Touchdown Celebrations and Jerry Rice with Julian Edelman",
+     "date": "2026-11-25",
+     "url": "https://open.spotify.com/episode/1J2ZMC6LJV1Ou3VLb745Ad"
+    },
+    {
+     "title": "Gronk and Julian Edelman React to NFL Week 11",
+     "date": "2026-11-24",
+     "url": "https://open.spotify.com/episode/0jg0W5y3w20150bI7pnLW3"
+    },
+    {
+     "title": "Denzel Ward Talks Wild Browns Comeback and Impressive Start to the Season",
+     "date": "2026-11-19",
+     "url": "https://open.spotify.com/episode/3v4HA7SdamIR9fBEEpS3Rj"
     }
    ]
   },
@@ -6623,6 +6632,17 @@ window.FEED={
      ]
     ]
    }
+  }
+ },
+ "watching": {
+  "dexter": {
+   "title": "Dexter: Resurrection",
+   "next": {
+    "date": "2026-12-04",
+    "title": "Season 2, Episode 6"
+   },
+   "note": "Season 2 · new episodes Fridays on Paramount+ · finale Jan 1",
+   "url": "https://www.paramountplus.com/"
   }
  }
 };

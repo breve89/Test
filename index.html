@@ -1498,6 +1498,31 @@ html.lav .sb-a.on{background:transparent;box-shadow:none;color:#1c2559;transitio
 #lintro.go span{opacity:0;transform:scale(.6)}
 html.lav.lav .banner2{--text:#141a33;--muted:#5b6286;--dim:#8a90ad;--panel:rgba(255,255,255,.7);--panel2:rgba(245,246,255,.88);--line:rgba(255,255,255,.92);color:var(--text)}
 @media (max-width:640px){html.lav .banner2 .bn-stats{width:100%;flex-wrap:nowrap}html.lav .bn-s{flex:1 1 0;min-width:0;padding:9px 11px;border-radius:14px}html.lav .bn-s b{font-size:14.5px;overflow:hidden;text-overflow:ellipsis}}
+
+/* ---- personal layer ---- */
+.lraise{padding:22px;margin-bottom:16px;display:grid;gap:12px;border-left:4px solid var(--accent,#4b5bdc)}
+.lraise .lrh{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.lraise .k{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.lraise .lrw{font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--accent);color:#fff}
+.lraise h3{margin:0;font:700 20px/1.2 Inter,system-ui,sans-serif;text-transform:none;letter-spacing:-.01em}
+.lraise ol{margin:0;padding:0;list-style:none;counter-reset:lr;display:grid;gap:2px}
+.lraise li{counter-increment:lr;display:grid;grid-template-columns:28px 150px minmax(0,1fr);gap:10px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.lraise li:first-child{border-top:0}
+.lraise li::before{content:counter(lr);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:700 11.5px/1 Inter,sans-serif;background:rgba(75,91,220,.12);color:var(--accent)}
+.lraise li b{font-weight:700}.lraise li span{color:var(--muted)}
+@media (max-width:640px){.lraise li{grid-template-columns:28px minmax(0,1fr)}.lraise li span{grid-column:2}}
+.lraise .lra{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.lfline.lfhot{color:#ffd166;font-weight:600}
+.lfbtns{display:flex;gap:8px;margin-top:14px}.lfbtns .lfbtn{flex:1;margin-top:0}
+.lfdots{display:flex;gap:6px}.lfdots i{flex:1;height:26px;border-radius:8px;background:rgba(255,255,255,.1)}.lfdots i.y{background:linear-gradient(180deg,#6ee7a8,#22c55e)}.lfdots i.t{outline:2px solid #8b9bff;outline-offset:1px}
+.lnps{display:grid;gap:2px}
+.lnp{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;padding:8px;border-radius:12px;text-decoration:none;color:var(--text)}
+a.lnp:hover{background:rgba(255,255,255,.7)}
+.lnp .ni{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-size:17px;background:rgba(255,255,255,.9);box-shadow:0 4px 12px rgba(60,70,140,.08)}
+.lnp b{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lnp small{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lsp{display:flex;gap:6px;flex-wrap:wrap}
+.lsp a{padding:6px 11px;border-radius:999px;font-size:12px;font-weight:600;text-decoration:none;color:#14833b;background:rgba(30,215,96,.12);border:1px solid rgba(30,215,96,.25)}
+.lsp a:hover{background:rgba(30,215,96,.2)}
 </style>
 <script>(function(){try{var p=JSON.parse(localStorage.getItem("hq_prefs")||"{}");if(!localStorage.getItem("hq_glass_v1")){p.theme="glass";localStorage.setItem("hq_prefs",JSON.stringify(p));localStorage.setItem("hq_glass_v1","1");}if(!localStorage.getItem("hq_lav_v1")){p.theme="lavender";localStorage.setItem("hq_prefs",JSON.stringify(p));localStorage.setItem("hq_lav_v1","1");}var t=p.theme||"lavender";if(t==="lavender"){t="glass";document.documentElement.classList.add("lav","sbmini");}if(t==="auto")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t;document.documentElement.dataset.density=p.density||"comfy";}catch(e){}})();</script>
 </head>
@@ -4292,10 +4317,13 @@ function moSeed(){const m=moState();let ch=false;
     const r=m.bills.find(b=>/^rent/i.test(b.name||""));if(r&&+r.amt===1330){r.amt=665;r.name="Rent (your half)";r.note="Kennedy covers the other $665";}m.v=5;ch=true;}
   if((m.v||0)<6){const y=m.subs.find(x=>/youtube\s*tv/i.test(x.name||""));if(y&&!y.end)y.end="2027-02-15";m.v=6;ch=true;}
   if((m.v||0)<7){const y=m.subs.find(x=>/youtube\s*tv/i.test(x.name||""));if(y&&+y.amt===80)y.amt=44.99;m.v=7;ch=true;}
+  if((m.v||0)<8){const b=m.bills.find(x=>/car payment/i.test(x.name||""));if(b&&+b.amt===400){b.amt=460;b.note="$400 payment + $60 extra toward the loan";}const cl=m.debts.find(d=>/car/i.test(d.name||""));if(cl){cl.note="Paid by your $460 car payment";cl.pay=460;cl.extra=60;if(+cl.apr===7)cl.aprGuess=true;}m.v=8;ch=true;}
+  if((m.v||0)<9){const cl=m.debts.find(d=>/car/i.test(d.name||""));if(cl){cl.apr=6.9;delete cl.aprGuess;}m.v=9;ch=true;}
   const p=plState();if((p.v||0)<3){if(!p.save.have)p.save.have=3000;const dp=p.wed.find(x=>/down payment/i.test(x.t));if(dp&&!dp.amt)dp.amt=1000;p.v=3;ch=true;}
   if((p.v||0)<4){const dp=p.wed.find(x=>/down payment/i.test(x.t));if(dp)dp.nosave=true;p.v=4;ch=true;}
   if((p.v||0)<5){p.save.by="2027-08-01";p.v=5;ch=true;}
   if((p.v||0)<6){["Hubbell","Lutron"].forEach(t=>{if(!p.tech.some(x=>x.t.toLowerCase()===t.toLowerCase()))p.tech.push({id:plId(),t,done:false});});p.v=6;ch=true;}
+  if((p.v||0)<8){const L=Store.me("countdowns",[]);const add=(t,d,k)=>{if(!L.some(c=>(c.title||"").toLowerCase()===t.toLowerCase()))L.push({id:plId(),title:t,date:d,yearly:true,gift:true,kind:k});};add("Kennedy's birthday 🎂","2027-02-05","bday");add("Brittney's birthday 🎂","2027-02-09","bday");add("Parents 🎉","2027-04-30","other");add("Breanna's birthday 🎂","2027-09-24","bday");add("Lakyn's birthday 🎂","2027-09-28","bday");add("Zach's birthday 🎂","2027-09-30","bday");add("Dating anniversary ❤️","2026-12-30","anniv");add("Engagement anniversary 💍","2027-09-19","anniv");if(!L.some(c=>/wedding/i.test(c.title||"")))L.push({id:plId(),title:"Wedding 💍",date:"2027-05-08",yearly:false});p.wedInfo=Object.assign({guests:150,budget:20000},p.wedInfo||{});p.routine=Object.assign({wake:"06:40",bed:"23:00",gym:"18:00"},p.routine||{});p.media=Object.assign({game:"GTA 6",plat:"PS5",show:"Dexter: Resurrection",pod:"The Gronk & Jules Show"},p.media||{});p.raise=Object.assign({review:"2026-12-04"},p.raise||{});p.v=8;ch=true;try{renderCountdowns();}catch(e){}}
   if((p.v||0)<7){const L=Store.me("countdowns",[]);if(!L.some(c=>/wedding/i.test(c.title||"")))L.push({id:plId(),title:"Wedding 💍",date:"2027-05-08",yearly:false});p.v=7;ch=true;try{renderCountdowns();}catch(e){}}
   if(ch)Store.saveMe();}
 const moFreqAsk=m=>m.pay.amt&&!MO_FREQ[m.pay.freq]?`<div class="mfreq"><span>How often do you get your ${$c(m.pay.amt)} paycheck?</span><div>${MO_FREQL.map(([k,l])=>`<button type="button" class="btn sm" data-mfreq="${k}">${l}</button>`).join("")}</div></div>`:"";
@@ -4366,7 +4394,7 @@ function moneyHTML(){const c=moCalc();const {m}=c;const A=subAdvice(m.subs,c.p.s
     <form class="mgrid mf" data-mf="bill"><input name="name" placeholder="Bill name" aria-label="Bill name" maxlength="40" required><input name="amt" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Amount ($)" aria-label="Amount" required><input name="day" type="number" min="1" max="31" placeholder="Due day (1-31)" aria-label="Due day of month" required>${moSel("cat",MO_BILLCAT,"Housing","Category")}<button class="btn sm pri">Add bill</button></form></div>`;
   const debt=`<div class="gcard mo"><div class="k">📉 Debt payoff <span>${c.debt?`${$m(c.debt)} left`:m.debts.length?"Paid off 🎉":""}</span></div>
     ${c.debt0?`<div class="abbar"><i style="width:${(1-c.debt/c.debt0)*100}%"></i></div><p class="hint">${$m(c.debt0-c.debt)} paid off of ${$m(c.debt0)} since you started tracking.</p>`:""}
-    <div class="mlist">${m.debts.slice().sort((a,b)=>(+b.apr||0)-(+a.apr||0)).map(d=>`<div class="mdebt"><span>${esc(d.name)}<small>${d.apr?esc(d.apr)+"% APR":"Rate not set"}${d.min?" · "+$c(d.min)+" min":""}${d.note?" · "+esc(d.note):""}</small></span><b>${$c(d.bal)}</b>${moDel("debts",d.id,d.name)}<form class="plf mf" data-mf="pay" data-id="${esc(d.id)}"><input name="v" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Payment ($)" aria-label="Payment to ${esc(d.name)}"><button class="btn sm">Pay</button></form></div>`).join("")||`<p class="empty">Add each card or loan with its balance and rate. You'll see it shrink as you pay.</p>`}</div>
+    <div class="mlist">${m.debts.slice().sort((a,b)=>(+b.apr||0)-(+a.apr||0)).map(d=>`<div class="mdebt"><span>${esc(d.name)}<small>${d.apr?esc(d.apr)+"% APR":"Rate not set"}${d.min?" · "+$c(d.min)+" min":""}${d.note?" · "+esc(d.note):""}${lavPayoff(d)}</small></span><b>${$c(d.bal)}</b>${moDel("debts",d.id,d.name)}<form class="plf mf" data-mf="pay" data-id="${esc(d.id)}"><input name="v" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Payment ($)" aria-label="Payment to ${esc(d.name)}"><button class="btn sm">Pay</button></form></div>`).join("")||`<p class="empty">Add each card or loan with its balance and rate. You'll see it shrink as you pay.</p>`}</div>
     <form class="mgrid mf" data-mf="debt"><input name="name" placeholder="Card or loan" aria-label="Debt name" maxlength="40" required><input name="bal" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Balance ($)" aria-label="Balance" required><input name="apr" type="number" step="0.01" min="0" placeholder="APR %" aria-label="APR"><input name="min" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Min payment ($)" aria-label="Minimum payment"><button class="btn sm pri">Add debt</button></form></div>`;
   const ord={cut:0,rotate:1,review:2,keep:3};const VL={cut:"Cut",rotate:"Rotate",review:"Review",keep:"Keep"};
   const subs=`<div class="gcard mo mwide" id="subsCard"><div class="k">🔁 Subscriptions <span>${$c(A.tot)}/mo · ${$m(A.tot*12)}/yr</span></div>
@@ -4607,7 +4635,7 @@ function planHTML(){const p=plState();const W=weekPct();let miss=[];try{const H=
   let wc=null;try{wc=myCountdowns().find(c=>/wedding/i.test(c.title));}catch(e){}
   const wd=p.wed.filter(x=>x.done).length,open=p.wed.filter(x=>!x.done);
   const wed=`<div class="gcard pc4" style="--i:3"><div class="k">💍 Wedding <span>${p.wed.length?`${wd} of ${p.wed.length} done`:"Getting ready"}</span></div>
-    ${wc?`<div class="pcbig"><b data-cu>${Math.max(0,wc.days)}</b><span>days to go<small>${esc(wc.d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",year:"numeric"}))}</small></span></div>`
+    ${wc?`<div class="pcbig"><b data-cu>${Math.max(0,wc.days)}</b><span>days to go<small>${esc(wc.d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",year:"numeric"}))}</small></span></div>${lavWedLine(p)}`
       :`<form class="plf" data-pf="wdate"><input type="date" aria-label="Wedding date" min="${ymdL(plDay0())}"><button class="btn sm pri">Set date</button></form>`}
     <div class="pll">${open.slice(0,3).map(x=>plCheck("wed",x)).join("")||`<p class="empty">${p.wed.length?"All to-dos done ✓":"Add your first to-do."}</p>`}${open.length>3?`<p class="hint">+${open.length-3} more</p>`:""}</div>
     <form class="plf" data-pf="wed"><input placeholder="Add a to-do…" aria-label="Add a wedding to-do" maxlength="80"><button class="btn sm">Add</button></form></div>`;
@@ -4668,6 +4696,7 @@ let lavMode=null;
 function lavAuto(){const t=ctNow();const today=ymdL(t);
   try{const g=nextFavGame();if(g){const ms=Date.parse(g.time)-Date.now();if(ctYMD(g.time)===today||(ms<0&&ms>-4.5*36e5))return "nfl";}}catch(e){}
   try{const w=wkState();const d=t.getDay(),h=t.getHours()+t.getMinutes()/60;const H=wkHours(w);if(w.sched.days.includes(d)&&h>=H.start-1&&h<H.end)return "work";}catch(e){}
+  try{const R=lavRoutine();const g=lavHM(R.gym);const h=t.getHours()+t.getMinutes()/60;if(h>=g-1&&h<g+1.5)return "gym";}catch(e){}
   return "money";}
 function lavBars(vals,max,hi){if(!vals.length)return "";const W=120,H=40,n=vals.length,g=4,bw=(W-g*(n-1))/n;
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${vals.map((v,i)=>{const h=Math.max(3,(v/(max||1))*(H-2));return `<rect x="${(i*(bw+g)).toFixed(1)}" y="${(H-h).toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="2.5" fill="${i===n-1||hi&&hi[i]?"var(--accent)":"rgba(91,108,240,.28)"}"/>`;}).join("")}</svg>`;}
@@ -4681,7 +4710,8 @@ function lavFeat(){const auto=lavAuto();const mode=lavMode||auto;const t=ctNow()
     body=`<div class="lft">${esc(st.v)}</div><div class="lfs">${esc(st.s)}</div>
       <div class="lfviz"><div class="lfbar"><i style="width:${pct.toFixed(1)}%"></i>${st.on?`<b style="left:${pct.toFixed(1)}%"></b>`:""}</div><div class="lfax"><span>${esc(wkHr(H.start))}</span><span>${H.office?"Office day":"Shift"}</span><span>${esc(wkHr(H.end))}</span></div></div>
       <div class="lftiles">${lavTile("OT since payday",$m(ot),"#4ade80")}${lavTile("Calls this week",String(calls),"#5fd4ff")}${lavTile("Simulator",`${done}<small>/${p.tech.length}</small>`,"#ff7eb3",p.due?`${Math.max(0,plDays(p.due))} days left`:"")}${lavTile("Pay period",String(w.ot.filter(o=>o.d>=pa&&o.d<=pb).length),"#ffd166","OT calls")}</div>
-      ${nx?`<div class="lfline">${esc(nx)}</div>`:""}<a class="lfbtn" href="#work">Open Work ↗</a>`;}
+      ${(()=>{const RI=lavRaiseInfo();return RI&&RI.days<=1?`<div class="lfline lfhot">🎯 ${esc(RI.name)} ${RI.days===0?"today":"tomorrow"}${RI.time?" at "+esc(RI.time):""}. Talking points are on the Work tab.</div>`:"";})()}${nx?`<div class="lfline">${esc(nx)}</div>`:""}<div class="lfbtns"><a class="lfbtn" href="#work">Open Work ↗</a><a class="lfbtn" href="${LAV_SP.work[1]}" target="_blank" rel="noopener">♫ Work playlist</a></div>`;}
+  else if(mode==="gym"){body=lavGymFeat();}
   else if(mode==="nfl"){let g=null;try{g=nextFavGame();}catch(e){}
     if(!g){try{g=(F.nfl.games||[]).filter(x=>x.away===favTeam||x.home===favTeam).sort((x,y)=>Date.parse(y.time)-Date.parse(x.time))[0];}catch(e){}}
     const r=((F&&F.nfl.standings)||[]).find(x=>x.abbr===favTeam);const O=F&&F.nfl.playoff&&F.nfl.playoff.team===favTeam&&F.nfl.playoff.odds;
@@ -4700,12 +4730,14 @@ function lavFeat(){const auto=lavAuto();const mode=lavMode||auto;const t=ctNow()
       <div class="lfviz"><div class="lfwp"><div><span>Savings ${$m(sv.have||0)}</span><span>Goal ${$m(sv.goal||0)}</span></div><div class="lfbar"><i style="width:${pct.toFixed(1)}%"></i></div><small>${Math.round(pct)}% there · by ${esc(plFmt(c.by))}</small></div></div>
       <div class="lftiles">${lavTile("Left / month",`${c.left<0?"−":""}${$m(Math.abs(c.left))}`,c.left<0?"#ff7eb3":"#4ade80",c.left<0?"short of pace":"after savings")}${lavTile("Spent",$m(c.spent),"#5fd4ff","this month")}${lavTile("Next bill",bill?$m(+bill.b.amt||0):"✓","#ffd166",bill?`${bill.b.name} · ${bill.days===0?"today":plFmt(bill.d)}`:"all paid")}${lavTile("Subscriptions",$m(c.subs),"#c4b5fd","a month")}</div>
       <a class="lfbtn" href="#me-money">Open budget ↗</a>`;}
-  const pills=[["work","Work"],["nfl",short(favTeam)],["money","Money"]].map(([k,l])=>`<button type="button" data-lf="${k}" class="${k===mode?"on":""}" aria-pressed="${k===mode}">${esc(l)}</button>`).join("");
+  const pills=[["work","Work"],["gym","Gym"],["nfl",short(favTeam)],["money","Money"]].map(([k,l])=>`<button type="button" data-lf="${k}" class="${k===mode?"on":""}" aria-pressed="${k===mode}">${esc(l)}</button>`).join("");
   return `<div class="lfeat" style="--i:2"><div class="lfh"><span class="lfk${live?" live":""}"><i></i>${live?"Live":lavMode?"Pinned":"Right now"}</span><div class="lfp" role="group" aria-label="Feature card">${pills}</div></div>${body}</div>`;}
 function lavDash(){const t=ctNow();const today=ymdL(t);const W=weekPct();const h=t.getHours();
   let n=0;try{n=attnItems().length;}catch(e){}
-  const greet=h<12?"Good morning":h<17?"Good afternoon":"Good evening";
-  const wel=`<div class="lwel"><div class="lwl"><div class="lmeta"><button type="button" class="lchip" id="lChip" data-lbell aria-haspopup="true"><i></i>${n?`${n} thing${n===1?"":"s"} need${n===1?"s":""} you`:"All caught up"}</button><span>${greet}, here's your day</span></div><h1>Welcome back,<em>Brett</em></h1></div>
+  let greet=h<12?"Good morning":h<17?"Good afternoon":"Good evening";greet+=", here's your day";
+  try{const RT=lavRoutine();const hh=h+t.getMinutes()/60;const bed=lavHM(RT.bed),gym=lavHM(RT.gym);const gymDone=(Store.workouts||[]).some(w=>w.date===today);
+    if(hh>=bed-0.75||hh<4)greet=`Wind down. Bed by ${lavHr(RT.bed)} for your ${lavHr(RT.wake)} alarm`;else if(!gymDone&&hh>=gym-2&&hh<gym+1)greet=`Good ${h<17?"afternoon":"evening"}. Gym at ${lavHr(RT.gym)}`;}catch(e){}
+  const wel=`<div class="lwel"><div class="lwl"><div class="lmeta"><button type="button" class="lchip" id="lChip" data-lbell aria-haspopup="true"><i></i>${n?`${n} thing${n===1?"":"s"} need${n===1?"s":""} you`:"All caught up"}</button><span>${esc(greet)}</span></div><h1>Welcome back,<em>Brett</em></h1></div>
     <div class="lwa"><a class="lpill" href="#me-calendar">${ic("clock")}This week</a><a class="lpill dark" href="#workouts">${ic("plus")}Log workout</a></div></div>`;
   /* stats */
   const st=[];
@@ -4739,9 +4771,9 @@ function lavDash(){const t=ctNow();const today=ymdL(t);const W=weekPct();const h
   const rows=up.map(e=>{const d=new Date(e.d+"T12:00:00");const dl=e.d===today?"Today":e.d===tk?"Tomorrow":d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
     return `<${e.go?`a href="#${e.go}"`:"div"} class="lev" style="--c:${e.c}"><span class="dot"></span><span><b>${esc(e.t)}</b><small>${esc(dl)}${e.time?` · ${esc(e.time)}`:""}</small></span></${e.go?"a":"div"}>`;}).join("")||`<p class="small muted" style="margin:0">Nothing coming up.</p>`;
   const next=`<div class="gcard lcard" style="--i:5"><div class="lch"><h3>Up next</h3><a class="lsm" href="#me-calendar">Calendar ↗</a></div><div class="gweek">${strip}</div><div class="levs">${rows}</div></div>`;
-  return `<div class="dash ldash"><div class="lmain">${wel}<div class="lstats">${st.map(lavStat).join("")}</div><div class="lduo">${week}${po}</div></div><div class="lside">${lavFeat()}${next}</div></div>`;}
+  return `<div class="dash ldash"><div class="lmain">${wel}<div class="lstats">${st.map(lavStat).join("")}</div><div class="lduo">${week}${po}</div></div><div class="lside">${lavFeat()}${next}${(()=>{try{return lavNowCard();}catch(e){console.error(e);return "";}})()}</div></div>`;}
 const _lavDash=dashHTML;dashHTML=function(){if(!isLav())return _lavDash();try{return lavDash();}catch(e){console.error(e);return _lavDash();}};
-function lavWire(){lavTip();lavTop();try{lavWire2();}catch(e){console.error(e)}
+function lavWire(){lavTip();lavTop();try{lavWire3();}catch(e){console.error(e)}try{lavWire2();}catch(e){console.error(e)}
   document.addEventListener("click",e=>{const b=e.target.closest("[data-lf]");if(b){lavMode=b.dataset.lf===lavAuto()?null:b.dataset.lf;renderDash();return;}
     const lb=e.target.closest("[data-lbell]");if(lb){e.stopPropagation();lavAttn(lb);}});}
 try{if(prefs().theme==="lavender")document.documentElement.classList.add("lav","sbmini");}catch(e){}
@@ -4789,6 +4821,67 @@ function lavWire2(){lavHeads();lavIntro();lavLastTab=null;lavFlow();
   window.addEventListener("hashchange",()=>requestAnimationFrame(lavFlow));
   window.addEventListener("resize",()=>{const i=$("#side .sb-ind");if(i)i.classList.remove("mv");lavInd();});
   const sc=$("#side .sb-scroll");if(sc&&"ResizeObserver" in window)new ResizeObserver(()=>lavInd()).observe(sc);}
+
+/* ---- Personal layer (Dec 3): raise prep, gym time, now playing, gifts, payoff ---- */
+const LAV_SP={lift:["Lift","https://open.spotify.com/playlist/10ToMgT1xnYqz2E1Fv49mg"],work:["Work","https://open.spotify.com/playlist/1WuqU0MCB3Gla6zryLeDkL"],gta:["GTA V","https://open.spotify.com/playlist/4BCTu1tGLpMBsZWvhVUg0p"],rock:["Rock","https://open.spotify.com/playlist/6zwlNhG2kQ3SHrmPjuADxn"],r7080:["70/80s","https://open.spotify.com/playlist/2qKbc2LyDkfLhGBErl0lC1"],nost:["Nostalgia","https://open.spotify.com/playlist/0SSbVUQqGsDVplMZdhNbiQ"]};
+const LAV_POD="https://open.spotify.com/show/27fylRXQCkiiSpo0KqHwxB";
+const LAV_IO="https://claude.ai/artifact/EoTDvuM3j8SFzk1igcyYM6";
+const lavHM=s=>{const [h,m]=String(s||"0:0").split(":").map(Number);return h+(m||0)/60;};
+const lavHr=s=>{const v=lavHM(s);const h=Math.floor(v),m=Math.round((v-h)*60);return `${h%12||12}${m?":"+String(m).padStart(2,"0"):""} ${h<12?"AM":"PM"}`;};
+function lavRoutine(){try{return Object.assign({wake:"06:40",bed:"23:00",gym:"18:00"},plState().routine||{});}catch(e){return {wake:"06:40",bed:"23:00",gym:"18:00"};}}
+/* raise review */
+function lavRaiseInfo(){let p;try{p=plState();}catch(e){return null;}const today=ymdL(ctNow());let ap=null;
+  try{ap=wkUpcoming(wkState()).find(a=>/eval|review|raise/i.test(a.t||"")&&a.st!=="done");}catch(e){}
+  const d=ap?ap.s.slice(0,10):(p.raise&&p.raise.review);if(!d)return null;const days=plDays(d);if(days<0||days>5)return null;
+  return {d,days,time:ap?wkApTime(ap.s):"",name:ap?wkApName(ap):"Raise review",ap};}
+function lavRaisePoints(){const p=plState();const s=abState();let w=null;try{w=wkState();}catch(e){}const out=[];
+  out.push(["Role","Lead tech in my division. I take the escalated sites that had issues and get them finished."]);
+  const wins=(p.wins||[]).slice(0,5).map(x=>x.t);if(wins.length)out.push(["Recent results",wins.join(" · ")]);
+  const docs=w?(w.docs||[]).filter(d=>d.st==="done").length:0;out.push(["Leveling up the team",`I build the trainings for the other techs${docs?` (${docs} published)`:""}, and I'm the one who presents them.`]);
+  const tech=(p.tech||[]).map(x=>x.t);out.push(["Raise project",`Building the wiring simulator${tech.length?`: adding ${tech.join(" and ")} this month`:""}. It gives every tech a place to practice real configurations before they're on site.`]);
+  try{const [pa,pb]=wkPeriod();const n=w?w.ot.length:0;out.push(["Availability",`I cover before- and after-hours calls when they come up${n?` (${n} logged so far)`:""}.`]);}catch(e){}
+  out.push(["Growing","Studying for CompTIA Security+ on my own time."]);
+  out.push(["The ask","Ask for a specific number and a date. If the answer is \"not yet\": \"What exactly do I need to show, and can we set a check-in for a specific date?\""]);
+  return out;}
+function lavRaiseCard(){const R=lavRaiseInfo();if(!R)return "";const pts=lavRaisePoints();const when=R.days===0?"Today":R.days===1?"Tomorrow":plFmt(R.d);
+  return `<div class="gcard lraise"><div class="lrh"><span class="k">🎯 ${esc(R.name)}</span><span class="lrw">${esc(when)}${R.time?` · ${esc(R.time)}`:""}</span></div><h3>Your case, in 60 seconds</h3>
+    <ol>${pts.map(([k,v])=>`<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join("")}</ol>
+    <div class="lra"><button type="button" class="btn sm pri" data-lraise="copy">Copy talking points</button><span class="small muted">Bring 1 example per point. Let them talk after the ask.</span></div></div>`;}
+const _lavWH=workHTML;workHTML=function(){const h=_lavWH();let r="";try{r=lavRaiseCard();}catch(e){console.error(e)}return r?h.replace('<div class="work">','<div class="work">'+r):h;};
+/* gifts: birthdays & anniversaries two weeks out */
+const _lavAI=attnItems;attnItems=function(){const out=_lavAI();try{Store.me("countdowns",[]).filter(c=>c.gift).forEach(c=>{const n=cdNext(c);if(n.days>7&&n.days<=14)out.push(["🎁",c.title.replace(/\s*[🎂❤️💍🎉]+\s*$/u,""),`${n.days} days away · time to plan a gift`,"me-countdowns"]);});}catch(e){}
+  try{const R=lavRaiseInfo();if(R&&R.days<=1)out.unshift(["🎯",`${R.name} ${R.days===0?"today":"tomorrow"}${R.time?" at "+R.time:""}`,"Your talking points are on the Work tab","work"]);}catch(e){}return out;};
+/* debt payoff estimate */
+function lavPayoff(d){const bal=+d.bal||0,pay=+d.pay||0;if(!bal||!pay)return "";const r=(+d.apr||0)/1200;if(r&&r*bal>=pay)return " · payment doesn't cover the interest";
+  const mo=P=>r?-Math.log(1-r*bal/P)/Math.log(1+r):bal/P;const n=Math.ceil(mo(pay));const t=ctNow();const end=new Date(t.getFullYear(),t.getMonth()+n,1);
+  let s=` · paid off ~${end.toLocaleDateString("en-US",{month:"short",year:"numeric"})} at ${$m(pay)}/mo`;const ex=+d.extra||0;
+  if(ex&&pay>ex){const n0=Math.ceil(mo(pay-ex));const saved=n0*(pay-ex)-n*pay;s+=` (the ${$m(ex)} extra saves ~${n0-n} months${saved>0?` and ~${$m(saved)}`:""})`;}
+  if(d.aprGuess)s+=" · the 7% rate is a placeholder, so set your real APR";return s;}
+/* now playing */
+function lavNowCard(){let p={};try{p=plState();}catch(e){}const M=Object.assign({game:"GTA 6",plat:"PS5",show:"Dexter: Resurrection",pod:"The Gronk & Jules Show"},p.media||{});
+  let gn=null;try{const G=F.games;gn=["ps","pc","xbox","nintendo"].flatMap(k=>(G[k]&&G[k].news)||[]).filter(n=>/\bGTA\b|Grand Theft/i.test(n.title)).sort((a,b)=>(b.date||"").localeCompare(a.date||""))[0];}catch(e){}
+  let ep=null;try{const pd=(F.podcasts||[]).find(x=>/gronk/i.test(x.name));ep=pd&&(pd.episodes||[]).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||""))[0];}catch(e){}
+  let tv=null;try{tv=F.watching&&(F.watching.dexter||F.watching[0]);}catch(e){}
+  const row=(i,t,s,href,ext)=>`<${href?`a href="${esc(href)}"${ext?' target="_blank" rel="noopener"':""}`:"div"} class="lnp"><span class="ni">${i}</span><span><b>${esc(t)}</b><small>${esc(s)}</small></span></${href?"a":"div"}>`;
+  const tvs=tv&&tv.next?`Next: ${tv.next.title||"new episode"} · ${plFmt(tv.next.date)}`:tv&&tv.note?tv.note:"Episode dates come with the next news refresh";
+  return `<div class="gcard lcard" style="--i:6"><div class="lch"><h3>Now playing</h3><span class="lsm">Yours</span></div><div class="lnps">
+    ${row("🎮",`${M.game} · ${M.plat}`,gn?trunc(gn.title,64):"Grand Theft Auto hub","#games-gta")}
+    ${row("📺",M.show,tvs,tv&&tv.url?tv.url:"",true)}
+    ${row("🎧","Gronk & Jules",ep?`${trunc(ep.title,54)} · ${plFmt(ep.date)}`:"Latest episode on Spotify",LAV_POD,true)}</div>
+    <div class="lsp">${["lift","work","gta","rock","r7080"].map(k=>`<a href="${LAV_SP[k][1]}" target="_blank" rel="noopener">♫ ${esc(LAV_SP[k][0])}</a>`).join("")}</div></div>`;}
+/* gym-time feature mode */
+function lavGymFeat(){const t=ctNow();const today=ymdL(t);const R=lavRoutine();const W=weekPct();const ws=(Store.workouts||[]).filter(w=>w.date).sort((a,b)=>b.date.localeCompare(a.date));
+  const done=ws.some(w=>w.date===today);const last=ws[0];const mo=today.slice(0,7);const thisM=new Set(ws.filter(w=>w.date.startsWith(mo)).map(w=>w.date)).size;
+  const [mon]=weekBounds(0);const dots=[...Array(7).keys()].map(i=>{const d=new Date(mon);d.setDate(mon.getDate()+i);const k=ymdL(d);return `<i class="${ws.some(w=>w.date===k)?"y":""}${k===today?" t":""}" title="${"MTWTFSS"[i]}"></i>`;}).join("");
+  const ld=last?Math.round((new Date(today+"T12:00:00")-new Date(last.date+"T12:00:00"))/864e5):null;
+  return `<div class="lft">${done?"Workout logged ✓":`Workout at ${lavHr(R.gym)}`}</div><div class="lfs">${done?"Nice. Eat, then wind down by "+lavHr(R.bed):`Gym days this week: ${W.gym} of ${GYM_GOAL}`}</div>
+    <div class="lfviz"><div class="lfdots">${dots}</div><div class="lfax"><span>Mon</span><span>This week</span><span>Sun</span></div></div>
+    <div class="lftiles">${lavTile("This week",`${W.gym}<small>/${GYM_GOAL}</small>`,"#4ade80")}${lavTile("This month",String(thisM),"#5fd4ff","gym days")}${lavTile("Last session",ld===null?"—":ld===0?"Today":ld+"d",ld!==null&&ld>3?"#ff7eb3":"#ffd166",last?trunc(last.name||"Workout",18):"")}${lavTile("Bed by",lavHr(R.bed),"#c4b5fd",`alarm ${lavHr(R.wake)}`)}</div>
+    <div class="lfbtns"><a class="lfbtn" href="${LAV_IO}" target="_blank" rel="noopener">Iron &amp; Ounces ↗</a><a class="lfbtn" href="${LAV_SP.lift[1]}" target="_blank" rel="noopener">♫ Lift playlist</a></div>`;}
+function lavWire3(){document.addEventListener("click",e=>{const b=e.target.closest("[data-lraise]");if(!b)return;const R=lavRaiseInfo();const txt=`${R?R.name:"Raise review"}: talking points\n`+lavRaisePoints().map(([k,v])=>`- ${k}: ${v}`).join("\n");
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast(R&&R.days===1?"Copied. Good luck tomorrow.":"Copied."),()=>{const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Copied.");}catch(x){}ta.remove();});});}
+function lavWedLine(p){const I=Object.assign({},p.wedInfo||{});if(!I.guests&&!I.budget)return "";const com=(p.wed||[]).reduce((a,x)=>a+(+x.amt||0),0);
+  return `<ul class="pcrows"><li><span>Guests</span><b>${I.guests||"—"}</b></li><li><span>Budget</span><b>${I.budget?$m(I.budget):"—"}${I.budget&&I.guests?` · ${$m(I.budget/I.guests)}/guest`:""}</b></li>${com?`<li><span>Committed</span><b>${$m(com)}${I.budget?` · ${$m(Math.max(0,I.budget-com))} left`:""}</b></li>`:""}</ul>`;}
 
 /* =====================================================
    BOOT
