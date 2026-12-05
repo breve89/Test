@@ -1677,6 +1677,35 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
 @keyframes ptrs{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.cdx:hover{transform:none}.ptr.go i{animation:none}}
 </style>
+<style id="wwe6css">
+.w6b{display:inline-block;font:700 10.5px Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;color:#fff;background:var(--bc)}
+.w6grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px;align-items:start}
+.w6f{border-top:3px solid var(--bc)}.w6fh{display:flex;align-items:flex-start;gap:10px}.w6fh h3{margin:0 0 2px}
+.w6heat{font-size:14px;letter-spacing:-2px}
+.w6vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:12px 0 6px;padding:10px 12px;border-radius:12px;background:var(--panel2);font-size:14px}
+.w6vs>div:last-child{text-align:right}.w6vs>b{color:var(--wwe,#d4202a);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.w6n{background:none;border:0;padding:0;font:inherit;font-weight:650;color:var(--text);cursor:pointer;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--text) 25%,transparent);text-underline-offset:3px}
+.w6n:hover{color:var(--wwe,#d4202a)}
+.w6head{font-size:13px;margin-top:6px}.w6head span{color:var(--wwe,#d4202a);font-weight:700}
+.w6tl{list-style:none;margin:12px 0 0;padding:0 0 0 14px;border-left:2px solid var(--line)}
+.w6tl li{position:relative;padding:0 0 10px 6px}.w6tl li::before{content:"";position:absolute;left:-21px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--panel);border:2px solid var(--bc)}
+.w6tl li:first-child::before{background:var(--bc)}
+.w6tl time{font:700 12px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}.w6show{margin-left:8px;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.w6tl p{margin:2px 0 0;font-size:13.5px;line-height:1.45}.w6tl a{font-size:12px;white-space:nowrap}
+.w6bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.w6bar input{flex:1;min-width:200px}
+.w6rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.w6r{padding:12px 14px;border-radius:14px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--bc)}
+.w6r.w6c{box-shadow:inset 0 0 0 1px color-mix(in srgb,#d4a017 45%,transparent)}
+.w6rh{display:flex;justify-content:space-between;align-items:center;gap:8px}.w6rh b{font-size:15px}
+.w6t{font-size:12px;font-weight:650;color:#b7791f;margin-top:6px}
+.w6r dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:8px 0 0;font-size:12.5px}.w6r dt{color:var(--muted)}.w6r dd{margin:0}
+.w6st{margin-top:8px;font-size:12px;padding:5px 8px;border-radius:8px;background:color-mix(in srgb,var(--wwe,#d4202a) 12%,transparent);color:var(--text)}
+.w6h{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line)}.w6h:first-of-type{border-top:0}
+.w6h .y{font:800 18px Inter,system-ui,sans-serif;color:var(--wwe,#d4202a);min-width:48px;font-variant-numeric:tabular-nums}.w6h p{margin:3px 0;font-size:13.5px;line-height:1.45}
+.w6flash{animation:w6fl 1.6s ease}@keyframes w6fl{0%,40%{box-shadow:0 0 0 3px var(--wwe,#d4202a)}100%{box-shadow:none}}
+@media (max-width:700px){.w6grid{grid-template-columns:1fr}.w6vs{grid-template-columns:1fr;text-align:center}.w6vs>div:last-child{text-align:center}}
+@media (prefers-reduced-motion:reduce){.w6flash{animation:none;outline:3px solid var(--wwe,#d4202a)}}
+</style>
 </head>
 <body>
 <header>
@@ -2003,7 +2032,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
   <div><div class="card"><h3>Check live status</h3><p class="small muted" style="margin-top:-4px">This page refreshes every few hours. For what's down this minute, use these.</p><div id="outLinks"></div></div></div></div>
 </section>
 <section class="tab" id="t-wwe">
-  <div class="tabhead"><h2 style="color:var(--wwe)">WWE</h2><span class="sub">News, champions and upcoming premium live events</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="wwe"><option value="news">News & PPV card</option><option value="champions">Champions</option><option value="reigns">Title reigns</option><option value="rumble">Royal Rumble hub</option><option value="predict">Predictions</option><option value="trivia">Trivia</option></select></div></div></div>
+  <div class="tabhead"><h2 style="color:var(--wwe)">WWE</h2><span class="sub">News, champions and upcoming premium live events</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="wwe"><option value="news">News & PPV card</option><option value="champions">Champions</option><option value="feuds">Feud tracker</option><option value="roster">Roster</option><option value="reigns">Title reigns</option><option value="rumble">Royal Rumble hub</option><option value="predict">Predictions</option><option value="trivia">Trivia</option></select></div></div></div>
   <div class="subp" data-tab="wwe" data-sub="news">
   <div class="cols">
     <div class="grid" style="align-content:start">
@@ -2011,12 +2040,15 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
       <div class="card"><h3>WWE news</h3><div class="news" id="wweNews"></div></div>
     </div>
     <div class="grid" style="align-content:start">
+      <div class="card" id="wweHist"></div>
       <div class="card"><h3>Upcoming shows</h3><div id="wweShows"></div></div>
       <div class="card"><h3>WWE podcast</h3><div id="podsWwe"></div></div>
     </div>
   </div>
   </div>
   <div class="subp" data-tab="wwe" data-sub="champions"><div class="row" style="margin-bottom:10px"><h3 style="margin:0">Current champions</h3><span class="sp"></span><span class="small muted" id="wweChampAsOf"></span></div><div class="champgrid" id="wweChamps"></div><div class="small dim" id="wweChampSrc" style="margin-top:10px"></div></div>
+  <div class="subp" data-tab="wwe" data-sub="feuds"><div class="w6bar"><h3 style="margin:0">Feud tracker</h3><span class="small muted">Every active rivalry, the moments that built it, and where it's heading</span><span class="sp" style="flex:1"></span><div class="seg" id="w6FBrand"><button data-v="all" class="on">All</button><button data-v="Raw">Raw</button><button data-v="SmackDown">SmackDown</button><button data-v="NXT">NXT</button></div></div><div class="w6grid" id="w6Feuds"></div></div>
+  <div class="subp" data-tab="wwe" data-sub="roster"><div class="w6bar"><input id="w6Q" type="search" placeholder="Search name, group, finisher or title" aria-label="Search the roster"><div class="seg" id="w6RBrand"><button data-v="all" class="on">All</button><button data-v="champs">Champions</button><button data-v="Raw">Raw</button><button data-v="SmackDown">SmackDown</button><button data-v="NXT">NXT</button></div><span class="small muted" id="w6RCount"></span></div><div class="w6rg" id="w6Roster"></div><p class="small dim" id="w6RNote" style="margin-top:12px"></p></div>
   <div class="subp" data-tab="wwe" data-sub="reigns"><div class="card"><h3>Title reigns <span class="tag">Days as champion, as of today</span></h3><div id="reignList"></div></div></div>
   <div class="subp" data-tab="wwe" data-sub="rumble"><div id="rrHub"><div id="rrHead"></div><datalist id="rrNames"></datalist><div class="cols"><div class="card"><h3>Your predictions</h3><div id="rrPicks"></div><p class="small muted" style="margin:12px 0 0">Saved as you type. Names come from current champions; type anyone you like.</p></div>
     <div class="card"><h3>Live tracker <span class="tag" id="rrStat"></span></h3><div class="seg" id="rrDiv" style="margin-bottom:10px"><button data-v="m">Men's</button><button data-v="w">Women's</button></div><form id="rrAdd" class="row" style="gap:8px"><input id="rrName" list="rrNames" placeholder="Next entrant" style="flex:1"><button class="btn pri" type="submit">Add #</button></form><div id="rrLive" style="margin-top:8px"></div><div id="rrWin"></div><button class="btn sm" id="rrClear" style="margin-top:10px">Clear tracker</button></div></div></div></div>
@@ -2045,6 +2077,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
 <script src="mygames.js"></script>
 <script src="learn_data.js"></script>
 <script src="history_data.js"></script>
+<script src="wwe_history.js"></script>
 <script>
 (function(){
 "use strict";
@@ -2075,7 +2108,7 @@ function newsList(items,el,emptyMsg){
 
 /* ---------- tabs ---------- */
 const TABS=["home","work","nfl","starwars","games","workouts","wwe","marvel","learn","world","history","me","outages"];
-const SUBS={nfl:["overview","gameday","scores","picks","playoffs","insiders","injuries","draft","fantasy","stats","trivia"],starwars:["news","saber","archive","characters","watch","battle","trivia"],games:["news","backlog","releases","bl","gta","ac","trivia"],wwe:["news","champions","reigns","predict","rumble","trivia"],marvel:["movies","watch","trivia"],world:["explore","game","timeline","trivia"],history:["today","us","greece","quiz"],learn:["lesson","words","football","goals","secplus","reading"],me:["calendar","wedding","growth","bible","faith","journal","countdowns","habits","study","notes","saved","money","about"]};
+const SUBS={nfl:["overview","gameday","scores","picks","playoffs","insiders","injuries","draft","fantasy","stats","trivia"],starwars:["news","saber","archive","characters","watch","battle","trivia"],games:["news","backlog","releases","bl","gta","ac","trivia"],wwe:["news","champions","feuds","roster","reigns","predict","rumble","trivia"],marvel:["movies","watch","trivia"],world:["explore","game","timeline","trivia"],history:["today","us","greece","quiz"],learn:["lesson","words","football","goals","secplus","reading"],me:["calendar","wedding","growth","bible","faith","journal","countdowns","habits","study","notes","saved","money","about"]};
 const subState=lsGet("hq_subs",{});
 function showSub(tab,sub){if(!SUBS[tab])return;if(!SUBS[tab].includes(sub))sub=subState[tab]||SUBS[tab][0];subState[tab]=sub;lsSet("hq_subs",subState);
   $$(`.subp[data-tab="${tab}"]`).forEach(p=>p.classList.toggle("on",p.dataset.sub===sub));const sel=$(`.subsel[data-tab="${tab}"]`);if(sel)sel.value=sub;}
@@ -5346,6 +5379,54 @@ function initUX5(){
   try{uxPhone();}catch(e){console.error(e)}
   try{worldWatch();}catch(e){console.error(e)}}
 
+/* ===== WWE: feud tracker, roster browser, this day in WWE history ===== */
+const W6_BC={Raw:"#e3242b",SmackDown:"#2f6fdf",NXT:"#c9a227"};
+let w6Brand="all",w6RBrand="all",w6Q="";
+function w6Champs(){const m={};try{(F.wwe.champions.brands||[]).forEach(b=>(b.titles||[]).forEach(t=>{const h=String(t.holder||"");(F.wwe.roster.items||[]).forEach(r=>{if(h.includes(r.n))(m[r.n]=m[r.n]||[]).push(t.title);});}));}catch(e){}return m;}
+function w6FeudsOf(n){return ((F.wwe&&F.wwe.feuds)||[]).filter(f=>f.a.concat(f.b).includes(n));}
+function w6Chip(b){return b?`<span class="w6b" style="--bc:${W6_BC[b]||"var(--muted)"}">${esc(b)}</span>`:"";}
+function w6Days(ts){const d=Math.ceil((Date.parse(ts)-Date.now())/864e5);return d<=0?"today":d===1?"tomorrow":`in ${d} days`;}
+function renderFeuds(){const el=$("#w6Feuds");if(!el||!F||!F.wwe)return;const L=(F.wwe.feuds||[]).filter(f=>w6Brand==="all"||f.brand===w6Brand);
+  const now=Date.now();const heat=f=>(f.beats||[]).filter(b=>now-Date.parse(b.date+"T12:00:00")<14*864e5).length;
+  L.sort((x,y)=>(x.heading?Date.parse(x.heading.date):9e15)-(y.heading?Date.parse(y.heading.date):9e15)||heat(y)-heat(x));
+  const side=a=>a.map(n=>`<button class="w6n" data-w6r="${esc(n)}">${esc(n)}</button>`).join(" & ");
+  el.innerHTML=L.length?L.map(f=>{const h=heat(f);const bs=(f.beats||[]).slice().sort((a,b)=>b.date.localeCompare(a.date));
+    const hd=f.heading?`<div class="w6head">→ <b>${esc(f.heading.event)}</b> · ${esc(new Date(f.heading.date).toLocaleDateString("en-US",{...CT,weekday:"short",month:"short",day:"numeric"}))}${f.heading.tbaTime?"":" · "+esc(new Date(f.heading.date).toLocaleTimeString("en-US",{...CT,hour:"numeric",minute:"2-digit"}))+" CT"} · <span>${esc(w6Days(f.heading.date))}</span></div>`:`<div class="w6head dim">Next chapter: not announced yet</div>`;
+    return `<article class="card w6f" id="feud-${esc(f.id)}" style="--bc:${W6_BC[f.brand]||"var(--wwe)"}"><div class="w6fh"><div><h3>${esc(f.title)}</h3><div class="small muted">${esc(f.stakes||"")}</div></div><span class="sp"></span>${w6Chip(f.brand)}<span class="w6heat" title="${h} key moments in the last two weeks">${"🔥".repeat(Math.min(3,Math.max(1,h)))}</span></div>
+     <div class="w6vs"><div>${side(f.a)}</div><b>vs</b><div>${side(f.b)}</div></div>${hd}${f.summary?`<p class="small" style="margin:8px 0 0">${esc(f.summary)}</p>`:""}
+     <ol class="w6tl">${bs.map(b=>`<li><time>${esc(new Date(b.date+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}))}</time><span class="w6show">${esc(b.show||"")}</span><p>${esc(b.text)}${b.url?` <a href="${esc(b.url)}" target="_blank" rel="noopener" class="dim">Source ↗</a>`:""}</p></li>`).join("")}</ol></article>`;}).join(""):`<div class="empty-state"><b>No active feuds on this brand</b><span>The next refresh adds new rivalries as they start.</span></div>`;}
+function renderRoster(){const el=$("#w6Roster");if(!el||!F||!F.wwe||!F.wwe.roster)return;const C=w6Champs();const q=w6Q.trim().toLowerCase();
+  let L=(F.wwe.roster.items||[]).filter(r=>(w6RBrand==="all"||(w6RBrand==="champs"?!!C[r.n]:r.brand===w6RBrand))&&(!q||(r.n+" "+(r.faction||"")+" "+(r.finisher||"")+" "+(C[r.n]||[]).join(" ")).toLowerCase().includes(q)));
+  L.sort((a,b)=>(C[b.n]?1:0)-(C[a.n]?1:0)||a.n.localeCompare(b.n));
+  $("#w6RCount").textContent=`${L.length} Superstar${L.length===1?"":"s"}`;
+  el.innerHTML=L.length?L.map(r=>{const fs=w6FeudsOf(r.n);return `<div class="w6r${C[r.n]?" w6c":""}" id="ros-${esc(r.n.replace(/\W+/g,"-"))}" style="--bc:${W6_BC[r.brand]||"var(--line)"}"><div class="w6rh"><b>${esc(r.n)}</b>${w6Chip(r.brand)}</div>
+    ${(C[r.n]||[]).map(t=>`<div class="w6t">🏆 ${esc(t)}</div>`).join("")}
+    <dl>${r.faction?`<dt>Group</dt><dd>${esc(r.faction)}</dd>`:""}${r.finisher?`<dt>Finisher</dt><dd>${esc(r.finisher)}</dd>`:""}${fs.length?`<dt>Feud</dt><dd>${fs.map(f=>`<button class="w6n" data-w6f="${esc(f.id)}">${esc(f.title)}</button>`).join(", ")}</dd>`:""}</dl>
+    ${r.status?`<div class="w6st">${esc(r.status)}</div>`:""}</div>`;}).join(""):`<div class="empty-state" style="grid-column:1/-1"><b>No matches for “${esc(w6Q)}”</b><span>Try a name, group, finisher or title.</span></div>`;
+  const n=$("#w6RNote");if(n)n.textContent=F.wwe.roster.note||"";}
+function w6HistPick(){const H=window.WWE_HIST||[];if(!H.length)return null;const t=ctNow();const md=`${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;
+  const today=H.filter(h=>h[0]===md);if(today.length)return {lab:"On this day",items:today};
+  const dist=h=>{const [m,d]=h[0].split("-").map(Number);const a=new Date(t.getFullYear(),m-1,d);let x=Math.round((a-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);if(x>183)x-=365;if(x<-183)x+=365;return x;};
+  const near=H.map(h=>[dist(h),h]).filter(x=>Math.abs(x[0])<=21).sort((a,b)=>Math.abs(a[0])-Math.abs(b[0])).slice(0,3);
+  return near.length?{lab:"This time of year",items:near.map(x=>x[1]),rel:near.map(x=>x[0])}:null;}
+function renderWweHist(){const el=$("#wweHist");if(!el)return;const P=w6HistPick();if(!P){el.hidden=true;return;}el.hidden=false;
+  const fmt=h=>{const [m,d]=h[0].split("-").map(Number);return new Date(h[1],m-1,d).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});};
+  el.innerHTML=`<h3>This day in WWE history <span class="tag">${esc(P.lab)}</span></h3>${P.items.map((h,i)=>`<div class="w6h"><div class="y">${h[1]}</div><div><b>${esc(h[2])}</b><p>${esc(h[3])}</p><small class="dim">${esc(fmt(h))}${P.rel?` · ${P.rel[i]===0?"today":P.rel[i]>0?P.rel[i]+" days from now":Math.abs(P.rel[i])+" days ago"}`:""}</small></div></div>`).join("")}`;}
+function w6Go(hash,id){location.hash=hash;setTimeout(()=>{const x=document.getElementById(id);if(x){x.scrollIntoView({behavior:"smooth",block:"center"});x.classList.add("w6flash");setTimeout(()=>x.classList.remove("w6flash"),1600);}},120);}
+function initWWE6(){
+  const all=()=>{[renderFeuds,renderRoster,renderWweHist].forEach(f=>{try{f();}catch(e){console.error(e)}});};all();
+  document.addEventListener("click",e=>{const s=e.target.closest("#w6FBrand button");if(s){w6Brand=s.dataset.v;$$("#w6FBrand button").forEach(b=>b.classList.toggle("on",b===s));renderFeuds();return;}
+    const r=e.target.closest("#w6RBrand button");if(r){w6RBrand=r.dataset.v;$$("#w6RBrand button").forEach(b=>b.classList.toggle("on",b===r));renderRoster();return;}
+    const f=e.target.closest("[data-w6f]");if(f){w6Brand="all";$$("#w6FBrand button").forEach(b=>b.classList.toggle("on",b.dataset.v==="all"));renderFeuds();w6Go("wwe-feuds","feud-"+f.dataset.w6f);return;}
+    const n=e.target.closest("[data-w6r]");if(n){w6RBrand="all";w6Q="";const i=$("#w6Q");if(i)i.value="";$$("#w6RBrand button").forEach(b=>b.classList.toggle("on",b.dataset.v==="all"));renderRoster();w6Go("wwe-roster","ros-"+n.dataset.w6r.replace(/\W+/g,"-"));}});
+  const q=$("#w6Q");if(q)q.addEventListener("input",()=>{w6Q=q.value;renderRoster();});
+  const _gi=gsIndex;gsIndex=function(){const I=_gi();const add=(type,label,sub,act)=>I.push({type,label,sub:sub||"",act,k:(label+" "+(sub||"")).toLowerCase()});
+    try{(F.wwe.roster.items||[]).forEach(r=>add("Superstar",r.n,[r.brand,r.faction,r.finisher].filter(Boolean).join(" · "),()=>w6Go("wwe-roster","ros-"+r.n.replace(/\W+/g,"-"))));}catch(e){}
+    try{(F.wwe.feuds||[]).forEach(f=>add("WWE feud",f.title,f.stakes,()=>w6Go("wwe-feuds","feud-"+f.id)));}catch(e){}
+    try{(window.WWE_HIST||[]).forEach(h=>add("WWE history",h[2],`${h[1]} · ${h[3]}`,()=>location.hash="wwe-news"));}catch(e){}
+    return I;};
+  setInterval(()=>{try{renderWweHist();}catch(e){}},36e5);}
+
 function boot(){
   window.SWDATA={ARCHIVE,BLADES,FIN};
   addBanners();
@@ -5371,6 +5452,7 @@ function boot(){
   try{lavWire6();}catch(e){console.error(e)}
   try{initFeat4();}catch(e){console.error(e)}
   try{initUX5();}catch(e){console.error(e)}
+  try{initWWE6();}catch(e){console.error(e)}
   try{initPhone();renderMyDay();renderWatch();renderTrophies();Store.onChange(()=>{try{renderTrophies();}catch(e){}});window.addEventListener("hashchange",()=>{try{refreshBanners();}catch(e){}if((location.hash||"#home").startsWith("#home"))try{renderTrophies();}catch(e){}});}catch(e){console.error(e)}
   ["nfl","sw","vg","wwe"].forEach(k=>{renderBest(k);startQuiz(k);});
   if(window.FRANCH){["bl","gta","ac"].forEach(k=>{TRIVIA[k]=FRANCH[k].trivia;renderFranchise(k);});}

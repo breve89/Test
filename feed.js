@@ -5940,7 +5940,7 @@ window.FEED={
    }
   ],
   "champions": {
-   "asOf": "2026-11-17",
+   "asOf": "2026-12-04",
    "sources": [
     {
      "name": "WWE.com",
@@ -6032,10 +6032,10 @@ window.FEED={
       },
       {
        "title": "WWE Women's Tag Team Championship",
-       "holder": "Michin & B-Fab",
-       "since": "2026-10-23",
-       "event": "SmackDown",
-       "note": "Defended on all brands"
+       "holder": "Alexa Bliss & Tatum Paxley",
+       "since": "2026-11-27",
+       "event": "SmackDown (beat Michin & B-Fab)",
+       "note": "Charlotte Flair is defending in Bliss's place while she's injured"
       }
      ]
     },
@@ -6088,6 +6088,663 @@ window.FEED={
     {
      "name": "Fightful",
      "url": "https://www.fightful.com/wrestling/wwe-announces-date-for-wwe-royal-rumble-2027"
+    }
+   ]
+  },
+  "feuds": [
+   {
+    "id": "zayn-owens",
+    "title": "Sami Zayn vs. Kevin Owens",
+    "stakes": "Undisputed WWE Championship",
+    "brand": "SmackDown",
+    "a": [
+     "Sami Zayn"
+    ],
+    "b": [
+     "Kevin Owens"
+    ],
+    "heading": {
+     "event": "Wrestlepalooza: Perth",
+     "date": "2026-12-12T05:00:00-06:00"
+    },
+    "summary": "Former best friends turned rivals. Owens earned his title shot, and the match is official for Perth.",
+    "beats": [
+     {
+      "date": "2026-11-27",
+      "show": "SmackDown",
+      "text": "Zayn and Gunther face Owens and Finn Bálor in the main event as the champion's challengers circle.",
+      "url": "https://www.wwe.com/shows/smackdown/2026-11-27"
+     },
+     {
+      "date": "2026-12-04",
+      "show": "SmackDown",
+      "text": "Nick Aldis makes Zayn vs. Owens for the WWE Championship at Wrestlepalooza.",
+      "url": "https://www.si.com/fannation/wrestling/wwe/wwe-smackdown-results-dec4"
+     },
+     {
+      "date": "2026-12-04",
+      "show": "SmackDown",
+      "text": "Owens helps Cody Rhodes and Penta beat Zayn and Johnny Gargano in the main event.",
+      "url": "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results/"
+     }
+    ]
+   },
+   {
+    "id": "gunther-balor",
+    "title": "Gunther vs. Finn Bálor",
+    "stakes": "Singles match",
+    "brand": "SmackDown",
+    "a": [
+     "Gunther"
+    ],
+    "b": [
+     "Finn Bálor"
+    ],
+    "heading": {
+     "event": "Wrestlepalooza: Perth",
+     "date": "2026-12-12T05:00:00-06:00"
+    },
+    "summary": "Their issues spilled over from the Zayn–Owens fight, so Aldis booked them one-on-one.",
+    "beats": [
+     {
+      "date": "2026-11-27",
+      "show": "SmackDown",
+      "text": "Gunther teams with Zayn against Bálor and Owens in the main event.",
+      "url": "https://www.wwe.com/shows/smackdown/2026-11-27"
+     },
+     {
+      "date": "2026-12-04",
+      "show": "SmackDown",
+      "text": "Aldis says their issues must be settled first; Bálor accepts the match for Perth.",
+      "url": "https://www.si.com/fannation/wrestling/wwe/wwe-smackdown-results-dec4"
+     }
+    ]
+   },
+   {
+    "id": "page-gable",
+    "title": "Ethan Page vs. Chad Gable",
+    "stakes": "Intercontinental Championship",
+    "brand": "Raw",
+    "a": [
+     "Ethan Page"
+    ],
+    "b": [
+     "Chad Gable"
+    ],
+    "heading": {
+     "event": "Wrestlepalooza: Perth",
+     "date": "2026-12-12T05:00:00-06:00"
+    },
+    "summary": "Page took the title from Gable on Nov. 2; Gable gets his rematch in Perth.",
+    "beats": [
+     {
+      "date": "2026-11-02",
+      "show": "Raw",
+      "text": "Page beats Gable to win the Intercontinental title."
+     },
+     {
+      "date": "2026-11-23",
+      "show": "Raw",
+      "text": "Page retains over Rey Fenix on the final Raw before Survivor Series.",
+      "url": "https://www.wwe.com/shows/raw/2026-11-23"
+     },
+     {
+      "date": "2026-11-30",
+      "show": "Raw",
+      "text": "Page vs. Gable becomes the first match announced for Wrestlepalooza.",
+      "url": "https://www.wwe.com/shows/raw/2026-11-30"
+     }
+    ]
+   },
+   {
+    "id": "rhodes-punk",
+    "title": "Cody Rhodes vs. CM Punk",
+    "stakes": "Fallout from Team USA's loss",
+    "brand": "SmackDown",
+    "a": [
+     "Cody Rhodes"
+    ],
+    "b": [
+     "CM Punk",
+     "Seth Rollins"
+    ],
+    "heading": null,
+    "summary": "Team USA fell apart at Survivor Series, and Punk blames Rhodes. Punk and Rollins can't stand each other either.",
+    "beats": [
+     {
+      "date": "2026-11-23",
+      "show": "Raw",
+      "text": "Punk walks out on Team USA; Seth Rollins returns to take his place.",
+      "url": "https://www.wwe.com/shows/raw/2026-11-23"
+     },
+     {
+      "date": "2026-11-28",
+      "show": "Survivor Series",
+      "text": "Team Mexico beats Team USA. Baron Corbin attacks Rhodes to help eliminate him, and Punk and Rollins bicker; Penta is sole survivor.",
+      "url": "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results/"
+     },
+     {
+      "date": "2026-12-04",
+      "show": "SmackDown",
+      "text": "Punk confronts Rhodes over the loss.",
+      "url": "https://wrestlepurists.com/wwe-smackdown-results-december-4-2026-cm-punk-confronts-cody-rhodes-charlotte-flair-replaces-alexa-bliss/"
+     }
+    ]
+   },
+   {
+    "id": "bloodline-946",
+    "title": "The Bloodline vs. 946",
+    "stakes": "Faction war",
+    "brand": "Raw",
+    "a": [
+     "Roman Reigns",
+     "Jacob Fatu",
+     "Jimmy Uso",
+     "Jey Uso",
+     "Solo Sikoa"
+    ],
+    "b": [
+     "Royce Keys",
+     "Carmelo Hayes",
+     "Cruz Montana",
+     "Bronco Nima",
+     "Lucien Price"
+    ],
+    "heading": null,
+    "summary": "The Bloodline won WarGames, but 946 keeps ambushing Reigns.",
+    "beats": [
+     {
+      "date": "2026-11-23",
+      "show": "Raw",
+      "text": "The Bloodline and 946 brawl ahead of WarGames.",
+      "url": "https://www.wwe.com/shows/raw/2026-11-23"
+     },
+     {
+      "date": "2026-11-28",
+      "show": "Survivor Series",
+      "text": "Reigns spears Lucien Price to win WarGames; 946 handcuffs Reigns to the cage and beats down his family afterward.",
+      "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis"
+     },
+     {
+      "date": "2026-11-30",
+      "show": "Raw",
+      "text": "946 puts Reigns through the announce table to close Raw.",
+      "url": "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/"
+     }
+    ]
+   },
+   {
+    "id": "womens-tag",
+    "title": "Flair & Paxley vs. Irresistible Forces",
+    "stakes": "WWE Women's Tag Team Championship",
+    "brand": "SmackDown",
+    "a": [
+     "Charlotte Flair",
+     "Tatum Paxley"
+    ],
+    "b": [
+     "Nia Jax",
+     "Lash Legend"
+    ],
+    "heading": null,
+    "summary": "With Alexa Bliss out, Flair stepped in beside Paxley, and Nia Jax and Lash Legend went right after them.",
+    "beats": [
+     {
+      "date": "2026-11-27",
+      "show": "SmackDown",
+      "text": "Bliss and Paxley win back the Women's Tag titles from Michin and B-Fab.",
+      "url": "https://www.wwe.com/shows/smackdown/2026-11-27"
+     },
+     {
+      "date": "2026-11-28",
+      "show": "Survivor Series",
+      "text": "Team Flair wins women's WarGames when Stephanie Vaquer pins Jade Cargill.",
+      "url": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis"
+     },
+     {
+      "date": "2026-12-04",
+      "show": "SmackDown",
+      "text": "Flair says Bliss is out indefinitely and steps in; Paxley loses to Jacy Jayne, then Nia Jax and Lash Legend lay out Flair and Paxley.",
+      "url": "https://www.cagesideseats.com/wwe/490181/wwe-smackdown-results-live-discussion-dec-4-2026-cody-pays-the-piper"
+     }
+    ]
+   },
+   {
+    "id": "waller-rook",
+    "title": "Grayson Waller vs. Mason Rook",
+    "stakes": "NXT Championship",
+    "brand": "NXT",
+    "a": [
+     "Grayson Waller"
+    ],
+    "b": [
+     "Mason Rook"
+    ],
+    "heading": {
+     "event": "NXT TLC",
+     "date": "2026-12-12T19:00:00-06:00",
+     "tbaTime": true
+    },
+    "summary": "Rook gets his title shot at TLC.",
+    "beats": [
+     {
+      "date": "2026-12-01",
+      "show": "NXT",
+      "text": "Waller vs. Rook is set for the NXT title at TLC.",
+      "url": "https://www.wrestlingnewssource.com/news/101089/WWE-NXT-Results-December-1-2026/"
+     }
+    ]
+   },
+   {
+    "id": "drake-fatu",
+    "title": "Jackson Drake vs. Zilla Fatu",
+    "stakes": "NXT North American Championship",
+    "brand": "NXT",
+    "a": [
+     "Jackson Drake"
+    ],
+    "b": [
+     "Zilla Fatu"
+    ],
+    "heading": {
+     "event": "NXT TLC",
+     "date": "2026-12-12T19:00:00-06:00",
+     "tbaTime": true
+    },
+    "summary": "Fatu earned his shot by winning a Fatal 4-Way.",
+    "beats": [
+     {
+      "date": "2026-12-01",
+      "show": "NXT",
+      "text": "Fatu wins a Fatal 4-Way to earn a North American title match at TLC.",
+      "url": "https://www.wwe.com/shows/wwenxt/2026-12-01"
+     }
+    ]
+   }
+  ],
+  "roster": {
+   "asOf": "2026-12-04",
+   "note": "Brand is where each Superstar most recently appeared on TV in our sources; blank means it's not confirmed. Bronson Reed (1988–2026) is remembered.",
+   "items": [
+    {
+     "n": "Roman Reigns",
+     "brand": "Raw",
+     "faction": "The Bloodline",
+     "finisher": "Spear"
+    },
+    {
+     "n": "Jey Uso",
+     "brand": "",
+     "faction": "The Bloodline",
+     "finisher": "Spear"
+    },
+    {
+     "n": "Jimmy Uso",
+     "brand": "",
+     "faction": "The Bloodline",
+     "finisher": "Uso Splash"
+    },
+    {
+     "n": "Jacob Fatu",
+     "brand": "",
+     "faction": "The Bloodline",
+     "finisher": ""
+    },
+    {
+     "n": "Solo Sikoa",
+     "brand": "",
+     "faction": "The Bloodline",
+     "finisher": "Samoan Spike"
+    },
+    {
+     "n": "Royce Keys",
+     "brand": "Raw",
+     "faction": "946",
+     "finisher": ""
+    },
+    {
+     "n": "Carmelo Hayes",
+     "brand": "Raw",
+     "faction": "946",
+     "finisher": "Nothing But Net"
+    },
+    {
+     "n": "Cruz Montana",
+     "brand": "Raw",
+     "faction": "946",
+     "finisher": ""
+    },
+    {
+     "n": "Bronco Nima",
+     "brand": "Raw",
+     "faction": "946",
+     "finisher": ""
+    },
+    {
+     "n": "Lucien Price",
+     "brand": "Raw",
+     "faction": "946",
+     "finisher": ""
+    },
+    {
+     "n": "Liv Morgan",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "Oblivion"
+    },
+    {
+     "n": "Becky Lynch",
+     "brand": "",
+     "faction": "",
+     "finisher": "Manhandle Slam"
+    },
+    {
+     "n": "Ethan Page",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "Ego's Edge"
+    },
+    {
+     "n": "Chad Gable",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "Chaos Theory"
+    },
+    {
+     "n": "IYO SKY",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "Over the Moonsault"
+    },
+    {
+     "n": "Sol Ruca",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "Sol Snatcher"
+    },
+    {
+     "n": "Penta",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "Mexican Destroyer"
+    },
+    {
+     "n": "Je'Von Evans",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Rey Mysterio",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "619",
+     "status": "Retirement tour starts Jan. 4, 2027; final match June 12, 2027"
+    },
+    {
+     "n": "Rey Fenix",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "El Grande Americano",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Dragon Lee",
+     "brand": "",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Seth Rollins",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "The Stomp"
+    },
+    {
+     "n": "CM Punk",
+     "brand": "Raw",
+     "faction": "",
+     "finisher": "GTS"
+    },
+    {
+     "n": "Cody Rhodes",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Cross Rhodes"
+    },
+    {
+     "n": "Sami Zayn",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Helluva Kick"
+    },
+    {
+     "n": "Kevin Owens",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Stunner"
+    },
+    {
+     "n": "Gunther",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Powerbomb"
+    },
+    {
+     "n": "Finn Bálor",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Coup de Grâce"
+    },
+    {
+     "n": "Johnny Gargano",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "One Final Beat"
+    },
+    {
+     "n": "Damian Priest",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "South of Heaven"
+    },
+    {
+     "n": "Trick Williams",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Trick Shot"
+    },
+    {
+     "n": "LA Knight",
+     "brand": "",
+     "faction": "",
+     "finisher": "BFT"
+    },
+    {
+     "n": "Baron Corbin",
+     "brand": "",
+     "faction": "",
+     "finisher": "End of Days"
+    },
+    {
+     "n": "Tama Tonga",
+     "brand": "SmackDown",
+     "faction": "The MFTs",
+     "finisher": ""
+    },
+    {
+     "n": "Talla Tonga",
+     "brand": "SmackDown",
+     "faction": "The MFTs",
+     "finisher": ""
+    },
+    {
+     "n": "Tiffany Stratton",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Prettiest Moonsault Ever"
+    },
+    {
+     "n": "Jacy Jayne",
+     "brand": "SmackDown",
+     "faction": "Fatal Influence",
+     "finisher": "Rolling Encore"
+    },
+    {
+     "n": "Fallon Henley",
+     "brand": "SmackDown",
+     "faction": "Fatal Influence",
+     "finisher": ""
+    },
+    {
+     "n": "Lainey Reid",
+     "brand": "SmackDown",
+     "faction": "Fatal Influence",
+     "finisher": ""
+    },
+    {
+     "n": "Charlotte Flair",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Natural Selection"
+    },
+    {
+     "n": "Alexa Bliss",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Sister Abigail",
+     "status": "Out indefinitely with an injury from women's WarGames"
+    },
+    {
+     "n": "Tatum Paxley",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Nia Jax",
+     "brand": "SmackDown",
+     "faction": "Irresistible Forces",
+     "finisher": "Annihilator"
+    },
+    {
+     "n": "Lash Legend",
+     "brand": "SmackDown",
+     "faction": "Irresistible Forces",
+     "finisher": ""
+    },
+    {
+     "n": "Jade Cargill",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Jaded"
+    },
+    {
+     "n": "Michin",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Eat Defeat"
+    },
+    {
+     "n": "B-Fab",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Chelsea Green",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": "Unprettier"
+    },
+    {
+     "n": "Paige",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Blake Monroe",
+     "brand": "SmackDown",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Stephanie Vaquer",
+     "brand": "",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Bayley",
+     "brand": "",
+     "faction": "",
+     "finisher": "Rose Plant"
+    },
+    {
+     "n": "Grayson Waller",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Mason Rook",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Kelani Jordan",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Kendal Grey",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Jackson Drake",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Zilla Fatu",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Zaria",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Izzi Dame",
+     "brand": "NXT",
+     "faction": "",
+     "finisher": ""
+    },
+    {
+     "n": "Brad Baylor",
+     "brand": "NXT",
+     "faction": "The Vanity Project",
+     "finisher": ""
+    },
+    {
+     "n": "Ricky Smokes",
+     "brand": "NXT",
+     "faction": "The Vanity Project",
+     "finisher": ""
     }
    ]
   }
