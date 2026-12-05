@@ -6367,10 +6367,10 @@ window.FEED={
   "city": "Chatham, IL",
   "lat": 39.6762,
   "lon": -89.704,
-  "asOf": "2026-12-03T07:15:00-06:00",
+  "asOf": "2026-12-04T07:15:00-06:00",
   "now": {
-   "temp": 47,
-   "cond": "Mostly cloudy"
+   "temp": 53,
+   "cond": "Partly sunny"
   },
   "days": [
    [
@@ -6773,5 +6773,15 @@ window.FEED={
    "note": "Season 2 · Episode 6 is out now; new episodes Fridays on Paramount+ Premium · finale Jan 1",
    "url": "https://www.paramountplus.com/"
   }
- }
+ },
+ "upcoming": [
+  {
+   "t": "The Game Awards",
+   "time": "2026-12-10T18:30:00-06:00",
+   "icon": "🏆",
+   "go": "games-news",
+   "cls": "vg",
+   "url": "https://thegameawards.com/news/tga-returns-december-10-2026"
+  }
+ ]
 };
