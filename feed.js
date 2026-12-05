@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-03T22:35:00-06:00",
+ "updated": "2026-12-04T22:20:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -4357,6 +4357,17 @@ window.FEED={
   ],
   "news": [
    {
+    "date": "2026-12-04",
+    "title": "Patriots rule out Maye, Barmore and Davis vs. Bills",
+    "summary": "Mike Vrabel ruled out Drake Maye, Christian Barmore and Carlton Davis III for Sunday. Christian Elliss and Romeo Doubs are among six players listed as questionable, and Tommy DeVito starts again. Buffalo has nobody ruled out.",
+    "source": "Patriots.com",
+    "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills",
+    "teams": [
+     "NE",
+     "BUF"
+    ]
+   },
+   {
     "date": "2026-12-03",
     "title": "Chiefs edge Rams 17-10 on Thursday night",
     "summary": "Kenneth Walker III scored the go-ahead touchdown early in the fourth quarter and Chris Jones had two sacks as Kansas City moved to 9-3. Patrick Mahomes threw for 315 yards but was intercepted twice; the Rams fell to 7-5.",
@@ -4399,16 +4410,6 @@ window.FEED={
     "url": "https://nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2",
     "teams": [
      "SF"
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "title": "Will Campbell and Carlton Davis III back at Patriots practice",
-    "summary": "Both starters returned as limited participants Thursday. Drake Maye, Christian Barmore and Christian Elliss sat out again, and center Jared Wilson joined the report with an elbow injury.",
-    "source": "Patriots.com / Pats Pulpit",
-    "url": "https://www.patspulpit.com/new-england-patriots-news/146046/patriots-vs-bills-thursday-injury-report-will-campbell-carlton-davis-iii-return-limited-participants",
-    "teams": [
-     "NE"
     ]
    },
    {
@@ -4832,14 +4833,14 @@ window.FEED={
    }
   ],
   "injuries": {
-   "asOf": "2026-12-03",
+   "asOf": "2026-12-04",
    "NE": [
     [
      "Drake Maye",
      "QB",
      "Fibula",
-     "DNP Thu",
-     "Still recovering from a fractured fibula; DeVito expected to start"
+     "OUT",
+     "Fractured right fibula; Tommy DeVito makes his second straight start"
     ],
     [
      "Will Campbell",
@@ -4866,29 +4867,29 @@ window.FEED={
      "Christian Barmore",
      "DT",
      "Knee",
-     "DNP Thu",
-     ""
+     "OUT",
+     "Same knee he has played through; sat out all week"
     ],
     [
      "Carlton Davis III",
      "CB",
      "Knee",
-     "Limited Thu",
-     "Returned to practice; hasn't played a defensive snap since mid-November"
+     "OUT",
+     "Practiced on a limited basis but still ramping up"
     ],
     [
      "Christian Elliss",
      "LB",
      "Foot",
-     "DNP Thu",
-     ""
+     "Questionable",
+     "Returned to practice Friday"
     ],
     [
      "Romeo Doubs",
      "WR",
      "Shoulder",
-     "Limited Wed",
-     "Practicing while designated to return from IR"
+     "Questionable",
+     "Practiced fully Friday; must be activated from IR by Saturday"
     ],
     [
      "Mack Hollins",
@@ -5000,12 +5001,16 @@ window.FEED={
    ],
    "sources": [
     {
-     "name": "Patriots.com Week 13 injury report",
-     "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
+     "name": "Patriots.com injury report analysis",
+     "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
     },
     {
-     "name": "Pats Pulpit (Thursday report)",
-     "url": "https://www.patspulpit.com/new-england-patriots-news/146046/patriots-vs-bills-thursday-injury-report-will-campbell-carlton-davis-iii-return-limited-participants"
+     "name": "Pats Pulpit (Friday report)",
+     "url": "https://www.patspulpit.com/new-england-patriots-news/146134/patriots-vs-bills-friday-injury-report-three-out-christian-elliss-romeo-doubs-questionable"
+    },
+    {
+     "name": "NBC Sports / PFT",
+     "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-rule-out-christian-barmore-carlton-davis"
     }
    ],
    "BUF": [],
@@ -5158,7 +5163,7 @@ window.FEED={
   "gameday": {
    "game": "BUF@NE",
    "venue": "Gillette Stadium, Foxborough, MA",
-   "weather": "Foxborough Sunday: high 54°, low 34°, mostly dry during the game (10% chance); rain arrives Sunday night",
+   "weather": "Foxborough Sunday: high 55°, low 35°, cloudy and mostly dry during the game (10% chance); rain arrives Sunday night",
    "line": "Patriots are double-digit home underdogs",
    "keys": [
     "Tommy DeVito makes his second straight start with Drake Maye out (fractured right fibula).",
@@ -5752,11 +5757,18 @@ window.FEED={
  "wwe": {
   "news": [
    {
-    "date": "2026-12-03",
-    "title": "SmackDown Friday: first show after Survivor Series",
-    "summary": "Live from Grand Rapids, Michigan, with Cody Rhodes, CM Punk and Tiffany Stratton advertised.",
-    "source": "WWE.com",
-    "url": "https://www.wwe.com/shows/smackdown"
+    "date": "2026-12-04",
+    "title": "SmackDown: Zayn vs. Owens set for Wrestlepalooza",
+    "summary": "Nick Aldis made Sami Zayn vs. Kevin Owens for the WWE Championship and Gunther vs. Finn Balor in Perth. Cody Rhodes and Penta beat Johnny Gargano and Sami Zayn, and Jacy Jayne retained the Women's U.S. title over Tatum Paxley.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/fannation/wrestling/wwe/wwe-smackdown-results-dec4"
+   },
+   {
+    "date": "2026-12-04",
+    "title": "Alexa Bliss out indefinitely; Charlotte Flair steps in",
+    "summary": "Charlotte Flair said Bliss is out indefinitely with an injury from Women's WarGames, so Flair will defend the Women's Tag Team titles alongside Tatum Paxley.",
+    "source": "Sports Illustrated",
+    "url": "https://www.si.com/fannation/wrestling/wwe/wwe-smackdown-results-dec4"
    },
    {
     "date": "2026-12-01",
@@ -5885,12 +5897,22 @@ window.FEED={
     "venue": "RAC Arena",
     "city": "Perth, Australia",
     "watch": "ESPN (US, Unlimited plan) · Netflix (international)",
-    "note": "Starts 6 AM ET / 5 AM CT Saturday on the ESPN app. More matches to be announced.",
+    "note": "Starts 6 AM ET / 5 AM CT Saturday on the ESPN app. Tiffany Stratton will also defend the Women's Championship; opponent not yet named.",
     "matches": [
      {
       "title": "Intercontinental Championship",
       "a": "Ethan Page (c)",
       "b": "Chad Gable"
+     },
+     {
+      "title": "WWE Championship",
+      "a": "Sami Zayn (c)",
+      "b": "Kevin Owens"
+     },
+     {
+      "title": "Singles match",
+      "a": "Gunther",
+      "b": "Finn Balor"
      }
     ],
     "source": "WWE.com",
@@ -6352,68 +6374,68 @@ window.FEED={
   },
   "days": [
    [
-    "2026-12-03",
-    "drizzle",
-    62,
-    47,
-    22,
-    16
-   ],
-   [
     "2026-12-04",
-    "cloudy",
+    "partly cloudy",
     61,
     51,
-    15,
-    22
+    20,
+    21
    ],
    [
     "2026-12-05",
     "cloudy",
-    57,
-    51,
+    56,
+    50,
     15,
-    7
+    9
    ],
    [
     "2026-12-06",
     "rain",
-    55,
-    39,
+    52,
+    31,
     85,
-    23
+    20
    ],
    [
     "2026-12-07",
     "clear",
-    44,
-    29,
+    46,
+    28,
     0,
-    18
+    15
    ],
    [
     "2026-12-08",
     "clear",
-    45,
-    29,
+    49,
+    28,
     0,
-    7
+    17
    ],
    [
     "2026-12-09",
-    "partly_cloudy",
-    46,
-    32,
-    10,
+    "partly cloudy",
+    52,
+    30,
+    5,
     11
    ],
    [
     "2026-12-10",
-    "clear",
-    47,
+    "sleet",
+    49,
     34,
-    0,
-    31
+    15,
+    26
+   ],
+   [
+    "2026-12-11",
+    "clear",
+    53,
+    34,
+    15,
+    32
    ]
   ],
   "gas": {
@@ -6686,6 +6708,58 @@ window.FEED={
       "Kim Basinger, actress"
      ]
     ]
+   },
+   "12-09": {
+    "events": [
+     [
+      1965,
+      "\"A Charlie Brown Christmas\" premieres on CBS."
+     ],
+     [
+      1979,
+      "Scientists certify that smallpox has been eradicated worldwide."
+     ],
+     [
+      1992,
+      "U.S. troops land in Somalia for Operation Restore Hope."
+     ]
+    ],
+    "births": [
+     [
+      1953,
+      "John Malkovich, actor"
+     ],
+     [
+      1957,
+      "Donny Osmond, singer"
+     ]
+    ]
+   },
+   "12-10": {
+    "events": [
+     [
+      1901,
+      "The first Nobel Prizes are awarded in Stockholm."
+     ],
+     [
+      1898,
+      "The Treaty of Paris ends the Spanish-American War."
+     ],
+     [
+      1948,
+      "The UN adopts the Universal Declaration of Human Rights."
+     ]
+    ],
+    "births": [
+     [
+      1815,
+      "Ada Lovelace, mathematician"
+     ],
+     [
+      1830,
+      "Emily Dickinson, poet"
+     ]
+    ]
    }
   }
  },
@@ -6693,10 +6767,10 @@ window.FEED={
   "dexter": {
    "title": "Dexter: Resurrection",
    "next": {
-    "date": "2026-12-04",
-    "title": "Season 2, Episode 6"
+    "date": "2026-12-11",
+    "title": "Season 2, Episode 7"
    },
-   "note": "Season 2 · new episodes Fridays on Paramount+ · finale Jan 1",
+   "note": "Season 2 · Episode 6 is out now; new episodes Fridays on Paramount+ Premium · finale Jan 1",
    "url": "https://www.paramountplus.com/"
   }
  }
