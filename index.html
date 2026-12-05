@@ -1706,6 +1706,30 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
 @media (max-width:700px){.w6grid{grid-template-columns:1fr}.w6vs{grid-template-columns:1fr;text-align:center}.w6vs>div:last-child{text-align:center}}
 @media (prefers-reduced-motion:reduce){.w6flash{animation:none;outline:3px solid var(--wwe,#d4202a)}}
 </style>
+<style id="ch7css">
+.icgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.icgrid>.wide{grid-column:1/-1}.icgrid>[hidden]{display:none}
+@media (max-width:860px){.icgrid{grid-template-columns:1fr}}
+.icc .ich{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}.icc .ich h3{margin:0 0 2px}.icc .ich .sp{flex:1}
+.icstats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 2px}.icstats>div{flex:1;min-width:96px;padding:8px 10px;border-radius:10px;background:var(--panel2);border:1px solid var(--line)}
+.icstats b{display:block;font-size:18px;font-variant-numeric:tabular-nums}.icstats small{color:var(--muted);font-size:11.5px}
+.icbody{position:relative;margin-top:10px;min-height:60px}
+.icsvg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.icsvg .icg{stroke:var(--line);stroke-width:1}.icsvg .icg.z{stroke:color-mix(in srgb,var(--muted) 55%,transparent)}
+.icsvg text{font:500 11px Inter,system-ui,sans-serif;fill:var(--muted);font-variant-numeric:tabular-nums}.icsvg .icy{text-anchor:end}.icsvg .icx{text-anchor:middle}
+.icsvg .icgd{stroke:var(--text);stroke-opacity:.35;stroke-width:1;stroke-dasharray:3 3}
+.icsvg .icref{stroke-width:1.2;stroke-dasharray:6 4;opacity:.8}.icsvg .icrl{text-anchor:end;font-size:10.5px;font-weight:600}
+.ictip{position:absolute;z-index:5;pointer-events:none;min-width:150px;max-width:260px;padding:8px 10px;border-radius:10px;background:var(--panel);border:1px solid var(--line);box-shadow:0 10px 28px rgba(0,0,0,.18);font-size:12.5px}
+.ictip>b{display:block;margin-bottom:4px}.ictip div{display:flex;align-items:center;gap:6px}.ictip div span{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.ictip i{width:9px;height:9px;border-radius:3px;flex:0 0 auto}.ictip small{display:block;margin-top:4px;color:var(--muted)}
+html[data-theme=glass] .ictip{background:rgba(255,255,255,.96)}
+.icleg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.icleg button{display:inline-flex;align-items:center;gap:6px;font:500 12px Inter,system-ui,sans-serif;padding:4px 9px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text);cursor:pointer}
+.icleg i{width:10px;height:10px;border-radius:3px;background:var(--c)}.icleg button.off{opacity:.45}.icleg button.off i{background:transparent;border:1.5px solid var(--c)}
+.icnote{margin-top:8px}.icempty{padding:22px 8px;text-align:center;color:var(--muted);font-size:13px}
+.ichb{display:flex;flex-direction:column;gap:5px}.ichr{display:grid;grid-template-columns:minmax(70px,34%) 1fr auto;gap:10px;align-items:center;font-size:12.5px;padding:2px 4px;border-radius:6px}
+.ichr .l{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ichr .b{height:12px;border-radius:99px;background:var(--panel2);overflow:hidden}.ichr .b i{display:block;height:100%;border-radius:inherit}
+.ichr .v{font-weight:650;font-variant-numeric:tabular-nums;min-width:40px;text-align:right}.ichr.hl{background:color-mix(in srgb,#e5484d 12%,transparent);font-weight:700}.ichr:hover{background:var(--panel2)}
+.chhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 12px}.chhead h3{margin:0}
+</style>
 </head>
 <body>
 <header>
@@ -1773,13 +1797,14 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
 <!-- WORK -->
 <section class="tab" id="t-work">
   <div class="tabhead"><h2>Work</h2><span class="sub">Controls tech · Daintree · wiring simulator, raise file, calls, OT and team</span></div>
+  <div class="icgrid" style="margin-bottom:16px"><div id="chWkLoad"></div><div id="chWkOT"></div></div>
   <div id="workFull"></div>
 </section>
 
 <!-- NFL -->
 <section class="tab" id="t-nfl">
   <div class="tabhead"><h2 style="color:var(--nfl)">NFL</h2><span class="sub" id="nflWeek"></span>
-    <div class="row" style="margin-left:auto;gap:12px"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="nfl"><option value="overview">Team overview</option><option value="gameday">Game day</option><option value="scores">Games & scores</option><option value="playoffs">Playoff tracker</option><option value="picks">My picks</option><option value="insiders">Insiders</option><option value="injuries">Injuries & depth chart</option><option value="draft">Draft order</option><option value="fantasy">Fantasy helper</option><option value="stats">Stats</option><option value="trivia">Trivia</option></select></div>
+    <div class="row" style="margin-left:auto;gap:12px"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="nfl"><option value="overview">Team overview</option><option value="charts">📈 Charts</option><option value="gameday">Game day</option><option value="scores">Games & scores</option><option value="playoffs">Playoff tracker</option><option value="picks">My picks</option><option value="insiders">Insiders</option><option value="injuries">Injuries & depth chart</option><option value="draft">Draft order</option><option value="fantasy">Fantasy helper</option><option value="stats">Stats</option><option value="trivia">Trivia</option></select></div>
     <div class="teamsel"><span class="small muted">Team</span><select id="teamSel"></select><button class="btn sm" id="favBtn" title="Use this team on the Home screen"></button></div></div>
   </div>
   <div class="subp" data-tab="nfl" data-sub="overview">
@@ -1799,6 +1824,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
   </div>
   </div>
   <div class="subp" data-tab="nfl" data-sub="scores"><div class="card"><div class="row" style="gap:8px;flex-wrap:wrap"><h3 style="margin:0">Games & scores</h3><span class="sp"></span><button class="btn sm" id="wkPrev">‹</button><b id="wkLbl" style="min-width:150px;text-align:center"></b><button class="btn sm" id="wkNext">›</button></div><div class="small dim" id="wkSum" style="margin:6px 0 12px"></div><div id="wkGames"></div><div class="small dim" style="margin-top:12px">Scores update with each refresh, every few hours. For live play-by-play, use the NFL or ESPN app.</div></div></div>
+  <div class="subp" data-tab="nfl" data-sub="charts"><div class="chhead"><h3>Patriots by the numbers</h3><span class="small muted">Hover or tap any chart for details</span></div><div class="icgrid"><div id="chNflPts" class="wide"></div><div id="chNflDiff"></div><div id="chNflPicks"></div><div id="chNflRace"></div><div id="chNflTD"></div></div></div>
   <div class="subp" data-tab="nfl" data-sub="gameday"><div id="gdFull"></div></div>
   <div class="subp" data-tab="nfl" data-sub="injuries"><div class="cols"><div class="card"><h3>Injury report <span class="tag" id="injAsOf"></span></h3><div id="injList"></div></div><div class="card"><h3>Depth chart <span class="tag" id="depAsOf"></span></h3><div id="depList"></div></div></div></div>
   <div class="subp" data-tab="nfl" data-sub="draft"><div class="card"><h3>If the season ended today <span class="tag">Projected draft order</span></h3><p class="small muted" style="margin-top:-6px">Worst record picks first. Ties are listed alphabetically here; the NFL breaks them by strength of schedule. The 18 playoff teams pick 19–32 in the real draft, so this ignores playoff results.</p><div id="draftList" class="draft"></div></div></div>
@@ -1880,7 +1906,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
 
 <!-- VIDEO GAMES -->
 <section class="tab" id="t-games">
-  <div class="tabhead"><h2 style="color:var(--vg)">Video Games</h2><span class="sub" id="gtaLine"></span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="games"><option value="news">News & deals</option><option value="backlog">My backlog</option><option value="releases">Release calendar</option><option value="bl">Borderlands</option><option value="gta">Grand Theft Auto</option><option value="ac">Assassin's Creed</option><option value="trivia">Trivia</option></select></div></div></div>
+  <div class="tabhead"><h2 style="color:var(--vg)">Video Games</h2><span class="sub" id="gtaLine"></span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="games"><option value="news">News & deals</option><option value="charts">📈 Charts</option><option value="backlog">My backlog</option><option value="releases">Release calendar</option><option value="bl">Borderlands</option><option value="gta">Grand Theft Auto</option><option value="ac">Assassin's Creed</option><option value="trivia">Trivia</option></select></div></div></div>
   <div class="subp" data-tab="games" data-sub="news">
   <div class="plat" id="platBtns"></div>
   <div class="cols">
@@ -1891,6 +1917,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
     </div>
   </div>
   </div>
+  <div class="subp" data-tab="games" data-sub="charts"><div class="icgrid"><div id="chGmStatus"></div><div id="chGmBeat"></div><div id="chGmRel" class="wide"></div></div></div>
   <div class="subp" data-tab="games" data-sub="backlog"><div class="card"><h3>My game backlog <span class="tag" id="blgStats"></span></h3>
     <div class="row" style="gap:8px;margin-bottom:10px;flex-wrap:wrap"><input type="search" id="blgQ" placeholder="Search your games" style="flex:1;min-width:180px"><select id="blgPF" aria-label="Filter by platform"><option value="">All platforms</option></select></div>
     <form class="blgadd" id="blgForm"><input type="text" id="blgTitle" placeholder="Add a game (e.g. GTA VI)" required><select id="blgPlat"><option>PS5</option><option>PS4</option><option>Xbox Series X</option><option>Xbox One</option><option>Xbox 360</option><option>Xbox</option><option>PS2</option><option>Switch 2</option><option>GameCube</option><option>PC</option><option>Other</option></select><select id="blgStatus"><option value="playing">Playing</option><option value="backlog" selected>Up next</option><option value="wish">Wishlist</option><option value="done">Finished</option></select><button class="btn pri" type="submit">Add</button></form>
@@ -1939,6 +1966,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
       <div class="card"><h3>History <span class="tag" id="histCount"></span></h3><div class="hist" id="hist"></div></div>
     </div>
   </div>
+  <div class="chhead" style="margin-top:18px"><h3>Training charts</h3></div><div class="icgrid"><div id="chWoVol" class="wide"></div><div id="chWoLift"></div><div id="chWoDow"></div></div>
 </section>
 
 <!-- WWE -->
@@ -1982,8 +2010,9 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
   <div class="subp" data-tab="world" data-sub="trivia"><div class="card quiz" style="--qc:var(--wo);max-width:760px"><h3>Geography quiz <span class="tag" id="wBest"></span></h3><p class="small muted" style="margin-top:-4px">Capitals, continents, biggest and most populous countries. New questions every round.</p><div id="quiz-world"></div></div></div>
 </section>
 <section class="tab" id="t-learn">
-  <div class="tabhead"><h2 style="color:var(--learn)">Learn</h2><span class="sub" id="lnStatus">A few minutes a day</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="learn"><option value="lesson">Daily lesson</option><option value="words">Word of the day</option><option value="football">Football IQ</option><option value="goals">Learning goals</option><option value="secplus">Security+</option><option value="reading">Reading list</option></select></div></div></div>
+  <div class="tabhead"><h2 style="color:var(--learn)">Learn</h2><span class="sub" id="lnStatus">A few minutes a day</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="learn"><option value="lesson">Daily lesson</option><option value="charts">📈 Charts</option><option value="words">Word of the day</option><option value="football">Football IQ</option><option value="goals">Learning goals</option><option value="secplus">Security+</option><option value="reading">Reading list</option></select></div></div></div>
   <div class="subp" data-tab="learn" data-sub="lesson"><div id="lnLesson"></div></div>
+  <div class="subp" data-tab="learn" data-sub="charts"><div class="icgrid"><div id="chLnTopic" class="wide"></div><div id="chLnDays"></div><div id="chLnChal"></div></div></div>
   <div class="subp" data-tab="learn" data-sub="words"><div id="lnWords"></div></div>
   <div class="subp" data-tab="learn" data-sub="football"><div id="lnIQ"></div></div>
   <div class="subp" data-tab="learn" data-sub="goals"><div id="lnGoals"></div></div>
@@ -2007,9 +2036,10 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
   <div class="subp" data-tab="history" data-sub="quiz"><div class="card quiz" style="--qc:var(--hi);max-width:760px"><h3>History quiz <span class="tag" id="hiBest"></span></h3><div class="seg" id="hiQF" style="margin-bottom:12px"></div><div id="quiz-hist_us" class="hiquiz"></div></div></div>
 </section>
 <section class="tab" id="t-me">
-  <div class="tabhead"><h2 style="color:var(--me)">Me</h2><span class="sub">Your reading plan, journal, countdowns, habits, flashcards, saved stuff and About me</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="me"><option value="calendar">Calendar</option><option value="wedding">Wedding planner</option><option value="growth">Growth charts</option><option value="bible">Bible reading plan</option><option value="faith">Verse memory, sermons & prayer list</option><option value="journal">Prayer & gratitude journal</option><option value="countdowns">My countdowns</option><option value="habits">Habits</option><option value="study">Flashcards</option><option value="notes">Notes & links</option><option value="saved">Saved & muted news</option><option value="money">Money: budget & subscriptions</option><option value="about">About me (50 questions)</option></select></div></div></div>
+  <div class="tabhead"><h2 style="color:var(--me)">Me</h2><span class="sub">Your reading plan, journal, countdowns, habits, flashcards, saved stuff and About me</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="me"><option value="calendar">Calendar</option><option value="wedding">Wedding planner</option><option value="growth">Growth charts</option><option value="charts">📈 Charts</option><option value="bible">Bible reading plan</option><option value="faith">Verse memory, sermons & prayer list</option><option value="journal">Prayer & gratitude journal</option><option value="countdowns">My countdowns</option><option value="habits">Habits</option><option value="study">Flashcards</option><option value="notes">Notes & links</option><option value="saved">Saved & muted news</option><option value="money">Money: budget & subscriptions</option><option value="about">About me (50 questions)</option></select></div></div></div>
   <div class="subp" data-tab="me" data-sub="wedding"><div id="l4Wed"></div></div>
   <div class="subp" data-tab="me" data-sub="growth"><p class="small muted" style="margin:0 0 12px">How you're growing, built from what you log across the dashboard. Hover or tap a bar or point for details.</p><div class="gcols" id="growthWrap"></div></div>
+  <div class="subp" data-tab="me" data-sub="charts"><div class="chhead"><h3>Money, habits and markets</h3></div><div class="icgrid"><div id="chMeSpend" class="wide"></div><div id="chMeSave"></div><div id="chMeHab"></div><div id="chMeMkt" class="wide"></div></div></div>
   <div class="subp" data-tab="me" data-sub="bible"><div class="cols"><div class="card"><h3>Today's reading <span class="tag" id="bpDay"></span></h3><div id="bpToday"></div></div><div class="card"><h3>Your plan</h3><div id="bpSetup"></div></div></div><div class="card" style="margin-top:16px"><h3>Plan calendar <span class="tag" id="bpProg"></span></h3><div class="wo-bar"><i id="bpBar" style="background:#f3c969"></i></div><div class="bpgrid" id="bpGrid"></div></div></div>
   <div class="subp" data-tab="me" data-sub="journal"><div class="cols"><div class="card"><h3>New entry</h3><div class="seg" id="jType" style="margin-bottom:10px"></div><textarea id="jText" rows="5" placeholder="What are you praying about or thankful for today?" style="width:100%"></textarea><div class="row" style="margin-top:10px;gap:8px"><span class="small muted" id="jNote"></span><span class="sp"></span><button class="btn pri" id="jSave" style="background:var(--me);color:#1a0612">Save entry</button></div></div><div class="card"><h3>Entries <span class="tag" id="jCount"></span></h3><div class="seg" id="jFilter" style="margin-bottom:10px"></div><div id="jList"></div></div></div></div>
   <div class="subp" data-tab="me" data-sub="countdowns"><div class="card"><h3>My countdowns</h3><form class="blgadd" id="cdForm"><input type="text" id="cdTitle" placeholder="What are you counting down to? (birthday, trip, concert…)" required><input type="date" id="cdDate" required><label class="small muted" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="cdYearly"> Every year</label><button class="btn pri" type="submit">Add</button></form><div class="cdgrid" id="cdList"></div></div></div>
@@ -2032,7 +2062,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
   <div><div class="card"><h3>Check live status</h3><p class="small muted" style="margin-top:-4px">This page refreshes every few hours. For what's down this minute, use these.</p><div id="outLinks"></div></div></div></div>
 </section>
 <section class="tab" id="t-wwe">
-  <div class="tabhead"><h2 style="color:var(--wwe)">WWE</h2><span class="sub">News, champions and upcoming premium live events</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="wwe"><option value="news">News & PPV card</option><option value="champions">Champions</option><option value="feuds">Feud tracker</option><option value="roster">Roster</option><option value="reigns">Title reigns</option><option value="rumble">Royal Rumble hub</option><option value="predict">Predictions</option><option value="trivia">Trivia</option></select></div></div></div>
+  <div class="tabhead"><h2 style="color:var(--wwe)">WWE</h2><span class="sub">News, champions and upcoming premium live events</span><div style="margin-left:auto"><div class="subnav"><span class="small muted">Section</span><select class="subsel" data-tab="wwe"><option value="news">News & PPV card</option><option value="charts">📈 Charts</option><option value="champions">Champions</option><option value="feuds">Feud tracker</option><option value="roster">Roster</option><option value="reigns">Title reigns</option><option value="rumble">Royal Rumble hub</option><option value="predict">Predictions</option><option value="trivia">Trivia</option></select></div></div></div>
   <div class="subp" data-tab="wwe" data-sub="news">
   <div class="cols">
     <div class="grid" style="align-content:start">
@@ -2046,6 +2076,7 @@ html[data-theme=darkside] .card{box-shadow:0 0 0 1px rgba(255,42,42,.06),0 10px 
     </div>
   </div>
   </div>
+  <div class="subp" data-tab="wwe" data-sub="charts"><div class="icgrid"><div id="chWweReign"></div><div id="chWwePred"></div><div id="chWweFeud" class="wide"></div></div></div>
   <div class="subp" data-tab="wwe" data-sub="champions"><div class="row" style="margin-bottom:10px"><h3 style="margin:0">Current champions</h3><span class="sp"></span><span class="small muted" id="wweChampAsOf"></span></div><div class="champgrid" id="wweChamps"></div><div class="small dim" id="wweChampSrc" style="margin-top:10px"></div></div>
   <div class="subp" data-tab="wwe" data-sub="feuds"><div class="w6bar"><h3 style="margin:0">Feud tracker</h3><span class="small muted">Every active rivalry, the moments that built it, and where it's heading</span><span class="sp" style="flex:1"></span><div class="seg" id="w6FBrand"><button data-v="all" class="on">All</button><button data-v="Raw">Raw</button><button data-v="SmackDown">SmackDown</button><button data-v="NXT">NXT</button></div></div><div class="w6grid" id="w6Feuds"></div></div>
   <div class="subp" data-tab="wwe" data-sub="roster"><div class="w6bar"><input id="w6Q" type="search" placeholder="Search name, group, finisher or title" aria-label="Search the roster"><div class="seg" id="w6RBrand"><button data-v="all" class="on">All</button><button data-v="champs">Champions</button><button data-v="Raw">Raw</button><button data-v="SmackDown">SmackDown</button><button data-v="NXT">NXT</button></div><span class="small muted" id="w6RCount"></span></div><div class="w6rg" id="w6Roster"></div><p class="small dim" id="w6RNote" style="margin-top:12px"></p></div>
@@ -2108,7 +2139,7 @@ function newsList(items,el,emptyMsg){
 
 /* ---------- tabs ---------- */
 const TABS=["home","work","nfl","starwars","games","workouts","wwe","marvel","learn","world","history","me","outages"];
-const SUBS={nfl:["overview","gameday","scores","picks","playoffs","insiders","injuries","draft","fantasy","stats","trivia"],starwars:["news","saber","archive","characters","watch","battle","trivia"],games:["news","backlog","releases","bl","gta","ac","trivia"],wwe:["news","champions","feuds","roster","reigns","predict","rumble","trivia"],marvel:["movies","watch","trivia"],world:["explore","game","timeline","trivia"],history:["today","us","greece","quiz"],learn:["lesson","words","football","goals","secplus","reading"],me:["calendar","wedding","growth","bible","faith","journal","countdowns","habits","study","notes","saved","money","about"]};
+const SUBS={nfl:["overview","charts","gameday","scores","picks","playoffs","insiders","injuries","draft","fantasy","stats","trivia"],starwars:["news","saber","archive","characters","watch","battle","trivia"],games:["news","charts","backlog","releases","bl","gta","ac","trivia"],wwe:["news","charts","champions","feuds","roster","reigns","predict","rumble","trivia"],marvel:["movies","watch","trivia"],world:["explore","game","timeline","trivia"],history:["today","us","greece","quiz"],learn:["lesson","charts","words","football","goals","secplus","reading"],me:["calendar","wedding","growth","charts","bible","faith","journal","countdowns","habits","study","notes","saved","money","about"]};
 const subState=lsGet("hq_subs",{});
 function showSub(tab,sub){if(!SUBS[tab])return;if(!SUBS[tab].includes(sub))sub=subState[tab]||SUBS[tab][0];subState[tab]=sub;lsSet("hq_subs",subState);
   $$(`.subp[data-tab="${tab}"]`).forEach(p=>p.classList.toggle("on",p.dataset.sub===sub));const sel=$(`.subsel[data-tab="${tab}"]`);if(sel)sel.value=sub;}
@@ -5427,6 +5458,171 @@ function initWWE6(){
     return I;};
   setInterval(()=>{try{renderWweHist();}catch(e){}},36e5);}
 
+/* ===== Interactive charts: shared engine + per-tab chart cards ===== */
+const IC_COL=["#4f7cff","#e5484d","#22a06b","#f5a524","#8b5cf6","#14b8a6","#ec4899","#64748b"];
+function icNice(x){const e=Math.pow(10,Math.floor(Math.log10(Math.max(x,1e-9))));const f=x/e;return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*e;}
+function icFmt(c,v){if(v==null||isNaN(v))return "–";return c.yfmt?c.yfmt(v):(Math.abs(v)>=1000?Math.round(v).toLocaleString():String(Math.round(v*10)/10));}
+function icMount(id,cfg){const el=document.getElementById(id);if(!el)return;
+  if(!cfg){el.innerHTML="";el.hidden=true;return;}el.hidden=false;
+  const prev=el._ic;cfg.off=prev&&prev.title===cfg.title?prev.off:new Set();cfg.ri=prev&&prev.title===cfg.title&&prev.ri!=null?prev.ri:(cfg.ranges?cfg.ranges.length-1:0);
+  if(cfg.defRange!=null&&!(prev&&prev.title===cfg.title))cfg.ri=cfg.defRange;el._ic=cfg;
+  el.innerHTML=`<div class="ich"><div><h3>${esc(cfg.title)}${cfg.tag?` <span class="tag">${esc(cfg.tag)}</span>`:""}</h3>${cfg.sub?`<div class="small muted">${esc(cfg.sub)}</div>`:""}</div><span class="sp"></span>${cfg.ranges?`<div class="seg sm icr" role="group" aria-label="Time range">${cfg.ranges.map((r,i)=>`<button data-icr="${i}" class="${i===cfg.ri?"on":""}">${esc(r[0])}</button>`).join("")}</div>`:""}</div>
+   ${cfg.stats?`<div class="icstats">${cfg.stats.map(s=>`<div><b>${esc(s[0])}</b><small>${esc(s[1])}</small></div>`).join("")}</div>`:""}
+   <div class="icbody"></div>${cfg.series.length>1&&cfg.type!=="hbar"?`<div class="icleg">${cfg.series.map((s,i)=>`<button data-icl="${i}" class="${cfg.off.has(s.name)?"off":""}" style="--c:${s.color||IC_COL[i%8]}" aria-pressed="${!cfg.off.has(s.name)}"><i></i>${esc(s.name)}</button>`).join("")}</div>`:""}
+   ${cfg.note?`<div class="small dim icnote">${cfg.note}</div>`:""}`;
+  if(!el.classList.contains("icc"))el.classList.add("card","icc");
+  icRender(el);try{if(window.ResizeObserver&&!el._ro){el._ro=new ResizeObserver(()=>{clearTimeout(el._rt);el._rt=setTimeout(()=>icRender(el),60);});el._ro.observe(el);}}catch(e){}}
+function icRender(el){const c=el._ic;if(!c)return;const body=el.querySelector(".icbody");if(!body)return;const W=Math.max(280,Math.round(body.clientWidth||620));if(!body.clientWidth&&el._w===W)return;el._w=W;
+  let cats=c.cats.slice();let ser=c.series.map((s,i)=>({...s,color:s.color||IC_COL[i%8],data:s.data.slice()}));
+  const n=c.ranges&&c.ranges[c.ri]?c.ranges[c.ri][1]:null;if(n){cats=cats.slice(-n);ser.forEach(s=>s.data=s.data.slice(-n));}
+  const off=n?c.cats.length-cats.length:0;const vis=ser.filter(s=>!c.off.has(s.name));
+  if(!cats.length||!vis.length||vis.every(s=>s.data.every(v=>v==null||+v===0))){body.innerHTML=`<div class="icempty">${esc(c.empty||"No data for this range yet.")}</div>`;return;}
+  if(c.type==="hbar")return icHbar(el,body,c,cats,vis[0],W,off);
+  const H=c.h||(W<480?190:230),P={l:46,r:12,t:12,b:28};const iw=W-P.l-P.r,ih=H-P.t-P.b;
+  const vals=[];if(c.stacked){cats.forEach((_,i)=>{let p=0,m=0;vis.forEach(s=>{const v=+s.data[i]||0;v>=0?p+=v:m+=v;});vals.push(p,m);});}else vis.forEach(s=>s.data.forEach(v=>v!=null&&vals.push(+v)));
+  let mn=Math.min(c.min??0,...vals),mx=Math.max(...vals,c.min??0);if(c.max!=null)mx=Math.max(c.max,c.min??0);if(c.minAuto){const lo=Math.min(...vals),hi=Math.max(...vals);const pad=(hi-lo)*.15||Math.abs(hi)*.02||1;mn=lo-pad;mx=hi+pad;}
+  if(mx===mn)mx=mn+1;const st=icNice((mx-mn)/4);const y0=Math.floor(mn/st)*st,y1=c.max!=null&&!c.minAuto?c.max:Math.ceil(mx/st)*st;const Y=v=>P.t+ih-(v-y0)/(y1-y0)*ih;
+  const band=iw/cats.length;const X=i=>P.l+band*(i+.5);
+  let g="";for(let v=y0;v<=y1+st*.01;v+=st){const y=Y(v);g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y}" y2="${y}" class="icg${Math.abs(v)<st*.01?" z":""}"/><text x="${P.l-6}" y="${y+4}" class="icy">${esc(icFmt(c,v))}</text>`;}
+  const every=Math.max(1,Math.ceil(cats.length*(W<480?46:56)/iw));let xl="";cats.forEach((t,i)=>{if((cats.length-1-i)%every===0)xl+=`<text x="${X(i)}" y="${H-8}" class="icx">${esc(String(t))}</text>`;});
+  let marks="";
+  if(c.type==="bar"){const bs=vis.filter(s=>!s.line);const gw=band*.72;const bw=c.stacked?gw:gw/Math.max(1,bs.length);
+    cats.forEach((_,i)=>{let pos=0,neg=0;bs.forEach((s,k)=>{const v=s.data[i];if(v==null)return;const x=c.stacked?X(i)-gw/2:X(i)-gw/2+k*bw;let a,b;if(c.stacked){if(v>=0){a=Y(pos+v);b=Y(pos);pos+=v;}else{a=Y(neg);b=Y(neg+v);neg+=v;}}else{a=Y(Math.max(0,v));b=Y(Math.min(0,v));}
+      const col=s.colorAt?s.colorAt(i+off,v):s.color;marks+=`<rect x="${x+.5}" y="${a}" width="${Math.max(1,bw-1)}" height="${Math.max(0,b-a)}" rx="${Math.min(4,bw/4)}" fill="${col}"/>`;});});}
+  vis.filter(s=>c.type==="line"||s.line).forEach(s=>{let d="",on=false;s.data.forEach((v,i)=>{if(v==null){on=false;return;}d+=(on?"L":"M")+X(i).toFixed(1)+" "+Y(+v).toFixed(1)+" ";on=true;});
+    if(c.area&&vis.length===1){const fi=s.data.findIndex(v=>v!=null),li=s.data.length-1-[...s.data].reverse().findIndex(v=>v!=null);marks+=`<path d="${d} L${X(li)} ${Y(Math.max(y0,0))} L${X(fi)} ${Y(Math.max(y0,0))} Z" fill="${s.color}" opacity=".12"/>`;}
+    marks+=`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"${s.dash?' stroke-dasharray="5 4"':""}/>`;
+    if(cats.length<=40)s.data.forEach((v,i)=>{if(v!=null)marks+=`<circle cx="${X(i)}" cy="${Y(+v)}" r="${cats.length>20?2.2:3.2}" fill="${s.color}"/>`;});});
+  (c.refs||[]).forEach(r=>{if(r.v<y0||r.v>y1)return;const y=Y(r.v);marks+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y}" y2="${y}" class="icref" style="stroke:${r.color||"var(--muted)"}"/><text x="${W-P.r-4}" y="${y-5}" class="icrl" style="fill:${r.color||"var(--muted)"}">${esc(r.label)}</text>`;});
+  body.innerHTML=`<svg class="icsvg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.title)}">${g}${marks}${xl}<line class="icgd" x1="0" x2="0" y1="${P.t}" y2="${P.t+ih}" style="display:none"/><rect class="ichit" x="${P.l}" y="${P.t}" width="${iw}" height="${ih}" fill="transparent"/></svg><div class="ictip" hidden></div>`;
+  const svg=body.querySelector("svg"),tip=body.querySelector(".ictip"),gd=body.querySelector(".icgd");
+  const show=ev=>{const r=svg.getBoundingClientRect();const px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;const i=Math.max(0,Math.min(cats.length-1,Math.floor((px-P.l)/band)));
+    gd.style.display="";gd.setAttribute("x1",X(i));gd.setAttribute("x2",X(i));
+    tip.innerHTML=`<b>${esc(c.tipTitle?c.tipTitle(i+off):String(cats[i]))}</b>${vis.map(s=>s.data[i]==null?"":`<div><i style="background:${s.colorAt?s.colorAt(i+off,s.data[i]):s.color}"></i>${esc(s.name)}<span>${esc(icFmt(c,s.data[i]))}</span></div>`).join("")}${c.tipExtra?`<small>${esc(c.tipExtra(i+off)||"")}</small>`:""}`;
+    tip.hidden=false;const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>W)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+"px";tip.style.top="6px";};
+  const hide=()=>{tip.hidden=true;gd.style.display="none";};
+  const hit=body.querySelector(".ichit");hit.addEventListener("pointermove",show);hit.addEventListener("pointerdown",show);hit.addEventListener("pointerleave",hide);}
+function icHbar(el,body,c,cats,s,W,off){const max=Math.max(...s.data.map(v=>+v||0),c.max||0)||1;
+  body.innerHTML=`<div class="ichb">${cats.map((t,i)=>{const v=s.data[i];if(v==null)return "";const col=s.colorAt?s.colorAt(i+off,v):s.color;const hl=c.hl&&c.hl(i+off);
+    return `<div class="ichr${hl?" hl":""}" title="${esc(c.tipTitle?c.tipTitle(i+off):t)}: ${esc(icFmt(c,v))}${c.tipExtra?" · "+esc(c.tipExtra(i+off)||""):""}"><span class="l">${esc(String(t))}</span><span class="b"><i style="width:${Math.max(1.5,v/max*100)}%;background:${col}"></i></span><span class="v">${esc(icFmt(c,v))}</span></div>`;}).join("")}</div>`;}
+function icAll(scope){(scope||document).querySelectorAll(".icc").forEach(el=>{if(el._ic&&el.offsetParent)icRender(el);});}
+function icWire(){document.addEventListener("click",e=>{const r=e.target.closest("[data-icr]");if(r){const el=r.closest(".icc");el._ic.ri=+r.dataset.icr;el.querySelectorAll("[data-icr]").forEach(b=>b.classList.toggle("on",b===r));el._w=0;icRender(el);return;}
+  const l=e.target.closest("[data-icl]");if(l){const el=l.closest(".icc");const c=el._ic;const nm=c.series[+l.dataset.icl].name;if(c.off.has(nm))c.off.delete(nm);else if(c.series.length-c.off.size>1)c.off.add(nm);el.querySelectorAll("[data-icl]").forEach(b=>{const on=!c.off.has(c.series[+b.dataset.icl].name);b.classList.toggle("off",!on);b.setAttribute("aria-pressed",on);});el._w=0;icRender(el);}});
+  window.addEventListener("hashchange",()=>setTimeout(()=>{document.querySelectorAll(".icc").forEach(el=>el._w=0);icAll();},80));}
+
+/* ---- date helpers ---- */
+const icMon=k=>new Date(k+"-15T12:00:00").toLocaleDateString("en-US",{month:"short"});
+function icMonths(n){const t=ctNow();const out=[];for(let i=n-1;i>=0;i--){const d=new Date(t.getFullYear(),t.getMonth()-i,1);out.push(`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}`);}return out;}
+function icWeeks(n,fwd){const t=ctNow();const m=new Date(t);m.setDate(m.getDate()-((m.getDay()+6)%7));const out=[];for(let i=n-1;i>=-(fwd||0);i--){const d=new Date(m);d.setDate(d.getDate()-7*i);out.push(ymdL(d));}return out;}
+const icWk=d=>{const x=new Date(String(d).slice(0,10)+"T12:00:00");x.setDate(x.getDate()-((x.getDay()+6)%7));return ymdL(x);};
+const icWkLbl=k=>new Date(k+"T12:00:00").toLocaleDateString("en-US",{month:"numeric",day:"numeric"});
+
+/* ---- NFL ---- */
+function chNFL(){const S=F.nfl.season;if(S&&S.games){const G=S.games.slice().sort((a,b)=>a[0]-b[0]);
+  try{(F.nfl.games||[]).filter(g=>g.status==="final"&&(g.home===S.team||g.away===S.team)).forEach(g=>{const d=ctYMD(g.time);if(G.some(x=>x[1]===d))return;const h=g.home===S.team;G.push([(G.length?G[G.length-1][0]:0)+1,d,h?g.away:g.home,h?"vs":"@",h?g.hs:g.as,h?g.as:g.hs]);});}catch(e){}
+  const cats=G.map(g=>"W"+g[0]);let w=0,l=0,cum=0;const rec=[],cd=[];G.forEach(g=>{g[4]>g[5]?w++:g[4]<g[5]?l++:0;rec.push(`${w}-${l}`);cum+=g[4]-g[5];cd.push(cum);});
+  const pf=G.reduce((s,g)=>s+g[4],0),pa=G.reduce((s,g)=>s+g[5],0);
+  icMount("chNflPts",{title:"Points scored vs. allowed",tag:`${S.team} ${w}-${l}`,sub:"Every game this season. Hover or tap a week for the score.",type:"bar",cats,
+    series:[{name:"Scored",color:"#4f7cff",data:G.map(g=>g[4])},{name:"Allowed",color:"#e5484d",data:G.map(g=>g[5])}],ranges:[["Last 4",4],["Last 8",8],["Season",null]],
+    stats:[[(pf/G.length).toFixed(1),"Points per game"],[(pa/G.length).toFixed(1),"Allowed per game"],[(cum>0?"+":"")+cum,"Point differential"]],
+    tipTitle:i=>`Week ${G[i][0]} · ${G[i][3]} ${G[i][2]}`,tipExtra:i=>`${G[i][4]>G[i][5]?"Win":G[i][4]<G[i][5]?"Loss":"Tie"} ${G[i][4]}-${G[i][5]} · record ${rec[i]}`,
+    note:`Source: <a href="${esc(S.source.url)}" target="_blank" rel="noopener">${esc(S.source.name)}</a>${S.bye?` · Bye in Week ${S.bye}`:""}`});
+  icMount("chNflDiff",{title:"Season point differential",sub:"Running total of points scored minus allowed",type:"line",area:true,cats,series:[{name:"Differential",color:cum>=0?"#22a06b":"#e5484d",data:cd}],
+    tipTitle:i=>`Week ${G[i][0]} · ${G[i][3]} ${G[i][2]}`,tipExtra:i=>`Game ${G[i][4]-G[i][5]>0?"+":""}${G[i][4]-G[i][5]} · record ${rec[i]}`,yfmt:v=>(v>0?"+":"")+Math.round(v),refs:[{v:0,label:"Even"}]});}
+  const PH=(F.nfl.pickHistory||[]).filter(p=>p.w+p.l>=3).sort((a,b)=>a.week-b.week);
+  if(PH.length){let tw=0,tl=0;const run=PH.map(p=>{tw+=p.w;tl+=p.l;return Math.round(tw/(tw+tl)*100);});
+    icMount("chNflPicks",{title:"Pick accuracy by week",tag:`${tw}-${tl} season`,sub:"Our weekly game picks. The line is the running season rate.",type:"bar",cats:PH.map(p=>"W"+p.week),max:100,yfmt:v=>Math.round(v)+"%",
+      series:[{name:"Week",color:"#8b5cf6",data:PH.map(p=>Math.round(p.w/(p.w+p.l)*100)),colorAt:(i,v)=>v>=70?"#22a06b":v>=55?"#8b5cf6":"#e5484d"},{name:"Season",color:"#f5a524",line:true,data:run}],
+      tipExtra:i=>`${PH[i].w}-${PH[i].l} that week`,refs:[{v:50,label:"Coin flip"}]});}
+  const conf=(team(favTeam)||{}).conf||"AFC";const ST=(F.nfl.standings||[]).filter(t=>t.conf===conf).sort((a,b)=>(a.confRank||99)-(b.confRank||99));
+  if(ST.length)icMount("chNflRace",{title:`${conf} playoff race`,sub:"Ordered by seed. Seven teams make the playoffs.",type:"hbar",cats:ST.map(t=>`${t.confRank}. ${t.abbr}`),yfmt:v=>v.toFixed(3).replace(/^0/,""),max:1,
+    series:[{name:"Win %",color:"#4f7cff",data:ST.map(t=>(t.w+(t.t||0)/2)/Math.max(1,t.w+t.l+(t.t||0))),colorAt:i=>ST[i].abbr===favTeam?"#e5484d":ST[i].confRank<=7?"#4f7cff":"#94a3b8"}],
+    hl:i=>ST[i].abbr===favTeam,tipTitle:i=>ST[i].name,tipExtra:i=>`${ST[i].w}-${ST[i].l}${ST[i].t?"-"+ST[i].t:""} · ${ST[i].div}`});
+  const TS=F.nfl.teamStats;if(TS&&TS.rows){const R=TS.rows.slice().sort((a,b)=>b.tot-a.tot).slice(0,16);
+    icMount("chNflTD",{title:"Touchdowns by team",sub:"Rushing and receiving TDs, top 16 teams",type:"bar",stacked:true,cats:R.map(r=>r.t),series:[{name:"Rushing",color:"#f5a524",data:R.map(r=>r.rush)},{name:"Receiving",color:"#14b8a6",data:R.map(r=>r.rec)}],
+      tipExtra:i=>`${R[i].tot} total${R[i].t===favTeam?" · your team":""}`,note:`Source: <a href="${esc(TS.url)}" target="_blank" rel="noopener">${esc(TS.source)}</a>`});}}
+
+/* ---- Workouts ---- */
+function icLiftData(){const per={};(Store.workouts||[]).forEach(w=>(w.exercises||[]).forEach(e=>{const k=(e.name||"").trim();if(!k)return;let best=0;(e.sets||[]).forEach(s=>{const wt=+s.weight||0,r=+s.reps||0;if(!wt||!r)return;const e1=r===1?wt:wt*(1+r/30);if(e1>best)best=e1;});if(best)(per[k]=per[k]||{})[w.date]=Math.max(per[k][w.date]||0,Math.round(best));}));return per;}
+function chWorkouts(){const WS=(Store.workouts||[]);const wk=icWeeks(26);const vol={},ses={};WS.forEach(w=>{const k=icWk(w.date);ses[k]=(ses[k]||0)+1;(w.exercises||[]).forEach(e=>(e.sets||[]).forEach(s=>{vol[k]=(vol[k]||0)+(+s.weight||0)*(+s.reps||0);}));});
+  icMount("chWoVol",{title:"Weekly training volume",sub:"Total pounds lifted (weight × reps) per week, with sessions",type:"bar",cats:wk.map(icWkLbl),ranges:[["4 wks",4],["12 wks",12],["6 mo",null]],defRange:1,
+    series:[{name:"Volume (lb)",color:"#4f7cff",data:wk.map(k=>vol[k]||0)}],tipTitle:i=>"Week of "+new Date(wk[i]+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}),tipExtra:i=>`${ses[wk[i]]||0} session${(ses[wk[i]]||0)===1?"":"s"}`,
+    yfmt:v=>v>=1000?(v/1000).toFixed(v>=1e4?0:1)+"k":Math.round(v),empty:"Log a workout with weights and reps to see your volume.",
+    stats:[[String(WS.length),"Total sessions"],[String(wk.slice(-4).reduce((s,k)=>s+(ses[k]||0),0)),"Last 4 weeks"],[Math.round(wk.slice(-4).reduce((s,k)=>s+(vol[k]||0),0)/4).toLocaleString()+" lb","Avg weekly volume"]]});
+  const per=icLiftData();const top=Object.entries(per).sort((a,b)=>Object.keys(b[1]).length-Object.keys(a[1]).length).slice(0,4);
+  if(top.length){const dates=[...new Set(top.flatMap(([,v])=>Object.keys(v)))].sort();
+    icMount("chWoLift",{title:"Strength progression",sub:"Estimated one-rep max per lift (Epley formula). Tap a lift to hide it.",type:"line",minAuto:true,cats:dates.map(d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"numeric",day:"numeric"})),
+      ranges:[["Last 10",10],["Last 25",25],["All",null]],series:top.map(([k,v])=>({name:k,data:dates.map(d=>v[d]??null)})),yfmt:v=>Math.round(v)+" lb",tipTitle:i=>new Date(dates[i]+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})});}
+  else icMount("chWoLift",{title:"Strength progression",type:"line",cats:[],series:[{name:"e1RM",data:[]}],empty:"Log sets with weight and reps; your top lifts will chart here automatically."});
+  const dow=[0,0,0,0,0,0,0];WS.forEach(w=>{const d=new Date(String(w.date).slice(0,10)+"T12:00:00").getDay();dow[(d+6)%7]++;});
+  icMount("chWoDow",{title:"When you train",sub:"Sessions by day of week, all time",type:"bar",cats:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],series:[{name:"Sessions",color:"#22a06b",data:dow}],empty:"No sessions logged yet."});}
+
+/* ---- Me: money, habits, markets ---- */
+function chMe(){let m=null;try{m=moState();}catch(e){}
+  if(m){const ms=icMonths(12);const cats={};(m.spend||[]).forEach(s=>{const c=s.cat||"Other";(cats[c]=cats[c]||{})[String(s.d||"").slice(0,7)]=((cats[c]||{})[String(s.d||"").slice(0,7)]||0)+(+s.amt||0);});
+    const keys=Object.keys(cats).sort((a,b)=>Object.values(cats[b]).reduce((x,y)=>x+y,0)-Object.values(cats[a]).reduce((x,y)=>x+y,0));const lim=+m.limit||0;
+    const tot=ms.map(k=>keys.reduce((s,c)=>s+(cats[c][k]||0),0));
+    icMount("chMeSpend",{title:"Spending by category",sub:"Stacked by month. Tap a category to hide it.",type:"bar",stacked:true,cats:ms.map(icMon),ranges:[["3 mo",3],["6 mo",6],["12 mo",null]],defRange:1,
+      series:keys.length?keys.slice(0,7).map(c=>({name:c,data:ms.map(k=>Math.round(cats[c][k]||0))})):[{name:"Spent",data:ms.map(()=>0)}],yfmt:v=>"$"+(v>=1000?(v/1000).toFixed(1)+"k":Math.round(v)),
+      refs:lim?[{v:lim,label:"Limit $"+Math.round(lim).toLocaleString(),color:"#e5484d"}]:[],tipExtra:i=>`Total $${Math.round(tot[i]).toLocaleString()}${lim?` · ${tot[i]>lim?"over":"under"} limit by $${Math.abs(Math.round(lim-tot[i])).toLocaleString()}`:""}`,
+      empty:"Log spending in Money to see where it goes.",stats:[["$"+Math.round(tot[11]).toLocaleString(),"This month"],["$"+Math.round(tot.slice(-4,-1).reduce((s,v)=>s+v,0)/3).toLocaleString(),"3-month average"],[lim?"$"+Math.round(lim).toLocaleString():"–","Monthly limit"]]});
+    let p=null;try{p=plState();}catch(e){}const gl=Store.me("growthLog",{save:{}});const pts=Object.entries(gl.save||{}).sort((a,b)=>a[0].localeCompare(b[0]));const goal=+(p&&p.save&&p.save.goal)||0;
+    icMount("chMeSave",pts.length?{title:"Savings vs. goal",sub:"Each time your savings balance changes",type:"line",area:true,minAuto:false,cats:pts.map(x=>new Date(x[0]+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})),series:[{name:"Saved",color:"#22a06b",data:pts.map(x=>+x[1])}],
+      refs:goal?[{v:goal,label:"Goal $"+goal.toLocaleString(),color:"#f5a524"}]:[],max:goal||null,yfmt:v=>"$"+(v>=1000?(v/1000).toFixed(v>=1e4?0:1)+"k":Math.round(v)),tipExtra:i=>goal?Math.round(pts[i][1]/goal*100)+"% of goal":""}:null);}
+  try{const H=hbState();const days=[];for(let i=89;i>=0;i--)days.push(dayKeyAgo(i));
+    icMount("chMeHab",H.list.length?{title:"Habit consistency",sub:"Share of your daily target reached (capped at 100%)",type:"line",cats:days.map(d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"numeric",day:"numeric"})),ranges:[["2 wks",14],["30 days",30],["90 days",null]],defRange:1,max:100,
+      series:H.list.map(h=>({name:h.name,data:days.map(d=>{const v=(H.log[d]||{})[h.id];return v==null?null:Math.min(100,Math.round(v/h.target*100));})})),yfmt:v=>Math.round(v)+"%",tipTitle:i=>new Date(days[i]+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}),empty:"Log habits on the Habits page to see your consistency."}:null);}catch(e){}
+  const SH=F.stockHist||{};const syms=Object.keys(SH);if(syms.length){const dates=[...new Set(syms.flatMap(s=>SH[s].map(x=>x[0])))].sort();
+    icMount("chMeMkt",{title:"Markets",sub:"Percent change since the first close shown. Hover for index levels.",type:"line",minAuto:true,cats:dates.map(d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"numeric",day:"numeric"})),
+      series:syms.map(s=>{const m=new Map(SH[s]);const b=SH[s][0][1];return {name:s,data:dates.map(d=>m.has(d)?Math.round((m.get(d)/b-1)*10000)/100:null)};}),yfmt:v=>(v>0?"+":"")+v.toFixed(1)+"%",refs:[{v:0,label:"Start"}],
+      tipTitle:i=>new Date(dates[i]+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}),tipExtra:i=>syms.map(s=>{const v=(SH[s].find(x=>x[0]===dates[i])||[])[1];return v?`${s} ${v.toLocaleString()}`:"";}).filter(Boolean).join(" · "),
+      note:"Daily closes from AP market recaps. The history grows with each refresh."});}}
+
+/* ---- WWE ---- */
+function chWWE(){const B=(F.wwe.champions&&F.wwe.champions.brands)||[];const R=[];B.forEach(b=>(b.titles||[]).forEach(t=>{if(t.since)R.push({t:t.title,h:t.holder,b:b.brand,d:Math.max(0,Math.floor((Date.now()-Date.parse(t.since+"T12:00:00"))/864e5))});}));R.sort((a,b)=>b.d-a.d);
+  if(R.length)icMount("chWweReign",{title:"Current title reigns",sub:"Days held as of today",type:"hbar",cats:R.map(r=>r.h.replace(/\s*\(.*\)/,"")),series:[{name:"Days",color:"#e5484d",data:R.map(r=>r.d),colorAt:i=>W6_BC[R[i].b]||"#64748b"}],yfmt:v=>Math.round(v)+"d",tipTitle:i=>R[i].t,tipExtra:i=>R[i].b});
+  let P={};try{P=wpPicks();}catch(e){}const EV=(F.wwe.events||[]).filter(e=>(e.matches||[]).some(m=>m.winner)).sort((a,b)=>a.date.localeCompare(b.date));
+  const rows=EV.map(ev=>{let r=0,w=0;(ev.matches||[]).forEach((m,i)=>{const p=(P[ev.name]||{})[i];if(m.winner&&p){p===m.winner?r++:w++;}});return {n:ev.name.replace(/ 20\d\d$/,""),r,w};}).filter(x=>x.r+x.w);
+  icMount("chWwePred",{title:"Your prediction accuracy",sub:"Correct picks per event",type:"bar",cats:rows.map(x=>x.n.length>14?x.n.slice(0,13)+"…":x.n),max:100,yfmt:v=>Math.round(v)+"%",
+    series:[{name:"Correct",color:"#22a06b",data:rows.map(x=>Math.round(x.r/(x.r+x.w)*100)),colorAt:(i,v)=>v>=60?"#22a06b":v>=40?"#f5a524":"#e5484d"}],tipTitle:i=>rows[i].n,tipExtra:i=>`${rows[i].r} of ${rows[i].r+rows[i].w} right`,
+    empty:"Make picks on the Predictions page; your accuracy charts here after each show."});
+  const FE=F.wwe.feuds||[];if(FE.length){const wk=icWeeks(6);icMount("chWweFeud",{title:"Feud heat",sub:"Key moments per week in each active rivalry",type:"bar",stacked:true,cats:wk.map(icWkLbl),
+    series:FE.map(f=>({name:f.title,data:wk.map(k=>(f.beats||[]).filter(b=>icWk(b.date)===k).length||null)})),tipTitle:i=>"Week of "+new Date(wk[i]+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"})});}}
+
+/* ---- Games ---- */
+function chGames(){const BL=Store.me("backlog",[]).filter(g=>g&&g.t);const st={};const pl={};BL.forEach(g=>{const s=g.st||"backlog";st[s]=(st[s]||0)+1;});
+  const SL={backlog:"Up next",playing:"Playing",done:"Finished",wish:"Wishlist",dropped:"Dropped"};const sk=Object.keys(st).sort((a,b)=>st[b]-st[a]);
+  icMount("chGmStatus",BL.length?{title:"Backlog at a glance",sub:`${BL.length} games`,type:"hbar",cats:sk.map(k=>SL[k]||k),series:[{name:"Games",color:"#22a06b",data:sk.map(k=>st[k]),colorAt:i=>({done:"#22a06b",playing:"#4f7cff",backlog:"#94a3b8",dropped:"#e5484d"})[sk[i]]||"#8b5cf6"}],yfmt:v=>Math.round(v)}:{title:"Backlog at a glance",type:"hbar",cats:[],series:[{name:"Games",data:[]}],empty:"Add games to My backlog to see your progress."});
+  const ms=icMonths(12);const fin={};BL.forEach(g=>{if(g.fin){const k=String(g.fin).slice(0,7);fin[k]=(fin[k]||0)+1;}});
+  icMount("chGmBeat",{title:"Games beaten per month",type:"bar",cats:ms.map(icMon),ranges:[["6 mo",6],["12 mo",null]],series:[{name:"Beaten",color:"#4f7cff",data:ms.map(k=>fin[k]||0)}],
+    tipExtra:i=>BL.filter(g=>g.fin&&String(g.fin).slice(0,7)===ms[i]).map(g=>g.t).slice(0,4).join(", "),empty:"Mark games beaten to fill this in.",stats:[[String(Object.values(fin).reduce((s,v)=>s+v,0)),"Beaten all time"],[String(ms.slice(-3).reduce((s,k)=>s+(fin[k]||0),0)),"Last 3 months"]]});
+  const RL=((F.games.releases||{}).items||[]);const wk=icWeeks(1,8);const by={};RL.forEach(r=>{const k=icWk(r[0]);(by[k]=by[k]||[]).push(r[1]);});
+  icMount("chGmRel",{title:"Release calendar",sub:"Notable new games per week",type:"bar",cats:wk.map(icWkLbl),series:[{name:"Releases",color:"#8b5cf6",data:wk.map(k=>(by[k]||[]).length)}],tipTitle:i=>"Week of "+new Date(wk[i]+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}),tipExtra:i=>(by[wk[i]]||[]).slice(0,4).join(" · ")+((by[wk[i]]||[]).length>4?" …":"")});}
+
+/* ---- Learn ---- */
+function chLearn(){const D=window.LEARN_DATA;let L={};try{L=lnState();}catch(e){}if(!D)return;const topics=[...new Set(D.lessons.map(l=>l[0]))];
+  const lv=(r)=>!r?0:r.step>=LN_STEPS.length-1?3:r.step>=1?2:1;const cnt=t=>{const o=[0,0,0,0];D.lessons.forEach((l,i)=>{if(l[0]===t)o[lv((L.lessons||{})[i]||(L.lessons||{})[l[1]])]++;});return o;};const C=topics.map(cnt);
+  icMount("chLnTopic",{title:"Mastery by topic",sub:"Daily lessons by spaced-review stage",type:"bar",stacked:true,cats:topics.map(t=>t.length>12?t.slice(0,11)+"…":t),
+    series:[{name:"Not started",color:"#cbd5e1",data:C.map(c=>c[0])},{name:"Learning",color:"#f5a524",data:C.map(c=>c[1])},{name:"Reviewing",color:"#4f7cff",data:C.map(c=>c[2])},{name:"Mastered",color:"#22a06b",data:C.map(c=>c[3])}],tipTitle:i=>topics[i]});
+  const days=[];for(let i=29;i>=0;i--)days.push(dayKeyAgo(i));const by={lessons:{},words:{},iq:{}};["lessons","words","iq"].forEach(k=>Object.values(L[k]||{}).forEach(r=>{if(r&&r.last)by[k][r.last]=(by[k][r.last]||0)+1;}));
+  icMount("chLnDays",{title:"Study activity",sub:"Items reviewed per day (by most recent review)",type:"bar",stacked:true,cats:days.map(d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"numeric",day:"numeric"})),ranges:[["2 wks",14],["30 days",null]],
+    series:[{name:"Lessons",color:"#14b8a6",data:days.map(d=>by.lessons[d]||0)},{name:"Words",color:"#8b5cf6",data:days.map(d=>by.words[d]||0)},{name:"Football IQ",color:"#e5484d",data:days.map(d=>by.iq[d]||0)}],tipTitle:i=>new Date(days[i]+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}),empty:"Finish a lesson to start your study chart."});
+  try{const C2=chState();const ks=Object.keys(C2.days||{}).sort().slice(-30);if(ks.length)icMount("chLnChal",{title:"Daily challenge",sub:"Questions answered each day",type:"bar",cats:ks.map(d=>new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"numeric",day:"numeric"})),series:[{name:"Answered",color:"#4f7cff",data:ks.map(k=>(C2.days[k].a||[]).length),colorAt:i=>C2.days[ks[i]].done?"#22a06b":"#94a3b8"}],tipExtra:i=>C2.days[ks[i]].done?"Completed":"Not finished"});}catch(e){}}
+
+/* ---- Work ---- */
+function chWork(){let w;try{w=wkState();}catch(e){return;}const wk=icWeeks(10,3);const ap={},ca={},ot={},hr={};
+  (w.appts||[]).forEach(a=>{const k=icWk(a.s);ap[k]=(ap[k]||0)+1;hr[k]=(hr[k]||0)+Math.max(0,(Date.parse(a.e)-Date.parse(a.s))/36e5);});(w.calls||[]).forEach(c=>{const k=icWk(c.d);ca[k]=(ca[k]||0)+1;});(w.ot||[]).forEach(o=>{const k=icWk(o.d);ot[k]=(ot[k]||0)+1;});
+  const cur=icWk(ymdL(ctNow()));
+  icMount("chWkLoad",{title:"Workload by week",sub:"Appointments, service calls and OT calls. Future weeks show booked appointments.",type:"bar",stacked:true,cats:wk.map(k=>(k===cur?"Now ":"")+icWkLbl(k)),
+    series:[{name:"Appointments",color:"#ff7a59",data:wk.map(k=>ap[k]||0)},{name:"Calls",color:"#4f7cff",data:wk.map(k=>ca[k]||0)},{name:"OT calls",color:"#22a06b",data:wk.map(k=>ot[k]||0)}],
+    tipTitle:i=>"Week of "+new Date(wk[i]+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}),tipExtra:i=>hr[wk[i]]?`${Math.round(hr[wk[i]]*10)/10} appointment hours`:"",empty:"Log calls, OT or appointments to see your workload."});
+  const ms=icMonths(6);const otm={};(w.ot||[]).forEach(o=>{const k=String(o.d).slice(0,7);otm[k]=(otm[k]||0)+(+o.amt||0);});
+  icMount("chWkOT",{title:"OT earnings",sub:"Logged OT pay by month",type:"bar",cats:ms.map(icMon),series:[{name:"OT pay",color:"#22a06b",data:ms.map(k=>otm[k]||0)}],yfmt:v=>"$"+Math.round(v).toLocaleString(),empty:"Log OT calls on the Work tab to track the extra pay.",
+    stats:[["$"+Math.round(otm[ms[5]]||0).toLocaleString(),"This month"],["$"+Math.round(Object.values(otm).reduce((s,v)=>s+v,0)).toLocaleString(),"6 months"]]});}
+
+function renderCharts7(){[chNFL,chWorkouts,chMe,chWWE,chGames,chLearn,chWork].forEach(f=>{try{f();}catch(e){console.error(e)}});}
+function initCharts7(){icWire();renderCharts7();Store.onChange(()=>{clearTimeout(window._ch7t);window._ch7t=setTimeout(renderCharts7,250);});}
+
 function boot(){
   window.SWDATA={ARCHIVE,BLADES,FIN};
   addBanners();
@@ -5453,6 +5649,7 @@ function boot(){
   try{initFeat4();}catch(e){console.error(e)}
   try{initUX5();}catch(e){console.error(e)}
   try{initWWE6();}catch(e){console.error(e)}
+  try{initCharts7();}catch(e){console.error(e)}
   try{initPhone();renderMyDay();renderWatch();renderTrophies();Store.onChange(()=>{try{renderTrophies();}catch(e){}});window.addEventListener("hashchange",()=>{try{refreshBanners();}catch(e){}if((location.hash||"#home").startsWith("#home"))try{renderTrophies();}catch(e){}});}catch(e){console.error(e)}
   ["nfl","sw","vg","wwe"].forEach(k=>{renderBest(k);startQuiz(k);});
   if(window.FRANCH){["bl","gta","ac"].forEach(k=>{TRIVIA[k]=FRANCH[k].trivia;renderFranchise(k);});}
