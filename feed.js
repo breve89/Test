@@ -1,5 +1,5 @@
 window.FEED={
- "updated": "2026-12-04T22:20:00-06:00",
+ "updated": "2026-12-05T07:20:00-06:00",
  "nfl": {
   "week": 13,
   "standings": [
@@ -5163,7 +5163,7 @@ window.FEED={
   "gameday": {
    "game": "BUF@NE",
    "venue": "Gillette Stadium, Foxborough, MA",
-   "weather": "Foxborough Sunday: high 55°, low 35°, cloudy and mostly dry during the game (10% chance); rain arrives Sunday night",
+   "weather": "Foxborough Sunday: high 56°, low 35°, cloudy and mostly dry during the game (10% chance); rain moves in Sunday night",
    "line": "Patriots are double-digit home underdogs",
    "keys": [
     "Tommy DeVito makes his second straight start with Drake Maye out (fractured right fibula).",
@@ -7124,75 +7124,75 @@ window.FEED={
   "city": "Chatham, IL",
   "lat": 39.6762,
   "lon": -89.704,
-  "asOf": "2026-12-04T07:15:00-06:00",
+  "asOf": "2026-12-05T07:15:00-06:00",
   "now": {
-   "temp": 53,
-   "cond": "Partly sunny"
+   "temp": 52,
+   "cond": "Cloudy"
   },
   "days": [
    [
-    "2026-12-04",
-    "partly cloudy",
-    61,
-    51,
-    20,
-    21
-   ],
-   [
     "2026-12-05",
     "cloudy",
-    56,
-    50,
-    15,
-    9
+    57,
+    52,
+    10,
+    10
    ],
    [
     "2026-12-06",
     "rain",
-    52,
-    31,
-    85,
-    20
+    55,
+    30,
+    75,
+    24
    ],
    [
     "2026-12-07",
     "clear",
-    46,
-    28,
+    45,
+    29,
     0,
-    15
+    13
    ],
    [
     "2026-12-08",
     "clear",
-    49,
-    28,
-    0,
-    17
+    50,
+    29,
+    10,
+    13
    ],
    [
     "2026-12-09",
     "partly cloudy",
-    52,
-    30,
+    49,
+    29,
     5,
-    11
+    13
    ],
    [
     "2026-12-10",
-    "sleet",
-    49,
-    34,
+    "cloudy",
+    44,
+    32,
     15,
     26
    ],
    [
     "2026-12-11",
-    "clear",
-    53,
-    34,
-    15,
-    32
+    "partly cloudy",
+    50,
+    32,
+    10,
+    31
+   ],
+   [
+    "2026-12-12",
+    "cloudy",
+    48,
+    32,
+    10,
+    28
    ]
   ],
   "gas": {
@@ -7515,6 +7515,58 @@ window.FEED={
      [
       1830,
       "Emily Dickinson, poet"
+     ]
+    ]
+   },
+   "12-11": {
+    "events": [
+     [
+      1936,
+      "Edward VIII abdicates the British throne to marry Wallis Simpson."
+     ],
+     [
+      1941,
+      "Germany and Italy declare war on the United States."
+     ],
+     [
+      1946,
+      "The United Nations creates UNICEF."
+     ]
+    ],
+    "births": [
+     [
+      1931,
+      "Rita Moreno, actress"
+     ],
+     [
+      1996,
+      "Hailee Steinfeld, actress"
+     ]
+    ]
+   },
+   "12-12": {
+    "events": [
+     [
+      1901,
+      "Marconi receives the first transatlantic radio signal."
+     ],
+     [
+      1787,
+      "Pennsylvania ratifies the U.S. Constitution."
+     ],
+     [
+      2000,
+      "The Supreme Court decides Bush v. Gore."
+     ]
+    ],
+    "births": [
+     [
+      1915,
+      "Frank Sinatra, singer"
+     ],
+     [
+      1970,
+      "Jennifer Connelly, actress"
      ]
     ]
    }
