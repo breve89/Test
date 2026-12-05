@@ -841,7 +841,7 @@ p,.ni .s{line-height:1.55}
 html:not(.hcust) .hb-wrap:not(:has(> :not(.hbtool):not(:empty))){display:none}
 /* today view */
 .tvseg{margin-left:8px}
-html.todayv #t-home>.hb-wrap:not([data-hb=greetCard]):not([data-hb=dashCard]):not([data-hb=planCard]):not([data-hb=aboutCard]):not([data-hb=winBanner]):not([data-hb=gdHome]):not([data-hb=localCard]):not([data-hb=chalCard]):not([data-hb=todayHab]):not([data-hb=vrow]):not([data-hb=myDay]):not([data-hb=cdStrip]):not([data-hb=tlCard]):not([data-hb=xpCard]){display:none}
+html.todayv #t-home>.hb-wrap:not([data-hb=greetCard]):not([data-hb=dashCard]):not([data-hb=planCard]):not([data-hb=aboutCard]):not([data-hb=winBanner]):not([data-hb=gdHome]):not([data-hb=localCard]):not([data-hb=chalCard]):not([data-hb=todayHab]):not([data-hb=vrow]):not([data-hb=myDay]):not([data-hb=cdStrip]):not([data-hb=tlCard]):not([data-hb=xpCard]):not([data-hb=wkHome]){display:none}
 #t-home>.banner2{display:none}
 /* quick habits */
 .qh{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.qh:first-of-type{border-top:0}
@@ -1744,6 +1744,28 @@ html[data-theme=glass] .ictip{background:rgba(255,255,255,.96)}
 #sbCont{margin-left:auto}
 @media (max-width:700px){.sbcols,.sbfeat{grid-template-columns:1fr}}
 </style>
+<style id="ux9css">
+.gpchip{display:inline-flex;align-items:center;gap:6px;margin-right:8px}.gpchip.off{opacity:.65}
+html.gplan #t-home>.hsec{display:none}
+#wkHome:empty{display:none}.wkh .wkhh{display:flex;align-items:flex-start;gap:10px}.wkh h3{margin:0}.wkh .sp{flex:1}
+.wkhg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.wkhg>div{padding:8px 10px;border-radius:10px;background:var(--panel2);border:1px solid var(--line)}.wkhg b{display:block;font-size:18px;font-variant-numeric:tabular-nums}.wkhg small{color:var(--muted);font-size:11.5px}
+.wkhl{margin-top:10px;display:flex;flex-direction:column;gap:4px}.wkhl div{display:flex;gap:10px;font-size:13.5px}.wkhl time{font-weight:700;min-width:72px;font-variant-numeric:tabular-nums}
+.bn-s.hasp{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:end}.bn-s.hasp span{grid-column:1/-1}.bnsp{display:block;margin-bottom:2px}.bnsp.up{color:#34d399}.bnsp.dn{color:#f87171}
+html[data-theme=glass] .bnsp.up{color:#16a34a}html[data-theme=glass] .bnsp.dn{color:#dc2626}
+.qafab{position:fixed;right:18px;bottom:22px;z-index:55;width:56px;height:56px;border-radius:50%;border:0;background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.28);cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.qafab:hover{transform:scale(1.05)}html.qaopen .qafab{transform:rotate(45deg)}
+@media (max-width:700px){.qafab{bottom:calc(78px + env(safe-area-inset-bottom,0px));right:14px;width:52px;height:52px}}
+.qash{position:fixed;inset:0;z-index:70;background:rgba(10,12,20,.45);display:flex;align-items:flex-end;justify-content:center}.qash[hidden]{display:none}
+.qabox{width:min(520px,100%);max-height:86vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:14px 16px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.25);outline:none}
+html[data-theme=glass] .qabox{background:rgba(255,250,246,.97)}html.lav .qabox{background:rgba(250,250,255,.97)}
+@media (min-width:701px){.qash{align-items:center}.qabox{border-radius:20px}}
+.qahd{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.qahd b{font-size:17px}
+.qago{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.qago button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border-radius:14px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:500 12px Inter,system-ui,sans-serif;cursor:pointer;font-size:20px}.qago span{font-size:12px}
+.qasec{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.qasec h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.qah{display:flex;align-items:center;gap:8px;padding:5px 0}.qah>span{flex:1}.qah b{display:block;font-size:14px}.qah small{color:var(--muted);font-size:12px}.qah.ok small{color:var(--good,#16a34a);font-weight:600}
+.qarow{display:flex;gap:8px;margin-bottom:8px}.qarow>*{flex:1;min-width:0}.qarow>.btn{flex:0 0 auto}.qasec input,.qasec select{width:100%}
+@media (prefers-reduced-motion:reduce){.qafab{transition:none}}
+</style>
 </head>
 <body>
 <header>
@@ -1782,6 +1804,7 @@ html[data-theme=glass] .ictip{background:rgba(255,255,255,.96)}
   <div class="a2hs" id="a2hs" hidden></div>
   <div class="hcbar" id="hcBar" hidden><b>Customize Home</b><span class="small muted">Drag cards or use the arrows. Hidden cards stay here, dimmed, so you can bring them back.</span><span class="sp"></span><button class="btn sm" id="hcReset">Reset</button><button class="btn sm pri" id="hcDone">Done</button></div>
   <div id="cdStrip"></div>
+  <div id="wkHome"></div>
   <div id="dashCard"></div>
   <div id="planCard"></div>
   <div id="aboutCard"></div>
@@ -2860,7 +2883,7 @@ function initNavGroups(){const groups=$$("#nav .ngrp");if(!groups.length)return;
     if(m)m.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.dataset.t===t));const lbl=has&&m.querySelector(`a[data-t="${t}"]`).textContent;g.querySelector(".ngb").firstChild.textContent=has?lbl:(g.dataset.g==="fan"?"Fandoms":"Learn");});};
   window.addEventListener("hashchange",mark);mark();}
 /* customizable Home */
-const HB_DEF=[["cdStrip","Countdown strip"],["winBanner","Game result"],["gdHome","Game day"],["dashCard","Dashboard"],["planCard","Goals & money"],["seaCard","Season"],["greetCard","Greeting"],["todayHab","Today's habits"],["chalCard","Daily challenge"],["localCard","Weather & local"],["tlCard","Today timeline"],["myDay","My day"],["weekCal","This week"],["recapCard","Weekly recap"],["xpCard","XP & level"],["ticker","News ticker"],["bigCds","Big countdowns"],["pods","News & podcasts"],["wtrow","Watch guide & trophies"],["countdowns","Countdown tiles"],["vrow","Verse & markets"],["dailyrow","Character & Today I learned"],["otdHome","On this day"],["aboutCard","Get to know you"]];
+const HB_DEF=[["cdStrip","Countdown strip"],["wkHome","Work mode"],["winBanner","Game result"],["gdHome","Game day"],["dashCard","Dashboard"],["planCard","Goals & money"],["seaCard","Season"],["greetCard","Greeting"],["todayHab","Today's habits"],["chalCard","Daily challenge"],["localCard","Weather & local"],["tlCard","Today timeline"],["myDay","My day"],["weekCal","This week"],["recapCard","Weekly recap"],["xpCard","XP & level"],["ticker","News ticker"],["bigCds","Big countdowns"],["pods","News & podcasts"],["wtrow","Watch guide & trophies"],["countdowns","Countdown tiles"],["vrow","Verse & markets"],["dailyrow","Character & Today I learned"],["otdHome","On this day"],["aboutCard","Get to know you"]];
 const HB_HIDE=["greetCard","recapCard","countdowns"];
 function homeState(){try{if(!localStorage.getItem("hq_home_v2")){const o=JSON.parse(localStorage.getItem("hq_home")||"{}");const h=[...new Set((o.hidden||["greetCard"]).concat(["recapCard","countdowns"]))];localStorage.setItem("hq_home",JSON.stringify({hidden:h}));localStorage.setItem("hq_home_v2","1");}return JSON.parse(localStorage.getItem("hq_home")||"{}");}catch(e){return {};}}
 function homeSave(st){try{localStorage.setItem("hq_home",JSON.stringify(st));}catch(e){}}
@@ -4823,7 +4846,7 @@ function wkWire(){const root=$("#workFull");if(!root)return;
   window.addEventListener("hashchange",()=>{if(location.hash.startsWith("#work"))renderWork(true);});}
 
 /* ---------- Home: grouped sections + compact plan cards ---------- */
-const HB_GROUP={cdStrip:"today",tlCard:"day",xpCard:"day",wxBanner:"today",winBanner:"today",gdHome:"today",dashCard:"today",planCard:"today",seaCard:"today",greetCard:"today",
+const HB_GROUP={cdStrip:"today",wkHome:"today",tlCard:"day",xpCard:"day",wxBanner:"today",winBanner:"today",gdHome:"today",dashCard:"today",planCard:"today",seaCard:"today",greetCard:"today",
   todayHab:"day",chalCard:"day",localCard:"day",myDay:"day",weekCal:"day",recapCard:"day",
   ticker:"follow",bigCds:"follow",pods:"follow",wtrow:"follow",countdowns:"follow",
   vrow:"extra",dailyrow:"extra",otdHome:"extra",aboutCard:"extra"};
@@ -5664,6 +5687,94 @@ function renderBattle(){const A=window.SWDATA&&SWDATA.ARCHIVE;const D=window.SWD
    <p class="small dim" style="margin-top:10px">Duel results come from the films, series, games and (for Legends) the pre-2014 books, comics and Clone Wars micro-series. Ratings are Fan HQ's own judgments from those documented feats, not official Lucasfilm stats. The verdict combines the ratings (bladework counts most) with any head-to-head record. Look them up on Wookieepedia: <a href="https://starwars.fandom.com/wiki/Special:Search?query=${encodeURIComponent(a.n.replace(/ \(.*\)/,""))}" target="_blank" rel="noopener">${esc(a.n)}</a> · <a href="https://starwars.fandom.com/wiki/Special:Search?query=${encodeURIComponent(b.n.replace(/ \(.*\)/,""))}" target="_blank" rel="noopener">${esc(b.n)}</a></p>`;}
 function initDuel8(){const s=$("#sbCont");if(s)s.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;sbCont=b.dataset.v;$$("#sbCont button").forEach(x=>x.classList.toggle("on",x===b));renderBattle();});try{renderBattle();}catch(e){console.error(e)}}
 
+/* ===== UX9: auto game plan, quick actions, tab headline stats ===== */
+const GP_LBL={morning:["☀️","Morning","Weather, today's schedule and the daily challenge first"],work:["💼","Work hours","Work up top; fandom news waits until you're off the clock"],evening:["🏈","Off the clock","Sports, WWE and games up front"],game:["🏟️","Game day","The war room leads Home today"]};
+const GP_ORDER={morning:{top:["wxBanner","cdStrip","localCard","tlCard","chalCard","todayHab","myDay"]},
+ work:{top:["wxBanner","wkHome","cdStrip","tlCard","myDay","planCard","dashCard"],bottom:["ticker","pods","wtrow","bigCds","countdowns","otdHome","dailyrow","vrow"]},
+ evening:{top:["wxBanner","winBanner","gdHome","cdStrip","ticker","pods","wtrow","bigCds","xpCard"]}};
+const gpOn=()=>{try{return localStorage.getItem("hq_gplan")!=="off";}catch(e){return true;}};
+function gpMode(){try{if(F&&favGameToday())return "game";}catch(e){}const t=ctNow(),h=t.getHours()+t.getMinutes()/60,d=t.getDay();
+  try{const w=wkState();const H=wkHours(w);if(w.sched.days.includes(d)&&h>=H.start&&h<H.end)return "work";}catch(e){}
+  return h>=5&&h<11?"morning":"evening";}
+function gpApply(){const R=document.documentElement;const home=$("#t-home");if(!home)return;const on=gpOn()&&!R.classList.contains("hcust");const mode=gpMode();R.classList.toggle("gplan",on);R.dataset.gp=mode;
+  const chip=$("#gpChip");if(chip){const L=GP_LBL[mode];chip.innerHTML=`<span aria-hidden="true">${L[0]}</span>${on?esc(L[1]):"Auto plan off"}`;chip.title=on?`Auto game plan: ${L[2]}. Tap to turn off.`:"Turn the auto game plan back on";chip.classList.toggle("off",!on);}
+  if(!on||mode==="game")return;const O=GP_ORDER[mode];const ws=()=>[...home.querySelectorAll(":scope>.hb-wrap")];
+  const first=ws()[0];if(!first)return;let anchor=first;
+  (O.top||[]).forEach(k=>{const w=home.querySelector(`:scope>.hb-wrap[data-hb="${k}"]`);if(w&&!w.classList.contains("hb-off")){if(w!==anchor)home.insertBefore(w,anchor);anchor=w.nextSibling||anchor;}});
+  (O.bottom||[]).forEach(k=>{const w=home.querySelector(`:scope>.hb-wrap[data-hb="${k}"]`);if(w)home.appendChild(w);});}
+function renderWkHome(){const el=$("#wkHome");if(!el)return;let w;try{w=wkState();}catch(e){el.innerHTML="";return;}const mode=gpMode();const today=ymdL(ctNow());
+  const ap=(w.appts||[]).filter(a=>a.s.slice(0,10)===today).sort((a,b)=>a.s.localeCompare(b.s));const nx=wkUpcoming(w).find(a=>Date.parse(a.e)>Date.now());
+  if(mode!=="work"&&!ap.length){el.innerHTML="";return;}let st={v:"",s:""};try{st=wkStatus(w);}catch(e){}
+  const otM=(w.ot||[]).filter(o=>String(o.d).slice(0,7)===today.slice(0,7)).reduce((s,o)=>s+wkOtAmt(o),0);const callsW=(w.calls||[]).filter(c=>icWk(c.d)===icWk(today)).length;
+  el.innerHTML=`<div class="card wkh"><div class="wkhh"><div><h3>${esc(st.v||"Work")}</h3><div class="small muted">${esc(st.s||"")}</div></div><span class="sp"></span><a class="btn sm" href="#work">Open Work →</a></div>
+   <div class="wkhg"><div><b>${ap.length}</b><small>appointment${ap.length===1?"":"s"} today</small></div><div><b>${callsW}</b><small>calls this week</small></div><div><b>$${Math.round(otM).toLocaleString()}</b><small>OT this month</small></div></div>
+   ${ap.length?`<div class="wkhl">${ap.map(a=>`<div><time>${esc(wkApTime(a.s))}</time><span>${esc(wkApName(a))}</span></div>`).join("")}</div>`:nx?`<div class="small muted" style="margin-top:8px">Next: <b>${esc(wkApName(nx))}</b> · ${esc(new Date(nx.s).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}))} ${esc(wkApTime(nx.s))}</div>`:""}
+   <div class="row" style="gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn sm" data-qa-open="call">📞 Log call</button><button class="btn sm" data-qa-open="ot">💵 Log OT</button></div></div>`;}
+
+/* quick actions */
+function qaRefresh(){[()=>renderHabits(),()=>renderHome(),()=>renderXP(),()=>renderTimeline(),()=>renderCharts7(),()=>refreshBanners(),()=>renderWkHome(),()=>renderTodayHab&&renderTodayHab()].forEach(f=>{try{f();}catch(e){}});
+  try{const wf=$("#workFull");if(wf&&typeof renderWork==="function")renderWork();}catch(e){}}
+function qaSheet(focus){let sh=$("#qaSheet");if(!sh){sh=document.createElement("div");sh.id="qaSheet";sh.className="qash";sh.hidden=true;document.body.appendChild(sh);
+   sh.addEventListener("click",e=>{if(e.target===sh||e.target.closest("[data-qa-x]")){qaClose();return;}const g=e.target.closest("[data-qa-go]");if(g){qaClose();location.hash=g.dataset.qaGo;return;}
+     const hb=e.target.closest("[data-qa-h]");if(hb){const H=hbState();const k=todayKey();H.log[k]=H.log[k]||{};const h=H.list.find(x=>x.id===hb.dataset.qaH);if(!h)return;H.log[k][h.id]=Math.max(0,(+H.log[k][h.id]||0)+(+hb.dataset.d)*(+h.step||1));Store.saveMe();qaRefresh();qaPaint();
+       if((H.log[k][h.id]||0)>=h.target&&+hb.dataset.d>0)toast(`${h.name} goal met ✓`);}});
+   sh.addEventListener("submit",e=>{e.preventDefault();const f=e.target;const fd=Object.fromEntries(new FormData(f));const k=f.dataset.qa;
+     if(k==="spend"){if(!(+fd.amt>0)){toast("Enter an amount");return;}const m=moState();m.spend.push({id:plId(),amt:+(+fd.amt).toFixed(2),cat:fd.cat,note:(fd.note||"").trim(),d:ymdL(ctNow())});m.spend=m.spend.slice(-600);toast(`Logged $${(+fd.amt).toFixed(2)} · ${fd.cat}`);}
+     else if(k==="ot"){const w=wkState();const T=WK_OT.find(x=>x[0]===fd.type)||WK_OT[0];w.ot.unshift({id:plId(),type:T[0],amt:T[2],note:(fd.note||"").trim(),d:ymdL(ctNow())});w.ot=w.ot.slice(0,300);toast(`${T[1]} logged · $${T[2]}`);}
+     else if(k==="call"){const site=(fd.site||"").trim();if(!site){toast("Add the site or customer");return;}const w=wkState();w.calls.unshift({id:plId(),site,note:(fd.note||"").trim(),d:ymdL(ctNow())});w.calls=w.calls.slice(0,300);toast("Call logged 📞");}
+     Store.saveMe();f.reset();qaRefresh();qaClose();});
+   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#qaSheet").hidden)qaClose();});}
+  qaPaint();sh.hidden=false;document.documentElement.classList.add("qaopen");setTimeout(()=>{const t=focus&&sh.querySelector(`[data-qa="${focus}"] input,[data-qa="${focus}"] select`);(t||sh.querySelector(".qabox")).focus();if(focus){const s=sh.querySelector(`[data-qa="${focus}"]`);s&&s.scrollIntoView({block:"center"});}},40);}
+function qaClose(){const sh=$("#qaSheet");if(sh)sh.hidden=true;document.documentElement.classList.remove("qaopen");const b=$("#qaFab");b&&b.focus();}
+function qaPaint(){const sh=$("#qaSheet");if(!sh)return;let H={list:[],log:{}};try{H=hbState();}catch(e){}const today=H.log[todayKey()]||{};
+  sh.innerHTML=`<div class="qabox" role="dialog" aria-modal="true" aria-label="Quick actions" tabindex="-1"><div class="qahd"><b>Quick actions</b><button class="btn sm ghost" data-qa-x aria-label="Close">✕</button></div>
+   <div class="qago"><button data-qa-go="workouts">🏋️<span>Log workout</span></button><button data-qa-go="me-journal">📓<span>Journal</span></button><button data-qa-go="me-notes">📝<span>Note</span></button><button data-qa-go="me-bible">📖<span>Bible</span></button></div>
+   ${H.list.length?`<div class="qasec"><h4>Habits today</h4>${H.list.map(h=>{const v=+today[h.id]||0;return `<div class="qah${v>=h.target?" ok":""}"><span><b>${esc(h.name)}</b><small>${v.toLocaleString()} / ${(+h.target).toLocaleString()} ${esc(h.unit||"")}</small></span><button class="btn sm" data-qa-h="${esc(h.id)}" data-d="-1" aria-label="Less ${esc(h.name)}">−</button><button class="btn sm pri" data-qa-h="${esc(h.id)}" data-d="1" aria-label="More ${esc(h.name)}">+${(+h.step||1).toLocaleString()}</button></div>`;}).join("")}</div>`:""}
+   <form class="qasec" data-qa="spend"><h4>Spending</h4><div class="qarow"><input name="amt" type="number" inputmode="decimal" step="0.01" min="0" placeholder="$ Amount" aria-label="Amount"><select name="cat" aria-label="Category">${MO_SPCAT.map(c=>`<option>${esc(c)}</option>`).join("")}</select></div><div class="qarow"><input name="note" placeholder="Note (optional)" maxlength="60" aria-label="Note"><button class="btn sm pri">Log</button></div></form>
+   <form class="qasec" data-qa="call"><h4>Service call</h4><div class="qarow"><input name="site" placeholder="Site or customer" maxlength="80" aria-label="Site or customer"><button class="btn sm pri">Log</button></div><input name="note" placeholder="Note (optional)" maxlength="120" aria-label="Call note"></form>
+   <form class="qasec" data-qa="ot"><h4>OT call</h4><div class="qarow"><select name="type" aria-label="OT type">${WK_OT.map(([k,l,a])=>`<option value="${k}">${esc(l)} · $${a}</option>`).join("")}</select><button class="btn sm pri">Log</button></div><input name="note" placeholder="Site (optional)" maxlength="80" aria-label="OT note"></form></div>`;}
+
+/* tab headline stats with mini trend lines */
+function bnSpark(a){a=(a||[]).filter(v=>v!=null);if(a.length<2)return "";const mn=Math.min(...a),mx=Math.max(...a),r=mx-mn||1;const W=64,H=18;const pts=a.map((v,i)=>`${(i/(a.length-1)*W).toFixed(1)},${(H-2-(v-mn)/r*(H-4)).toFixed(1)}`).join(" ");
+  const up=a[a.length-1]>=a[0];return `<svg class="bnsp ${up?"up":"dn"}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>`;}
+function bnStats2(k){const out=[];const add=(l,v,sp)=>out.push([l,v,sp]);try{switch(k){
+ case "nfl":{const t=(F.nfl.standings||[]).find(x=>x.abbr===favTeam)||{};const S=F.nfl.season;let cd=[],c=0;if(S&&S.team===favTeam)S.games.slice().sort((a,b)=>a[0]-b[0]).forEach(g=>{c+=g[4]-g[5];cd.push(c);});
+   add(short(favTeam),`${t.w||0}-${t.l||0}${t.t?"-"+t.t:""}${cd.length?` · ${c>0?"+":""}${c}`:""}`,cd);const g=nextFavGame();if(g)add("Next",`${g.home===favTeam?"vs":"@"} ${short(g.home===favTeam?g.away:g.home)} · ${ctDay(g.time)}`);
+   const PH=(F.nfl.pickHistory||[]).filter(p=>p.w+p.l>=3).sort((a,b)=>a.week-b.week);const ph=(F.nfl.pickHistory||[]).reduce((a,h)=>[a[0]+h.w,a[1]+h.l],[0,0]);add("Pick'em",`${ph[0]}-${ph[1]} · ${Math.round(ph[0]/Math.max(1,ph[0]+ph[1])*100)}%`,PH.map(p=>p.w/(p.w+p.l)));
+   const P=F.nfl.playoff;if(P&&P.odds&&P.team===favTeam)add("Playoff odds",P.odds.pct+"%");break;}
+ case "wwe":{const now=Date.now();const ev=(F.wwe.events||[]).filter(e=>Date.parse(e.date)>now-6*36e5).sort((a,b)=>a.date.localeCompare(b.date))[0];add("Next PLE",ev?`${ev.name.split(":")[0]} · ${relDays(ev.date)}`:"TBA");
+   const FE=F.wwe.feuds||[];if(FE.length){const wk=icWeeks(6);add("Active feuds",String(FE.length),wk.map(k=>FE.reduce((s,f)=>s+(f.beats||[]).filter(b=>icWk(b.date)===k).length,0)));}
+   let best=null;(F.wwe.champions.brands||[]).forEach(b=>(b.titles||[]).forEach(t=>{const d=Math.floor((now-Date.parse(t.since+"T12:00:00"))/864e5);if(t.since&&(!best||d>best.d))best={h:t.holder,d};}));if(best)add("Longest reign",`${best.h.split(" (")[0]} · ${best.d}d`);
+   try{const P=wpPicks();let r=0,w=0;(F.wwe.events||[]).forEach(e=>(e.matches||[]).forEach((m,i)=>{const p=(P[e.name]||{})[i];if(m.winner&&p){p===m.winner?r++:w++;}}));if(r+w)add("Your picks",`${r}-${w}`);}catch(e){}break;}
+ case "workouts":{const ws=Store.workouts||[];const wk=icWeeks(8);const ses=wk.map(k=>ws.filter(w=>icWk(w.date)===k).length);const vol=wk.map(k=>ws.filter(w=>icWk(w.date)===k).reduce((s,w)=>s+(w.exercises||[]).reduce((a,e)=>a+(e.sets||[]).reduce((b,x)=>b+(+x.weight||0)*(+x.reps||0),0),0),0));
+   const m=ymdL(ctNow()).slice(0,7);add("This month",String(ws.filter(w=>(w.date||"").startsWith(m)).length),ses);add("4-week volume",Math.round(vol.slice(-4).reduce((s,v)=>s+v,0)).toLocaleString()+" lb",vol);
+   const per=icLiftData();let top=null;Object.entries(per).forEach(([n,v])=>{const mx=Math.max(...Object.values(v));if(!top||mx>top.v)top={n,v:mx};});if(top)add("Top lift",`${top.n.split(" ")[0]} · ${top.v} lb`);add("All time",String(ws.length));break;}
+ case "games":{const BL=Store.me("backlog",[]).filter(g=>g&&g.t);const ms=icMonths(6);add("Playing",String(BL.filter(g=>g.st==="playing").length));add("Beaten · 6 mo",String(BL.filter(g=>g.fin&&ms.includes(String(g.fin).slice(0,7))).length),ms.map(k=>BL.filter(g=>g.fin&&String(g.fin).slice(0,7)===k).length));
+   const t=ymdL(ctNow()),t30=ymdL(new Date(Date.now()+30*864e5));add("Releases · 30 days",String(((F.games.releases||{}).items||[]).filter(r=>r[0]>=t&&r[0]<=t30).length));
+   const up=(F.upcoming||[]).find(u=>/Game Awards/.test(u.t)&&Date.parse(u.time)>Date.now());if(up)add("Game Awards",relDays(up.time));break;}
+ case "learn":{const D=window.LEARN_DATA;const L=lnState();const mas=Object.values(L.lessons||{}).filter(r=>r&&r.step>=LN_STEPS.length-1).length;add("Lessons done",`${Object.keys(L.lessons||{}).length}/${D?D.lessons.length:0}`);add("Mastered",String(mas));
+   let due=0;try{due=["lessons","words","iq"].reduce((s,k)=>s+lnDue(L[k]||{}).length,0);}catch(e){}add("Due today",String(due));
+   const days=[];for(let i=13;i>=0;i--)days.push(dayKeyAgo(i));const act=days.map(d=>["lessons","words","iq"].reduce((s,k)=>s+Object.values(L[k]||{}).filter(r=>r&&r.last===d).length,0));add("Study · 14 days",String(act.reduce((s,v)=>s+v,0)),act);break;}
+ case "me":{try{const m=moState();const ms=icMonths(6);const sp=ms.map(k=>(m.spend||[]).filter(s=>String(s.d).slice(0,7)===k).reduce((a,s)=>a+(+s.amt||0),0));add("Spent this month",`$${Math.round(sp[5]).toLocaleString()}${m.limit?` / $${Math.round(m.limit).toLocaleString()}`:""}`,sp);}catch(e){}
+   try{const st=bpState();add("Bible plan",`${Object.keys(st.done).length} days read`);}catch(e){}try{const c=myCountdowns().find(x=>x.days>=0);if(c)add(c.title.slice(0,18),`${c.days} days`);}catch(e){}
+   try{const X=uxXP();add("Level",`${X.lvl} · ${X.rank}`);}catch(e){}break;}
+ case "work":{const w=wkState();let st={v:"—"};try{st=wkStatus(w);}catch(e){}add("Now",st.v);const wk=icWeeks(8);add("Calls · 8 wks",String((w.calls||[]).filter(c=>wk.includes(icWk(c.d))).length),wk.map(k=>(w.calls||[]).filter(c=>icWk(c.d)===k).length));
+   const ms=icMonths(6);const ot=ms.map(k=>(w.ot||[]).filter(o=>String(o.d).slice(0,7)===k).reduce((s,o)=>s+wkOtAmt(o),0));add("OT this month","$"+Math.round(ot[5]).toLocaleString(),ot);
+   const nx=wkUpcoming(w).find(a=>Date.parse(a.s)>Date.now());if(nx)add("Next appt",`${wkApName(nx).slice(0,16)} · ${new Date(nx.s).toLocaleDateString("en-US",{weekday:"short"})}`);break;}
+ case "starwars":{add("Characters",String((window.SWCHARS&&SWCHARS.data.length)||0));add("Duels on record",String((window.SWDUEL&&SWDUEL.duels.length)||0));add("Saber archive",String((window.SWDATA&&SWDATA.ARCHIVE.length)||0));add("You've built",String((Store.profile.sabers||[]).length));break;}
+ default:return null;}}catch(e){console.warn(e);return null;}return out.length?out:null;}
+function initUX9(){
+  const _rb=refreshBanners;refreshBanners=function(){_rb();TABS.forEach(k=>{const el=$("#bs-"+k);if(!el)return;const S=bnStats2(k);if(!S)return;el.innerHTML=S.map(([l,v,sp])=>`<div class="bn-s${sp&&sp.length>1?" hasp":""}"><span>${esc(l)}</span><b>${esc(v)}</b>${sp?bnSpark(sp):""}</div>`).join("");});};
+  try{refreshBanners();}catch(e){}
+  /* auto plan chip next to Customize */
+  try{const hc=$("#hcOpen");if(hc&&!$("#gpChip")){const c=document.createElement("button");c.id="gpChip";c.className="btn sm gpchip";hc.parentNode.insertBefore(c,hc);c.onclick=()=>{try{localStorage.setItem("hq_gplan",gpOn()?"off":"on");}catch(e){}hbApply();toast(gpOn()?"Auto game plan on: Home rearranges by time of day":"Auto game plan off: Home uses your saved layout");};}}catch(e){}
+  const _hba=hbApply;hbApply=function(){_hba();try{gpApply();}catch(e){console.error(e)}try{uxGameDayOrder();}catch(e){}};
+  try{renderWkHome();}catch(e){}hbApply();let lastMode=gpMode();setInterval(()=>{const m=gpMode();if(m!==lastMode){lastMode=m;try{renderWkHome();}catch(e){}hbApply();}},5*6e4);
+  Store.onChange(()=>{try{renderWkHome();refreshBanners();}catch(e){}});
+  /* quick-action button */
+  if(!$("#qaFab")){const b=document.createElement("button");b.id="qaFab";b.className="qafab";b.setAttribute("aria-label","Quick actions");b.innerHTML=`<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>`;b.onclick=()=>qaSheet();document.body.appendChild(b);}
+  document.addEventListener("click",e=>{const o=e.target.closest("[data-qa-open]");if(o)qaSheet(o.dataset.qaOpen);});}
+
 function boot(){
   window.SWDATA={ARCHIVE,BLADES,FIN};
   addBanners();
@@ -5692,6 +5803,7 @@ function boot(){
   try{initWWE6();}catch(e){console.error(e)}
   try{initCharts7();}catch(e){console.error(e)}
   try{initDuel8();}catch(e){console.error(e)}
+  try{initUX9();}catch(e){console.error(e)}
   try{initPhone();renderMyDay();renderWatch();renderTrophies();Store.onChange(()=>{try{renderTrophies();}catch(e){}});window.addEventListener("hashchange",()=>{try{refreshBanners();}catch(e){}if((location.hash||"#home").startsWith("#home"))try{renderTrophies();}catch(e){}});}catch(e){console.error(e)}
   ["nfl","sw","vg","wwe"].forEach(k=>{renderBest(k);startQuiz(k);});
   if(window.FRANCH){["bl","gta","ac"].forEach(k=>{TRIVIA[k]=FRANCH[k].trivia;renderFranchise(k);});}
